@@ -1,0 +1,904 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script>
+        // GA4: never load or send from local dev/test hosts (localhost, 127.0.0.1). Production only.
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        if (location.hostname === 'localhost' || location.hostname === '127.0.0.1') {
+            window['ga-disable-G-6YPN8563C6'] = true;
+        } else {
+            var gtagScript = document.createElement('script'); gtagScript.async = true;
+            gtagScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-6YPN8563C6';
+            document.head.appendChild(gtagScript);
+        }
+        gtag('js', new Date());
+        gtag('config', 'G-6YPN8563C6');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grok Media Manager — 整理、标记并搜索你的 Grok Imagine 媒体库 | Chrome 扩展程序</title>
+    <meta name="description" content="Grok Media Manager 是一款 Chrome 扩展程序，将你在 Grok Imagine 生成的全部图片与视频同步到专属本地工作区：支持与 Grok 收藏双向同步的标签、分类、评分、备注、提示词搜索、四种画廊视图及本地磁盘保存。免费使用，Pro 每月 $3 或终身 $40。">
+    <meta name="keywords" content="grok media manager, grok imagine 媒体库, grok 图片管理, grok 标签, grok 提示词搜索, grok imagine 备份, chrome 扩展程序">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Kario Studio">
+
+    <!-- Canonical -->
+    <link rel="canonical" href="https://grokmedia.kario-studio.com/manager/zh-CN/">
+
+    <!-- Hreflang -->
+    <link rel="alternate" hreflang="en" href="https://grokmedia.kario-studio.com/manager/">
+    <link rel="alternate" hreflang="zh-CN" href="https://grokmedia.kario-studio.com/manager/zh-CN/">
+    <link rel="alternate" hreflang="x-default" href="https://grokmedia.kario-studio.com/manager/">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://grokmedia.kario-studio.com/manager/zh-CN/">
+    <meta property="og:title" content="Grok Media Manager — 让你的 Grok Imagine 媒体库井然有序">
+    <meta property="og:description" content="同步、标记、评分、分类并搜索你在 Grok Imagine 创作的全部作品。标签与 Grok 收藏双向同步，原文件保存在你自己的硬盘。免费使用，Pro 每月 $3 或终身 $40。">
+    <meta property="og:image" content="https://grokmedia.kario-studio.com/assets/og-manager.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:locale" content="zh_CN">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Grok Media Manager — 让你的 Grok Imagine 媒体库井然有序">
+    <meta name="twitter:description" content="同步、标记、评分、分类并搜索你在 Grok Imagine 创作的全部作品。免费使用，Pro 每月 $3 或终身 $40。">
+    <meta name="twitter:image" content="https://grokmedia.kario-studio.com/assets/og-manager.jpg">
+
+    <!-- Schema.org - SoftwareApplication (no ratings markup: self-serving reviews violate Google's policy) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "Grok Media Manager",
+      "operatingSystem": "Chrome",
+      "applicationCategory": "UtilitiesApplication",
+      "applicationSubCategory": "Browser Extension",
+      "description": "将你的 Grok Imagine 媒体库同步到本地工作区的 Chrome 扩展程序：支持与 Grok 收藏双向同步的标签、分类、评分、备注、提示词搜索、四种画廊视图与本地硬盘保存。",
+      "url": "https://grokmedia.kario-studio.com/manager/zh-CN/",
+      "installUrl": "https://chromewebstore.google.com/detail/grok-media-manager/dkfndiamgeiefohlonpjipakclppgeik",
+      "image": "https://grokmedia.kario-studio.com/assets/og-manager.jpg",
+      "screenshot": "https://grokmedia.kario-studio.com/assets/manager/overview-1600.jpg",
+      "author": { "@type": "Organization", "name": "Kario Studio", "url": "https://www.kario-studio.com" },
+      "offers": [
+        { "@type": "Offer", "name": "Free", "price": "0", "priceCurrency": "USD" },
+        { "@type": "Offer", "name": "Pro Monthly", "price": "3", "priceCurrency": "USD" },
+        { "@type": "Offer", "name": "Pro Lifetime", "price": "40", "priceCurrency": "USD" }
+      ],
+      "inLanguage": ["en", "zh-TW", "zh-CN", "ja", "ko", "de", "es"]
+    }
+    </script>
+
+    <!-- Schema.org - BreadcrumbList -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "首页", "item": "https://grokmedia.kario-studio.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Grok Media Manager", "item": "https://grokmedia.kario-studio.com/manager/" },
+        { "@type": "ListItem", "position": 3, "name": "简体中文", "item": "https://grokmedia.kario-studio.com/manager/zh-CN/" }
+      ]
+    }
+    </script>
+
+    <!-- Schema.org - FAQPage (mirrors the FAQ section below) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "Grok Media Manager 和 Grok Media Downloader 有什么区别？", "acceptedAnswer": {"@type": "Answer", "text": "Grok Media Downloader 负责把文件从 Grok 导出，是一款下载器。Grok Media Manager 负责整理媒体库：同步你创作的作品，进行标签、评分、分类、搜索与分组，并在本地硬盘保留副本。两者是独立的扩展程序，可同时搭配使用。"}},
+        {"@type": "Question", "name": "我的数据存储在哪里？", "acceptedAnswer": {"@type": "Answer", "text": "保存在你的浏览器（IndexedDB）中；已保存的媒体文件与备份存放在你硬盘上自选的文件夹中。唯一的服务器请求是许可证校验。扩展程序内没有账号体系，也没有分析追踪，提示词和媒体文件绝不会离开你的设备。"}},
+        {"@type": "Question", "name": "Manager 会修改我 Grok 账号里的哪些内容？", "acceptedAnswer": {"@type": "Answer", "text": "仅限你的标签。标签会与你的 Grok 收藏双向同步：你在 Manager 中添加或移除标签时，Grok 端也会同步更新。媒体文件、提示词、对话标题、评分、分类和备注绝不会写回 Grok。"}},
+        {"@type": "Question", "name": "免费版和 Pro 有什么区别？", "acceptedAnswer": {"@type": "Answer", "text": "免费版包含完整媒体库同步、浏览时自动捕获、无限标签、评分、备注、搜索、筛选、四种视图、分组、对话标题、提示词补抓和 Chrome 下载，每个画廊视图最多显示前 1,000 项，支持 3 个分类。Pro 解除数量与分类上限，并增加 Save to Local 本地保存与 Backup & Restore 备份还原。"}},
+        {"@type": "Question", "name": "付款后如何激活 Pro？", "acceptedAnswer": {"@type": "Answer", "text": "付款成功页面会显示“Activate in Grok Media Manager”按钮，一键即可开启 Pro。你也可以点击 Chrome 工具栏的 Grok Media Manager 图标 → Open Manager，在左侧栏底部的 License 输入框粘贴密钥并点击 Activate。"}},
+        {"@type": "Question", "name": "如何取消月付订阅？", "acceptedAnswer": {"@type": "Answer", "text": "使用本页底部的“管理订阅”表单：输入结账时使用的邮箱，我们会发送订阅管理链接，你可以在其中取消订阅、更换银行卡或查看账单。取消后 Pro 仍会保持有效直至当前计费周期结束。你也可以发邮件至 support@kario-studio.com 由我们协助取消。"}},
+        {"@type": "Question", "name": "退款政策是什么？", "acceptedAnswer": {"@type": "Answer", "text": "购买后 7 天内可全额退款。请将许可证邮件中的订单号发至 support@kario-studio.com，我们会在 Stripe 为你办理退款。退款后对应许可证将停止生效。"}},
+        {"@type": "Question", "name": "支持哪些语言？", "acceptedAnswer": {"@type": "Answer", "text": "支持 English、繁體中文、简体中文、日本語、한국어、Deutsch 与 Español。扩展程序会自动跟随 Chrome 界面语言。"}}
+      ]
+    }
+    </script>
+
+    <!-- Schema.org - VideoObject (walkthrough, hosted on YouTube) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "VideoObject",
+      "name": "Grok Media Manager – 整理、标记并搜索你的 Grok Imagine 媒体库",
+      "description": "两分钟快速了解 Grok Media Manager Chrome 扩展程序：同步媒体库、标签评分、提示词搜索与本地硬盘保存。",
+      "thumbnailUrl": "https://grokmedia.kario-studio.com/assets/manager/walkthrough-poster.jpg",
+      "uploadDate": "2026-11-18",
+      "duration": "PT2M3S",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/MGLyww0HNMI",
+      "contentUrl": "https://www.youtube.com/watch?v=MGLyww0HNMI",
+      "inLanguage": "en",
+      "publisher": { "@type": "Organization", "name": "Kario Studio", "url": "https://www.kario-studio.com" }
+    }
+    </script>
+
+    <!-- Fonts (same families as the rest of the site) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+
+    <link rel="icon" href="/assets/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+    <link rel="stylesheet" href="/css/styles.css?v=20261119">
+    <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+
+    <script src="https://unpkg.com/lucide@1.7.0/dist/umd/lucide.min.js" integrity="sha384-CykfT8/c0napBs4OEPBYSNzMhNhJUvjNEulxWZVAK+p2D3vEfYGg9zyOd8bzqyNO" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    <style>
+        /* The Manager's own palette: graphite surfaces and the extension's marker-yellow accent. */
+        :root {
+            --gmm-accent: #F5C542;
+            --gmm-accent-deep: #E8B92F;
+            --gmm-ink: #0b0f1a;
+        }
+        body { font-family: 'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif; scroll-behavior: smooth; }
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #0f172a; }
+        ::-webkit-scrollbar-thumb { background: #334155; border-radius: 4px; }
+        .accent { color: var(--gmm-accent); }
+        .btn-accent { background: var(--gmm-accent); color: var(--gmm-ink); }
+        .btn-accent:hover { background: var(--gmm-accent-deep); }
+        .ring-accent { border-color: rgba(245, 197, 66, 0.45); }
+        .hero-wash { background: radial-gradient(60% 50% at 70% 20%, rgba(245,197,66,0.10) 0%, rgba(0,0,0,0) 70%); }
+
+        /* Feature ledger */
+        .ledger > div { display: grid; grid-template-columns: 1fr; gap: 6px; padding: 18px 0; border-top: 1px solid #1e293b; }
+        @media (min-width: 768px) { .ledger > div { grid-template-columns: 220px 1fr; gap: 24px; } }
+        .ledger > div:last-child { border-bottom: 1px solid #1e293b; }
+        .ui { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; padding: 1px 6px; border-radius: 4px; background: #1e293b; color: #e2e8f0; white-space: nowrap; }
+
+        /* Screenshot lightbox */
+        .shot-btn { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; position: relative; border-radius: 12px; text-align: left; }
+        .shot-btn:focus-visible { outline: 2px solid var(--gmm-accent); outline-offset: 3px; }
+        .shot-btn img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid #1e293b; transition: border-color .15s; }
+        .shot-btn:hover img, .shot-btn:focus-visible img { border-color: rgba(245,197,66,.6); }
+        .shot-zoom { position: absolute; right: 10px; bottom: 10px; display: inline-flex; align-items: center; gap: 6px; padding: 4px 8px; border-radius: 6px; background: rgba(2,6,23,.8); color: #e2e8f0; font-size: 11px; font-weight: 600; border: 1px solid #334155; }
+        .shot-dialog { border: 0; padding: 0; margin: 0; background: transparent; max-width: none; max-height: none; width: 100vw; height: 100vh; color: #f8fafc; }
+        .shot-dialog::backdrop { background: rgba(2,6,23,.94); }
+        .shot-frame { position: relative; display: grid; grid-template-columns: 1fr; width: min(1480px, 100vw); height: 100vh; margin: 0 auto; overflow: auto; background: #020617; }
+        .shot-media { display: flex; align-items: center; justify-content: center; padding: 60px 16px 8px; min-width: 0; }
+        .shot-media img { max-width: 100%; max-height: 60vh; width: auto; height: auto; border-radius: 10px; border: 1px solid #1e293b; background: #0b0f1a; }
+        .shot-text { padding: 20px 20px 40px; }
+        .shot-nav { display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border-radius: 8px; border: 1px solid #334155; background: #0f172a; color: #e2e8f0; font-size: 14px; font-weight: 500; }
+        .shot-nav:hover { border-color: #64748b; }
+        .shot-nav:focus-visible, .shot-close:focus-visible { outline: 2px solid var(--gmm-accent); outline-offset: 2px; }
+        .shot-close { position: fixed; top: 12px; right: 12px; width: 40px; height: 40px; display: inline-flex; align-items: center; justify-content: center; border-radius: 999px; border: 1px solid #334155; background: #0f172a; color: #e2e8f0; z-index: 2; }
+        @media (min-width: 1024px) {
+            .shot-frame { grid-template-columns: minmax(0, 1fr) 380px; overflow: hidden; }
+            .shot-media { padding: 24px; }
+            .shot-media img { max-height: calc(100vh - 48px); }
+            .shot-frame { background: transparent; }
+            .shot-text { overflow: auto; background: #0f172a; border-left: 1px solid #1e293b; padding: 28px 28px 40px; }
+        }
+        body:has(dialog[open]) { overflow: hidden; }
+        @media (prefers-reduced-motion: no-preference) { .shot-dialog[open] { animation: shot-in .18s ease-out; } }
+        @keyframes shot-in { from { opacity: 0; } to { opacity: 1; } }
+        details > summary { list-style: none; cursor: pointer; }
+        details > summary::-webkit-details-marker { display: none; }
+        details[open] .chev { transform: rotate(180deg); }
+    </style>
+</head>
+
+<body class="bg-slate-950 text-slate-50 antialiased selection:bg-yellow-400 selection:text-slate-950">
+
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:bg-yellow-400 focus:text-slate-950 focus:px-4 focus:py-2 focus:rounded-lg">跳转到主要内容</a>
+
+    <!-- Navigation: the Manager page has its own nav; the GMD header is not loaded here. -->
+    <nav class="fixed w-full z-50 top-0 left-0 border-b border-slate-800/50 bg-slate-950/80 backdrop-blur-md" aria-label="Main">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <a href="/manager/zh-CN/" class="flex items-center gap-2">
+                    <span class="w-8 h-8 rounded-lg flex items-center justify-center btn-accent shadow-lg shadow-yellow-500/10"><i data-lucide="layout-grid" class="w-5 h-5"></i></span>
+                    <span class="font-bold text-lg tracking-tight">Grok Media Manager</span>
+                </a>
+                <div class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-300">
+                    <a href="#features" class="hover:text-white">功能</a>
+                    <a href="#how" class="hover:text-white">使用方式</a>
+                    <a href="/manager/privacy.html" class="hover:text-white">隐私政策</a>
+                    <a href="#pricing" class="hover:text-white">价格</a>
+                    <a href="#faq" class="hover:text-white">常见问题</a>
+                    <a href="/manager/" class="text-slate-400 hover:text-white" hreflang="en">English</a>
+                    <a href="/" class="text-slate-500 hover:text-slate-300" title="姊妹扩展程序：批量下载器">Grok Media Downloader</a>
+                </div>
+                <div class="md:hidden flex items-center gap-4">
+                    <a href="/manager/" class="text-xs text-slate-400 hover:text-white" hreflang="en">EN</a>
+                    <a href="#pricing" class="text-sm font-semibold accent">价格</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main id="main-content">
+
+    <!-- Hero -->
+    <section class="relative pt-28 pb-16 lg:pt-40 lg:pb-24 overflow-hidden">
+        <div class="absolute inset-0 hero-wash"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-5">
+                    <p class="text-sm text-slate-400 mb-5">Grok Imagine 专用 Chrome 扩展程序 · 免费使用，Pro 每月 $3 或终身 $40</p>
+                    <h1 class="text-4xl md:text-5xl xl:text-6xl font-extrabold tracking-tight leading-tight mb-6">
+                        你在 Grok Imagine 创作的一切，<span class="accent">井然有序。</span>
+                    </h1>
+                    <p class="text-lg text-slate-400 leading-relaxed mb-8 max-w-xl">
+                        Grok Media Manager 将你的媒体库同步到完全属于你的本地工作区。打标签、评分、树状分类、按提示词搜索、按对话分组，并将原始文件留在自己的硬盘。
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-3 mb-6">
+                        <a href="https://chromewebstore.google.com/detail/grok-media-manager/dkfndiamgeiefohlonpjipakclppgeik?utm_source=grokmedia_manager_page&amp;utm_medium=website&amp;utm_campaign=manager&amp;utm_content=hero&amp;utm_term=zh-CN" target="_blank" rel="noopener" id="cta-chrome" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl font-semibold btn-accent transition-colors" onclick="trackCta('add_to_chrome', this.href)">
+                            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><line x1="21.17" y1="8" x2="12" y2="8"/><line x1="3.95" y1="6.06" x2="8.54" y2="14"/><line x1="10.88" y1="21.94" x2="15.46" y2="14"/></svg>
+                            免费添加到 Chrome
+                        </a>
+                        <a href="#pricing" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl font-semibold bg-slate-800 hover:bg-slate-700 text-white transition-colors">查看 Pro 功能</a>
+                    </div>
+                    <p class="text-sm text-slate-500">无需注册账号。不上传任何文件。直接在你已登录的 grok.com 标签页运行。</p>
+                </div>
+
+                <div class="lg:col-span-7">
+                    <figure class="m-0">
+                        <img src="/assets/manager/overview-1600.jpg" srcset="/assets/manager/overview-1600.jpg 1600w, /assets/manager/overview-2560.jpg 2560w" sizes="(min-width: 1024px) 56vw, 100vw" width="1600" height="1000" fetchpriority="high" decoding="async" alt="完整标签页 Manager：左侧分类栏与同步卡片、Grid 画廊视图与缩略图下方提示词，以及 Grid、List、Nest、Prompt 四种视图切换器。" class="w-full h-auto rounded-xl border border-slate-800 shadow-2xl shadow-black/60">
+                        <figcaption class="text-xs text-slate-500 mt-3 text-center lg:text-right">扩展程序的 Grid 网格视图。本页使用演示图片展示。</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Walkthrough video (2:03, English UI and captions): click-to-load facade -->
+    <section id="video" class="py-16 lg:py-20 border-t border-slate-800/70">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-8">
+                <h2 class="text-3xl md:text-4xl font-bold mb-3">两分钟快速上手</h2>
+                <p class="text-slate-400 max-w-3xl mx-auto">同步媒体库、标记与评分、找回提示词、将原文件存到硬盘：一支短片完整演示全部工作流（英文界面与字幕）。</p>
+            </div>
+            <div id="walkthrough" class="relative aspect-video rounded-2xl overflow-hidden border border-slate-800 shadow-2xl bg-slate-900">
+                <button type="button" id="walkthrough-play" class="group absolute inset-0 w-full h-full p-0 border-0 bg-transparent cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-yellow-400" aria-label="播放两分钟演示视频（打开 YouTube 播放器）">
+                    <img src="/assets/manager/walkthrough-poster.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="演示视频封面：整理你的 Grok Imagine 媒体库，免费 Chrome 扩展程序。" class="absolute inset-0 w-full h-full object-cover">
+                    <span class="absolute inset-0 bg-slate-950/30 group-hover:bg-slate-950/15 transition-colors"></span>
+                    <span class="sm:hidden absolute inset-0 flex items-center justify-center">
+                        <span class="inline-flex items-center justify-center w-14 h-14 rounded-full btn-accent shadow-xl"><i data-lucide="play" class="w-6 h-6"></i></span>
+                    </span>
+                    <span class="hidden sm:flex absolute bottom-8 right-8">
+                        <span class="inline-flex items-center gap-3 px-6 py-3 rounded-full btn-accent font-semibold text-base shadow-xl">
+                            <i data-lucide="play" class="w-5 h-5"></i>播放演示<span class="text-slate-900/70 font-normal">2:03</span>
+                        </span>
+                    </span>
+                </button>
+            </div>
+            <p class="text-center text-slate-500 text-xs mt-3">仅在点击播放后以隐私增强模式加载 YouTube。音乐：<a href="https://incompetech.com/music/royalty-free/" target="_blank" rel="noopener noreferrer" class="hover:text-slate-300 underline">"Easy Lemon" by Kevin MacLeod (incompetech.com)</a>，<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer" class="hover:text-slate-300 underline">CC BY 4.0</a></p>
+        </div>
+    </section>
+
+    <!-- Positioning: Manager vs Downloader -->
+    <section class="py-12 border-y border-slate-800/70 bg-slate-900/40">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-8 text-sm">
+            <div>
+                <p class="font-semibold text-white mb-1">Grok Media Manager 负责整理媒体库。</p>
+                <p class="text-slate-400">同步你生成的全部作品，进行标签、评分、分类、搜索与分组，并在本地硬盘保留副本，就算 Grok 端删除也不会丢失原文件。</p>
+            </div>
+            <div>
+                <p class="font-semibold text-white mb-1"><a href="/" class="underline decoration-slate-600 underline-offset-4 hover:decoration-slate-300">Grok Media Downloader</a> 负责从 Grok 批量下载。</p>
+                <p class="text-slate-400">专注于批量导出、高清升级与视频生成队列的下载器。两者是独立扩展程序，可以同时搭配使用。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Screens -->
+    <section id="screens" class="py-20 lg:py-28">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl md:text-4xl font-bold mb-3">六种方式浏览同一个媒体库</h2>
+            <p class="text-slate-400 mb-12 max-w-2xl">本页所有图片均为扩展程序实拍画面。点击任意截图可全屏查看完整说明，按钮名称与扩展程序内一致。</p>
+            <div class="grid md:grid-cols-2 gap-x-8 gap-y-12">
+                <figure data-shot>
+                    <button type="button" class="shot-btn" aria-haspopup="dialog" aria-label="放大查看：详情面板">
+                        <img src="/assets/manager/detail-1280.jpg" data-full="/assets/manager/detail-2560.jpg" width="1280" height="800" loading="lazy" decoding="async" alt="详情面板：包含 Download、Save to Local、Open on Grok 按钮、提示词、同步标签、五星评分、分类、备注与文件属性。">
+                        <span class="shot-zoom" aria-hidden="true"><i data-lucide="maximize-2" class="w-3.5 h-3.5"></i>放大</span>
+                    </button>
+                    <figcaption class="mt-4">
+                        <h3 class="font-semibold text-white">详情面板</h3>
+                        <p class="text-sm text-slate-400 mt-1">选中任意一项即可查看完整信息。标签与 Grok 双向同步；评分、分类与备注仅保留在 Manager 本地。</p>
+                        <p class="mt-2"><span class="ui">Rating</span> <span class="ui">Notes</span> <span class="ui">Category</span></p>
+                        <div class="shot-more hidden">
+                            <p>点击任意作品，右侧详情面板会立即展开。顶部提供三个操作按钮：通过 Chrome 下载的 <b>Download</b>、保存到本地媒体文件夹的 <b>Save to Local</b>（Pro）以及 <b>Open on Grok</b>。</p>
+                            <p>下方是带一键复制按钮的提示词与标签。标记为 <b>Synced with Grok</b> 的标签对应你的 Grok 收藏，在此增删会同步到 Grok。评分、分类和备注位于 <b>Only in Media Manager</b> 区域，完全属于本地，绝不上传。</p>
+                            <p>属性区列出文件类型、来源（生成或上传）、模型、格式、分辨率、文件大小、创建日期以及本地是否已有副本。</p>
+                        </div>
+                    </figcaption>
+                </figure>
+                <figure data-shot>
+                    <button type="button" class="shot-btn" aria-haspopup="dialog" aria-label="放大查看：一次多选，批量打标签">
+                        <img src="/assets/manager/bulk-tags-1280.jpg" data-full="/assets/manager/bulk-tags-2560.jpg" width="1280" height="800" loading="lazy" decoding="async" alt="选中四项并打开 Manage Tags 弹窗，显示已应用的标签计数与新建标签输入框。">
+                        <span class="shot-zoom" aria-hidden="true"><i data-lucide="maximize-2" class="w-3.5 h-3.5"></i>放大</span>
+                    </button>
+                    <figcaption class="mt-4">
+                        <h3 class="font-semibold text-white">一次多选，批量打标签</h3>
+                        <p class="text-sm text-slate-400 mt-1">选中多张作品，一次应用标签、分类或评分。</p>
+                        <p class="mt-2"><span class="ui">Select All</span> <span class="ui">Manage Tags</span></p>
+                        <div class="shot-more hidden">
+                            <p>点击选择单个项目，按住 Shift 或 Ctrl 键多选，或点击 <b>Select All</b> 选中当前视图全部内容。底部操作栏显示已选数量与批量操作：评分、分类、标签、下载或本地保存。</p>
+                            <p><b>Manage Tags</b> 会打开标签弹窗，优先列出与 Grok 收藏同步的标签并显示如 4/4 的覆盖计数。勾选即可全部添加，取消勾选即全部移除，也可以直接输入新标签名一键创建并应用。</p>
+                            <p>右侧面板汇总当前选中的图片与视频数量及全部批量操作入口。</p>
+                        </div>
+                    </figcaption>
+                </figure>
+                <figure data-shot>
+                    <button type="button" class="shot-btn" aria-haspopup="dialog" aria-label="放大查看：列表视图">
+                        <img src="/assets/manager/list-1280.jpg" data-full="/assets/manager/list-2560.jpg" width="1280" height="800" loading="lazy" decoding="async" alt="列表视图：每条记录按列展示缩略图、提示词、类型、来源、尺寸、评分、标签与日期。">
+                        <span class="shot-zoom" aria-hidden="true"><i data-lucide="maximize-2" class="w-3.5 h-3.5"></i>放大</span>
+                    </button>
+                    <figcaption class="mt-4">
+                        <h3 class="font-semibold text-white">列表视图（List）</h3>
+                        <p class="text-sm text-slate-400 mt-1">按列展示提示词、类型、来源、尺寸、评分、标签与日期，点击任意表头即可排序。</p>
+                        <p class="mt-2"><span class="ui">List</span></p>
+                        <div class="shot-more hidden">
+                            <p>需要精细对比而不仅仅是浏览时，可切换到 <b>List</b> 视图。每项以单行展示：缩略图、完整提示词、类型（图片或视频）、来源、像素尺寸、星级评分、标签与创建日期。</p>
+                            <p>点击列标题即可升降序排列，表格左上角可自定义显示哪些列。顶部工具栏的所有筛选条件在 List 视图中同样适用。</p>
+                        </div>
+                    </figcaption>
+                </figure>
+                <figure data-shot>
+                    <button type="button" class="shot-btn" aria-haspopup="dialog" aria-label="放大查看：提示词分组视图">
+                        <img src="/assets/manager/prompt-1280.jpg" data-full="/assets/manager/prompt-2560.jpg" width="1280" height="800" loading="lazy" decoding="async" alt="提示词视图：按提示词折叠分组，并支持对整组进行星级评分。">
+                        <span class="shot-zoom" aria-hidden="true"><i data-lucide="maximize-2" class="w-3.5 h-3.5"></i>放大</span>
+                    </button>
+                    <figcaption class="mt-4">
+                        <h3 class="font-semibold text-white">提示词视图（Prompt）</h3>
+                        <p class="text-sm text-slate-400 mt-1">同一提示词生成的全部变体集中在一起，可整组评分并挑选最佳成品。</p>
+                        <p class="mt-2"><span class="ui">Prompt</span></p>
+                        <div class="shot-more hidden">
+                            <p>在 Grok Imagine 中，同一条提示词常常会生成十几二十个版本。<b>Prompt</b> 视图将它们自动归为可折叠分组，标题栏显示提示词文本、作品数量以及可一键为整组打分的星级控件。</p>
+                            <p>工具栏计数会同步显示作品数与不同提示词数，组内仍可使用多选、标签与下载等全部操作。</p>
+                        </div>
+                    </figcaption>
+                </figure>
+                <figure data-shot>
+                    <button type="button" class="shot-btn" aria-haspopup="dialog" aria-label="放大查看：嵌套视图（原图与衍生视频）">
+                        <img src="/assets/manager/nest-1280.jpg" data-full="/assets/manager/nest-2560.jpg" width="1280" height="800" loading="lazy" decoding="async" alt="Nest 视图：原图带有 +1 标记表示由其生成的视频，详情面板列出所有子视频与跳转链接。">
+                        <span class="shot-zoom" aria-hidden="true"><i data-lucide="maximize-2" class="w-3.5 h-3.5"></i>放大</span>
+                    </button>
+                    <figcaption class="mt-4">
+                        <h3 class="font-semibold text-white">嵌套视图（Nest）：原图与衍生视频</h3>
+                        <p class="text-sm text-slate-400 mt-1">让原图和由它生成的视频保持关联。+1 徽章标记父级原图，右侧面板列出全部子视频。</p>
+                        <p class="mt-2"><span class="ui">Nest</span></p>
+                        <div class="shot-more hidden">
+                            <p>当你在 Grok 上把图片转为动画视频时，会生成一条独立记录。<b>Nest</b> 视图把二者连接在一起：源图片会带上 <b>+1</b>（或 +2、+3）标记以显示衍生视频数量。</p>
+                            <p>选中原图后，详情面板会多出 <b>Relations</b> 区块，显示所属 Grok 对话及全部衍生视频列表，附带清晰度标签、画廊定位链接 <b>Find</b> 和 <b>Open on Grok</b>。</p>
+                        </div>
+                    </figcaption>
+                </figure>
+                <figure data-shot>
+                    <button type="button" class="shot-btn" aria-haspopup="dialog" aria-label="放大查看：快速筛选视频">
+                        <img src="/assets/manager/videos-1280.jpg" data-full="/assets/manager/videos-2560.jpg" width="1280" height="800" loading="lazy" decoding="async" alt="类型筛选器设为 Videos，画廊仅显示带有播放标记的视频作品。">
+                        <span class="shot-zoom" aria-hidden="true"><i data-lucide="maximize-2" class="w-3.5 h-3.5"></i>放大</span>
+                    </button>
+                    <figcaption class="mt-4">
+                        <h3 class="font-semibold text-white">筛选器：只看视频</h3>
+                        <p class="text-sm text-slate-400 mt-1">按类型、标签、评分或云端/本地状态任意组合筛选并排序，一键只看视频。</p>
+                        <p class="mt-2"><span class="ui">All Types</span> <span class="ui">Videos</span></p>
+                        <div class="shot-more hidden">
+                            <p>顶部工具栏提供多项组合筛选器：<b>Tags</b>、类型切换（All Types / Images / <b>Videos</b>）、<b>Cloud</b> 或 <b>Local</b>（全部已同步，或仅限已保存到硬盘）、最低星级以及排序方式。</p>
+                            <p>多项筛选可自由叠加，例如“视频 + Landscape 标签 + 4 星及以上”只需三次点击即可精准定位。</p>
+                        </div>
+                    </figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features ledger -->
+    <section id="features" class="py-20 lg:py-28">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl md:text-4xl font-bold mb-3">完整功能一览</h2>
+            <p class="text-slate-400 mb-10 max-w-2xl">每一行左侧都标注扩展程序内的实际控制项名称，所见即所得。</p>
+
+            <div class="ledger">
+                <div>
+                    <div><span class="ui">Sync Full Library</span> <span class="ui">Check for deleted items</span></div>
+                    <div class="text-slate-300">Sync Full Library 导入你生成的全部图片与视频（无论是否点赞）。首次全量同步需几分钟，后续增量同步通常不到一分钟；浏览 grok.com 期间新内容会自动被动捕获。Check for deleted items 会检测 Grok 上已删除的作品并隐藏，同时保留你已保存到 Local 的本地副本（超过 7 天未检测时会自动执行）。支持 <em>Only model-generated</em> 过滤上传文件，并自动追踪 SD / HD / 1080p 视频清晰度，绝不降级。</div>
+                </div>
+                <div>
+                    <div><span class="ui">Tags</span> <span class="ui">Manage Tags</span></div>
+                    <div class="text-slate-300">标签与你的 Grok 收藏双向同步：在 Manager 中添加的标签会出现在 Grok，反之亦然，也兼容旧版 Grok 文件夹。免费版与 Pro 均不限标签数量。</div>
+                </div>
+                <div>
+                    <div><span class="ui">Categories</span> <span class="ui">Set Category</span></div>
+                    <div class="text-slate-300">仅保存在 Manager 本地的嵌套树状分类。拖拽卡片即可归类，或用 Set Category 批量设置。免费版支持 3 个分类，Pro 无上限。</div>
+                </div>
+                <div>
+                    <div><span class="ui">Rating</span> <span class="ui">Notes</span></div>
+                    <div class="text-slate-300">1 到 5 星评分与自由备注，全部保存在本地。可从底部选择栏对多张作品批量评分或归类。</div>
+                </div>
+                <div>
+                    <div><span class="ui">Search</span> <span class="ui">Minimum rating</span></div>
+                    <div class="text-slate-300">支持搜索提示词、备注与 ID；按类型、视频清晰度、最低星级、标签以及 Cloud（仍在 Grok）或 Local（已存本地）筛选；按最新、最早、提示词、评分或最多子项排序。</div>
+                </div>
+                <div>
+                    <div><span class="ui">Grid</span> <span class="ui">List</span> <span class="ui">Nest</span> <span class="ui">Prompt</span></div>
+                    <div class="text-slate-300">四种画廊视图：Grid 网格、可自选列的 List 列表、展示原图与衍生视频的 Nest，以及按提示词折叠的 Prompt 视图。支持按日、周、月、提示词、评分或 Grok 对话分组，并提供缩略图大小滑块。</div>
+                </div>
+                <div>
+                    <div><span class="ui">Recover prompts</span></div>
+                    <div class="text-slate-300">缺少提示词的新作品会在同步后自动补齐。针对历史旧作品，Recover prompts 会读取你的 Grok 对话以恢复缺失提示词并建立视频与源图的关联，支持随时暂停与恢复。</div>
+                </div>
+                <div>
+                    <div><span class="ui">Select All</span> <span class="ui">Download</span></div>
+                    <div class="text-slate-300">使用 Shift / Ctrl 点击、框选或 Select All 多选作品，随后批量打标签、评分、分类或通过 Chrome 下载（平铺或按分类建子文件夹）。</div>
+                </div>
+                <div>
+                    <div><span class="ui">Save to Local</span> <span class="ui">Save All to Local</span> <span class="text-xs font-semibold accent ml-1">Pro</span></div>
+                    <div class="text-slate-300">将媒体原文件复制到你电脑的指定文件夹，就算 Grok 之后删除也能随时查看。支持保存选中项或全部作品；过程自动控速，一次一个文件，遇限流自动倒计时暂停并可随时 Cancel。</div>
+                </div>
+                <div>
+                    <div><span class="ui">Backup &amp; Restore</span> <span class="ui">Backup Now</span> <span class="text-xs font-semibold accent ml-1">Pro</span></div>
+                    <div class="text-slate-300">每日自动将标签、分类、评分与备注备份到你的媒体文件夹（保留 30 天）；手动备份永久保留，随时可从任意备份文件恢复。</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Three places + how to start -->
+    <section id="how" class="py-20 lg:py-28 border-t border-slate-800/70 bg-slate-900/40">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-16">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-3">三个入口，共用同一媒体库</h2>
+                    <p class="text-slate-400 mb-8">一个扩展程序，三种界面形态，数据完全实时同步。</p>
+                    <dl class="space-y-6">
+                        <div class="flex gap-4">
+                            <i data-lucide="app-window" class="w-6 h-6 accent flex-shrink-0 mt-0.5"></i>
+                            <div><dt class="font-semibold text-white">完整标签页 Manager</dt><dd class="text-slate-400 text-sm mt-1">包含分类侧栏、同步卡片、主画廊与详情面板，主力整理空间。</dd></div>
+                        </div>
+                        <div class="flex gap-4">
+                            <i data-lucide="mouse-pointer-click" class="w-6 h-6 accent flex-shrink-0 mt-0.5"></i>
+                            <div><dt class="font-semibold text-white">工具栏弹窗</dt><dd class="text-slate-400 text-sm mt-1">任意标签页一键触发 Sync Full Library 或 Open Manager。</dd></div>
+                        </div>
+                        <div class="flex gap-4">
+                            <i data-lucide="panel-right" class="w-6 h-6 accent flex-shrink-0 mt-0.5"></i>
+                            <div><dt class="font-semibold text-white">侧边栏</dt><dd class="text-slate-400 text-sm mt-1">一边在 grok.com 持续创作，一边在旁边预览与搜索旧作。</dd></div>
+                        </div>
+                    </dl>
+                    <div class="mt-10 flex gap-5 items-start">
+                        <figure class="flex-1 max-w-xs">
+                            <img src="/assets/manager/popup.jpg" width="760" height="770" loading="lazy" decoding="async" alt="工具栏弹窗：显示作品数量、Sync Full Library、Save All to Local 与 Open Manager 按钮。" class="w-full h-auto rounded-lg border border-slate-800">
+                            <figcaption class="text-xs text-slate-500 mt-2">工具栏弹窗</figcaption>
+                        </figure>
+                        <figure class="w-32 sm:w-36 flex-shrink-0">
+                            <img src="/assets/manager/sidepanel.jpg" width="600" height="1333" loading="lazy" decoding="async" alt="侧边栏：搜索框、三列窄幅画廊与同步控制卡片。" class="w-full h-auto rounded-lg border border-slate-800">
+                            <figcaption class="text-xs text-slate-500 mt-2">侧边栏</figcaption>
+                        </figure>
+                    </div>
+                </div>
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-3">三步开始使用</h2>
+                    <p class="text-slate-400 mb-8">无需注册账号，媒体库留在你的本地设备。</p>
+                    <ol class="space-y-6">
+                        <li class="flex gap-4"><span class="w-8 h-8 rounded-full btn-accent font-bold flex items-center justify-center flex-shrink-0">1</span><div><p class="font-semibold text-white">安装扩展</p><p class="text-slate-400 text-sm mt-1">前往 <a href="https://chromewebstore.google.com/detail/grok-media-manager/dkfndiamgeiefohlonpjipakclppgeik?utm_source=grokmedia_manager_page&amp;utm_medium=website&amp;utm_campaign=manager&amp;utm_content=how_it_works&amp;utm_term=zh-CN" target="_blank" rel="noopener" class="accent hover:underline">Chrome 应用商店</a>免费安装，在你已登录的 grok.com 标签页旁运行。</p></div></li>
+                        <li class="flex gap-4"><span class="w-8 h-8 rounded-full btn-accent font-bold flex items-center justify-center flex-shrink-0">2</span><div><p class="font-semibold text-white">同步媒体库</p><p class="text-slate-400 text-sm mt-1">打开 grok.com，点击 <span class="ui">Sync Full Library</span>。首次全量同步需几分钟，之后每次仅补充新增作品。</p></div></li>
+                        <li class="flex gap-4"><span class="w-8 h-8 rounded-full btn-accent font-bold flex items-center justify-center flex-shrink-0">3</span><div><p class="font-semibold text-white">自由整理</p><p class="text-slate-400 text-sm mt-1">打标签、评分、分类、记备注并跨全库搜索；升级 Pro 还能把原文件直接存到硬盘。</p></div></li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Privacy -->
+    <section id="privacy" class="py-20 lg:py-28">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">你的数据存放在哪里</h2>
+            <div class="space-y-4 text-slate-300 leading-relaxed">
+                <p><strong class="text-white">全部留在你的浏览器内。</strong>媒体库、标签、分类、评分与备注均保存在本地 IndexedDB；已保存的原文件与备份存放在你硬盘上自选的文件夹中。</p>
+                <p><strong class="text-white">唯一的服务器请求是许可证校验。</strong>扩展程序内没有账号系统，也没有分析追踪。提示词和媒体文件绝不会离开你的设备。</p>
+                <p><strong class="text-white">仅在你已登录的 grok.com 标签页读取响应。</strong>唯一写回 Grok 的操作是标签同步（对应你的 Grok 收藏）；媒体、提示词、对话标题、评分、分类和备注绝不会写回 Grok。</p>
+                <p class="text-sm text-slate-500">包含每项 Chrome 权限用途的完整条款（英文原文）：<a href="/manager/privacy.html" class="accent hover:underline">Privacy Policy</a>。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Free vs Pro -->
+    <section id="compare" class="py-20 lg:py-28 border-t border-slate-800/70 bg-slate-900/40">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl md:text-4xl font-bold mb-3">Free 与 Pro 对比</h2>
+            <p class="text-slate-400 mb-10">免费版即可整理单视图前 1,000 项与 3 个分类；Pro 解除所有上限并为你保存本地原文件与备份。</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm">
+                    <thead>
+                        <tr class="text-left text-slate-400 border-b border-slate-700">
+                            <th class="py-3 pr-4 font-medium">功能</th>
+                            <th class="py-3 px-4 font-medium w-32">Free</th>
+                            <th class="py-3 px-4 font-medium w-32 accent">Pro</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-800">
+                        <tr><td class="py-3 pr-4 text-slate-300">Sync Full Library、已删除检测、浏览被动捕获</td><td class="py-3 px-4">✓</td><td class="py-3 px-4">✓</td></tr>
+                        <tr><td class="py-3 pr-4 text-slate-300">标签（与 Grok 收藏双向同步）</td><td class="py-3 px-4">✓ 无上限</td><td class="py-3 px-4">✓ 无上限</td></tr>
+                        <tr><td class="py-3 pr-4 text-slate-300">评分、备注、搜索、筛选、4 种视图与分组</td><td class="py-3 px-4">✓</td><td class="py-3 px-4">✓</td></tr>
+                        <tr><td class="py-3 pr-4 text-slate-300">对话标题、提示词补抓</td><td class="py-3 px-4">✓</td><td class="py-3 px-4">✓</td></tr>
+                        <tr><td class="py-3 pr-4 text-slate-300">Download（Chrome 下载）</td><td class="py-3 px-4">✓</td><td class="py-3 px-4">✓</td></tr>
+                        <tr><td class="py-3 pr-4 text-slate-300">单个画廊视图显示数量</td><td class="py-3 px-4">前 1,000 项</td><td class="py-3 px-4">无上限</td></tr>
+                        <tr><td class="py-3 pr-4 text-slate-300">分类数量</td><td class="py-3 px-4">3</td><td class="py-3 px-4">无上限</td></tr>
+                        <tr><td class="py-3 pr-4 text-slate-300">Save to Local（保存选中 / 全部到本地）</td><td class="py-3 px-4 text-slate-600">—</td><td class="py-3 px-4">✓</td></tr>
+                        <tr><td class="py-3 pr-4 text-slate-300">Backup &amp; Restore（自动与手动备份还原）</td><td class="py-3 px-4 text-slate-600">—</td><td class="py-3 px-4">✓</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="grid md:grid-cols-2 gap-x-8 gap-y-10 mt-14">
+                <figure data-shot>
+                    <button type="button" class="shot-btn" aria-haspopup="dialog" aria-label="放大查看：Save to Local 本地保存">
+                        <img src="/assets/manager/save-to-local-1280.jpg" data-full="/assets/manager/save-to-local-2560.jpg" width="1280" height="800" loading="lazy" decoding="async" alt="Save to local 确认弹窗：显示待保存项目数量与预估体积，跳过已保存文件。">
+                        <span class="shot-zoom" aria-hidden="true"><i data-lucide="maximize-2" class="w-3.5 h-3.5"></i>放大</span>
+                    </button>
+                    <figcaption class="mt-4">
+                        <h3 class="font-semibold text-white">Save to Local 本地保存</h3>
+                        <p class="text-sm text-slate-400 mt-1">一键将整个媒体库复制到自选文件夹，已保存文件自动跳过，可安心重复执行。</p>
+                        <p class="mt-2"><span class="ui">Save to Local</span> <span class="text-xs font-semibold accent">Pro</span></p>
+                        <div class="shot-more hidden">
+                            <p>Pro 不只保存索引记录，还能直接保存原文件。只需选定一次文件夹，之后随时点击选择栏的 <b>Save to Local</b> 或同步卡片的 <b>Save All to Local</b>，即可以温和速率将原文件全部复制到硬盘。</p>
+                            <p>运行期间画廊上方会悬浮进度提示与 <b>Cancel</b> 按钮，已保存作品自动打勾，同步卡片实时统计已存与未存数量。下次执行会自动跳过已有文件。</p>
+                            <p>即便 Grok 日后删除了某条作品，你的本地原文件依旧完好，使用 <b>Local</b> 筛选即可随时查看。</p>
+                        </div>
+                    </figcaption>
+                </figure>
+                <figure data-shot>
+                    <button type="button" class="shot-btn" aria-haspopup="dialog" aria-label="放大查看：Backup &amp; Restore 备份还原">
+                        <img src="/assets/manager/backup-1280.jpg" data-full="/assets/manager/backup-2560.jpg" width="1280" height="800" loading="lazy" decoding="async" alt="侧栏 Backup &amp; Restore 面板：列出手动 M 与自动 A 备份记录及 Re-link Media Folder 选项。">
+                        <span class="shot-zoom" aria-hidden="true"><i data-lucide="maximize-2" class="w-3.5 h-3.5"></i>放大</span>
+                    </button>
+                    <figcaption class="mt-4">
+                        <h3 class="font-semibold text-white">Backup &amp; Restore 备份还原</h3>
+                        <p class="text-sm text-slate-400 mt-1">一键将完整媒体库、标签、评分和备注导出为 JSON 文件，随时在任意电脑恢复。</p>
+                        <p class="mt-2"><span class="ui">Backup &amp; Restore</span> <span class="ui">Backup Now</span> <span class="text-xs font-semibold accent">Pro</span></p>
+                        <div class="shot-more hidden">
+                            <p><b>Backup Now</b> 将整个数据库写入一份 JSON 文件，涵盖所有记录、标签、评分、分类、备注及本地文件关联。<b>Restore from Backup</b> 按日期与大小列出所有备份：<b>M</b> 代表手动备份，<b>A</b> 代表每日自动备份（保留 30 天）。</p>
+                            <p>换电脑、重装扩展或误操作后，点击任意备份即可预览并恢复；若文件夹移动过，用 <b>Re-link Media Folder</b> 重新关联即可。所有备份都是纯本地文件，绝不上传。</p>
+                        </div>
+                    </figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="py-20 lg:py-28">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl md:text-4xl font-bold mb-3">价格方案</h2>
+            <p class="text-slate-400 mb-10">付款由 Stripe 安全处理。结账后一键激活扩展程序内的 Pro（一个授权对应一个 Grok 账号）。不满意？购买后 7 天内将订单号发邮件至我们即可全额退款。</p>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-slate-900 border border-slate-800 rounded-3xl p-8">
+                    <h3 class="text-2xl font-bold text-white mb-1">月付（Monthly）</h3>
+                    <p class="text-slate-400 mb-6">随时可取消。<a href="#manage" class="underline decoration-slate-600 underline-offset-4 hover:text-white">管理或取消订阅</a></p>
+                    <div class="flex items-baseline gap-1 mb-8"><span class="text-5xl font-extrabold text-white">$3</span><span class="text-slate-500">/ 月</span></div>
+                    <ul class="space-y-3 text-slate-300 text-sm mb-8">
+                        <li class="flex gap-3"><i data-lucide="check" class="w-5 h-5 accent flex-shrink-0"></i>全部 Pro 功能</li>
+                        <li class="flex gap-3"><i data-lucide="check" class="w-5 h-5 accent flex-shrink-0"></i>画廊视图作品数与分类数无上限</li>
+                        <li class="flex gap-3"><i data-lucide="check" class="w-5 h-5 accent flex-shrink-0"></i>Save to Local 本地保存、Backup &amp; Restore 备份还原</li>
+                    </ul>
+                    <button type="button" onclick="openGmmCheckout('monthly')" class="w-full py-4 rounded-xl font-semibold bg-slate-800 hover:bg-slate-700 text-white transition-colors">订阅月付方案</button>
+                </div>
+
+                <div class="relative bg-gradient-to-br from-slate-900 to-slate-800 border-2 ring-accent rounded-3xl p-8 shadow-2xl shadow-yellow-500/5">
+                    <span class="absolute -top-3.5 left-8 btn-accent text-xs font-bold px-3 py-1 rounded-full">长期最划算</span>
+                    <h3 class="text-2xl font-bold text-white mb-1">终身（Lifetime）</h3>
+                    <p class="text-slate-400 mb-6">一次付清，永久使用。</p>
+                    <div class="flex items-baseline gap-1 mb-8"><span class="text-5xl font-extrabold text-white">$40</span><span class="text-slate-500">/ 一次性</span></div>
+                    <ul class="space-y-3 text-slate-300 text-sm mb-8">
+                        <li class="flex gap-3"><i data-lucide="check" class="w-5 h-5 accent flex-shrink-0"></i>包含月付方案全部功能</li>
+                        <li class="flex gap-3"><i data-lucide="check" class="w-5 h-5 accent flex-shrink-0"></i>无任何续费扣款</li>
+                        <li class="flex gap-3"><i data-lucide="check" class="w-5 h-5 accent flex-shrink-0"></i>包含未来所有更新</li>
+                    </ul>
+                    <button type="button" onclick="openGmmCheckout('lifetime')" class="w-full py-4 rounded-xl font-semibold btn-accent transition-colors">购买终身方案</button>
+                </div>
+            </div>
+
+            <!-- Grok Media Downloader Pro owners: upgrade discount (POST /api/upgrade with the GMD license key) -->
+            <details class="mt-10 bg-slate-900/60 border border-slate-800 rounded-2xl">
+                <summary class="px-6 py-4 flex items-center justify-between text-slate-200 font-medium">
+                    <span>已购买 Grok Media Downloader Pro？享专属升级优惠。</span>
+                    <i data-lucide="chevron-down" class="chev w-5 h-5 text-slate-500 transition-transform"></i>
+                </summary>
+                <div class="px-6 pb-6 border-t border-slate-800 pt-5">
+                    <p class="text-sm text-slate-400 mb-4">输入你购买 <a href="/" class="underline decoration-slate-600 underline-offset-4 hover:decoration-slate-300">Grok Media Downloader</a> Pro 时收到的许可证密钥。月付享首月免费，终身方案立减 $10。每个密钥可使用一次。</p>
+                    <form id="upgrade-form" class="flex flex-col sm:flex-row gap-3" novalidate>
+                        <label class="sr-only" for="upgrade-key">Grok Media Downloader 许可证密钥</label>
+                        <input id="upgrade-key" type="text" autocomplete="off" spellcheck="false" placeholder="Grok Media Downloader 许可证密钥" required class="flex-1 min-w-0 bg-slate-950 border border-slate-700 rounded-xl px-4 py-3 text-white placeholder-slate-500 focus:outline-none focus:border-yellow-400">
+                        <label class="sr-only" for="upgrade-plan">方案</label>
+                        <select id="upgrade-plan" class="bg-slate-950 border border-slate-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-yellow-400">
+                            <option value="lifetime">终身方案，立减 $10</option>
+                            <option value="monthly">月付方案，首月免费</option>
+                        </select>
+                        <button type="submit" id="upgrade-submit" class="px-6 py-3 rounded-xl font-semibold btn-accent transition-colors whitespace-nowrap">兑换优惠</button>
+                    </form>
+                    <p id="upgrade-error" role="alert" class="hidden text-sm text-red-400 mt-3"></p>
+                </div>
+            </details>
+
+            <!-- Monthly subscribers: e-mail a link to their own Stripe Customer portal (POST /api/portal/request) -->
+            <div id="manage" class="mt-6 bg-slate-900/60 border border-slate-800 rounded-2xl px-6 py-6 scroll-mt-24">
+                <h3 class="text-slate-200 font-medium mb-2">管理你的订阅</h3>
+                <p class="text-sm text-slate-400 mb-4">月付订阅者：输入结账时使用的邮箱，我们会发送专属订阅管理链接，用于更换银行卡、查看发票或取消订阅（链接 15 分钟内有效）。</p>
+                <form id="manage-form" class="flex flex-col sm:flex-row gap-3" novalidate>
+                    <label class="sr-only" for="manage-email">结账时使用的邮箱</label>
+                    <input id="manage-email" type="email" name="email" autocomplete="email" inputmode="email" spellcheck="false" placeholder="结账时使用的邮箱" required class="flex-1 min-w-0 bg-slate-950 border border-slate-700 rounded-xl px-4 py-3 text-white placeholder-slate-500 focus:outline-none focus:border-yellow-400">
+                    <button type="submit" id="manage-submit" class="px-6 py-3 rounded-xl font-semibold bg-slate-800 hover:bg-slate-700 text-white transition-colors whitespace-nowrap disabled:opacity-60">发送链接</button>
+                </form>
+                <p id="manage-ok" role="status" class="hidden text-sm text-emerald-400 mt-3"></p>
+                <p id="manage-error" role="alert" class="hidden text-sm text-red-400 mt-3"></p>
+            </div>
+            <p class="text-xs text-slate-500 mt-6">价格以美元（USD）计价。结账通过 Kario Studio 扩展授权服务（api.kario-studio.com）转至 Stripe 完成。</p>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="py-20 lg:py-28 border-t border-slate-800/70 bg-slate-900/40">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl md:text-4xl font-bold mb-10">常见问题</h2>
+            <div class="space-y-3">
+                <details class="bg-slate-900 border border-slate-800 rounded-xl">
+                    <summary class="px-6 py-4 flex justify-between items-center font-medium text-white"><span>Grok Media Manager 和 Grok Media Downloader 有什么区别？</span><i data-lucide="chevron-down" class="chev w-5 h-5 text-slate-500 transition-transform flex-shrink-0 ml-4"></i></summary>
+                    <div class="px-6 pb-5 text-slate-400 border-t border-slate-800 pt-4">Grok Media Downloader 负责把文件从 Grok 导出，是一款下载器。Grok Media Manager 负责整理媒体库：同步你创作的作品，进行标签、评分、分类、搜索与分组，并在本地硬盘保留副本。两者是独立的扩展程序，可同时搭配使用。</div>
+                </details>
+                <details class="bg-slate-900 border border-slate-800 rounded-xl">
+                    <summary class="px-6 py-4 flex justify-between items-center font-medium text-white"><span>我的数据存储在哪里？</span><i data-lucide="chevron-down" class="chev w-5 h-5 text-slate-500 transition-transform flex-shrink-0 ml-4"></i></summary>
+                    <div class="px-6 pb-5 text-slate-400 border-t border-slate-800 pt-4">保存在你的浏览器（IndexedDB）中；已保存的媒体文件与备份存放在你硬盘上自选的文件夹中。唯一的服务器请求是许可证校验。扩展程序内没有账号体系，也没有分析追踪，提示词和媒体文件绝不会离开你的设备。</div>
+                </details>
+                <details class="bg-slate-900 border border-slate-800 rounded-xl">
+                    <summary class="px-6 py-4 flex justify-between items-center font-medium text-white"><span>Manager 会修改我 Grok 账号里的哪些内容？</span><i data-lucide="chevron-down" class="chev w-5 h-5 text-slate-500 transition-transform flex-shrink-0 ml-4"></i></summary>
+                    <div class="px-6 pb-5 text-slate-400 border-t border-slate-800 pt-4">仅限你的标签。标签会与你的 Grok 收藏双向同步：你在 Manager 中添加或移除标签时，Grok 端也会同步更新。媒体文件、提示词、对话标题、评分、分类和备注绝不会写回 Grok。</div>
+                </details>
+                <details class="bg-slate-900 border border-slate-800 rounded-xl">
+                    <summary class="px-6 py-4 flex justify-between items-center font-medium text-white"><span>免费版和 Pro 有什么区别？</span><i data-lucide="chevron-down" class="chev w-5 h-5 text-slate-500 transition-transform flex-shrink-0 ml-4"></i></summary>
+                    <div class="px-6 pb-5 text-slate-400 border-t border-slate-800 pt-4">免费版包含完整媒体库同步、浏览被动捕获、无限标签、评分、备注、搜索、筛选、四种视图、分组、对话标题、提示词补抓与 Chrome 下载，单画廊视图最多显示前 1,000 项，支持 3 个分类。Pro 解除作品数与分类数限制，并新增 Save to Local 本地保存与 Backup &amp; Restore 备份还原。</div>
+                </details>
+                <details class="bg-slate-900 border border-slate-800 rounded-xl">
+                    <summary class="px-6 py-4 flex justify-between items-center font-medium text-white"><span>付款后如何激活 Pro？</span><i data-lucide="chevron-down" class="chev w-5 h-5 text-slate-500 transition-transform flex-shrink-0 ml-4"></i></summary>
+                    <div class="px-6 pb-5 text-slate-400 border-t border-slate-800 pt-4">付款成功页面会显示 <span class="ui">Activate in Grok Media Manager</span> 按钮，一键开启 Pro。你也可以点击 Chrome 工具栏的 Grok Media Manager 图标 → <span class="ui">Open Manager</span>，将密钥粘贴到左侧栏底部的 <span class="ui">License</span> 中并点击 <span class="ui">Activate</span>。</div>
+                </details>
+                <details class="bg-slate-900 border border-slate-800 rounded-xl">
+                    <summary class="px-6 py-4 flex justify-between items-center font-medium text-white"><span>如何取消月付订阅？</span><i data-lucide="chevron-down" class="chev w-5 h-5 text-slate-500 transition-transform flex-shrink-0 ml-4"></i></summary>
+                    <div class="px-6 pb-5 text-slate-400 border-t border-slate-800 pt-4">使用本页的<a href="#manage" class="underline decoration-slate-600 underline-offset-4 hover:text-white">管理你的订阅</a>表单：输入结账邮箱，我们会发送专属订阅页面链接，可在其中取消、换卡或查看账单。取消后 Pro 仍有效至当前计费周期结束。也可发邮件至 <a href="mailto:support@kario-studio.com" class="underline decoration-slate-600 underline-offset-4 hover:text-white">support@kario-studio.com</a> 由我们代为取消。</div>
+                </details>
+                <details class="bg-slate-900 border border-slate-800 rounded-xl">
+                    <summary class="px-6 py-4 flex justify-between items-center font-medium text-white"><span>退款政策是什么？</span><i data-lucide="chevron-down" class="chev w-5 h-5 text-slate-500 transition-transform flex-shrink-0 ml-4"></i></summary>
+                    <div class="px-6 pb-5 text-slate-400 border-t border-slate-800 pt-4">购买后 7 天内可全额退款。请将许可证邮件中的订单号发至 <a href="mailto:support@kario-studio.com" class="underline decoration-slate-600 underline-offset-4 hover:text-white">support@kario-studio.com</a>，我们会在 Stripe 为你办理退款。退款后对应许可证将停止生效。</div>
+                </details>
+                <details class="bg-slate-900 border border-slate-800 rounded-xl">
+                    <summary class="px-6 py-4 flex justify-between items-center font-medium text-white"><span>支持哪些语言？</span><i data-lucide="chevron-down" class="chev w-5 h-5 text-slate-500 transition-transform flex-shrink-0 ml-4"></i></summary>
+                    <div class="px-6 pb-5 text-slate-400 border-t border-slate-800 pt-4">支持 English、繁體中文、简体中文、日本語、한국어、Deutsch 与 Español。扩展程序会自动跟随 Chrome 界面语言。</div>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox for screenshots -->
+    <dialog id="shot-dialog" class="shot-dialog" aria-labelledby="shot-title">
+        <div class="shot-frame">
+            <div class="shot-media">
+                <img id="shot-img" src="" alt="" width="1280" height="800" decoding="async">
+            </div>
+            <div class="shot-text">
+                <p id="shot-count" class="text-xs text-slate-500"></p>
+                <h3 id="shot-title" class="text-xl font-bold text-white mt-1"></h3>
+                <p id="shot-chips" class="mt-3"></p>
+                <div id="shot-desc" class="mt-4 text-sm text-slate-300 leading-relaxed space-y-3"></div>
+                <div class="mt-8 flex items-center gap-2">
+                    <button type="button" id="shot-prev" class="shot-nav" aria-label="上一张截图"><i data-lucide="arrow-left" class="w-4 h-4"></i>上一张</button>
+                    <button type="button" id="shot-next" class="shot-nav" aria-label="下一张截图">下一张<i data-lucide="arrow-right" class="w-4 h-4"></i></button>
+                </div>
+            </div>
+            <button type="button" id="shot-close" class="shot-close" aria-label="关闭"><i data-lucide="x" class="w-5 h-5"></i></button>
+        </div>
+    </dialog>
+    </main>
+
+    <footer class="bg-slate-950 border-t border-slate-900 py-10 text-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row md:items-center md:justify-between gap-4 text-slate-500">
+            <p>© 2026 <a href="https://www.kario-studio.com" target="_blank" rel="noopener noreferrer" class="hover:text-white">Kario LLC</a> · Grok Media Manager 与 xAI 或 Grok 无关。</p>
+            <nav class="flex flex-wrap gap-x-5 gap-y-2" aria-label="Footer">
+                <a href="/manager/privacy.html" class="hover:text-white">隐私政策（EN）</a>
+                <a href="#pricing" class="hover:text-white">价格</a>
+                <a href="/manager/" class="hover:text-white" hreflang="en">English</a>
+                <a href="/" class="hover:text-white">Grok Media Downloader</a>
+                <a href="https://www.kario-studio.com" target="_blank" rel="noopener noreferrer" class="hover:text-white">Kario Studio</a>
+            </nav>
+        </div>
+    </footer>
+
+    <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 hidden bg-slate-800 border border-slate-700 text-white px-6 py-3 rounded-lg shadow-2xl text-sm"></div>
+
+    <script>
+        var IS_LOCALHOST = location.hostname === 'localhost' || location.hostname === '127.0.0.1';
+        var CHECKOUT_API_BASE = IS_LOCALHOST ? 'https://grok-media-manager-api.vercel.app' : 'https://api.kario-studio.com';
+        var GMM_ITEMS = {
+            monthly: { item_id: 'gmm_pro_monthly', item_name: 'Grok Media Manager Pro Monthly', price: 3, quantity: 1 },
+            lifetime: { item_id: 'gmm_pro_lifetime', item_name: 'Grok Media Manager Pro Lifetime', price: 40, quantity: 1 }
+        };
+        function toast(text) {
+            var el = document.getElementById('toast');
+            el.textContent = text; el.classList.remove('hidden');
+            clearTimeout(toast.t); toast.t = setTimeout(function () { el.classList.add('hidden'); }, 2500);
+        }
+        function trackCta(name, destination) {
+            if (typeof gtag === 'function') gtag('event', 'cta_click', { cta_name: name, cta_destination: destination, product: 'gmm' });
+        }
+        var UTM_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'];
+        var UTM_STORE = 'gmm_utm', UTM_TTL_MS = 30 * 24 * 60 * 60 * 1000;
+        function cleanUtm(v) { return (typeof v === 'string' && /^[A-Za-z0-9_.-]{1,64}$/.test(v)) ? v : ''; }
+        function pickUtm(source, get) {
+            var tags = {}, found = false;
+            UTM_KEYS.forEach(function (k) { var v = cleanUtm(get(source, k)); if (v) { tags[k] = v; found = true; } });
+            return found ? tags : null;
+        }
+        function savedUtm() {
+            try {
+                var saved = JSON.parse(localStorage.getItem(UTM_STORE) || 'null');
+                if (saved && saved.tags && typeof saved.t === 'number' && Date.now() - saved.t < UTM_TTL_MS) {
+                    return pickUtm(saved.tags, function (o, k) { return o[k]; });
+                }
+            } catch (e) { /* storage blocked or corrupt */ }
+            return null;
+        }
+        var LANDING_UTM = pickUtm(new URLSearchParams(location.search), function (p, k) { return p.get(k); });
+        if (LANDING_UTM && !savedUtm()) {
+            try { localStorage.setItem(UTM_STORE, JSON.stringify({ t: Date.now(), tags: LANDING_UTM })); } catch (e) { /* storage blocked */ }
+        }
+        function currentCampaign() { return savedUtm() || LANDING_UTM || {}; }
+        function applyCampaignToStoreLinks() {
+            var campaign = currentCampaign(), keys = Object.keys(campaign);
+            document.querySelectorAll('a[href^="https://chromewebstore.google.com/detail/grok-media-manager/"]').forEach(function (a) {
+                if (!a.dataset.ownHref) a.dataset.ownHref = a.href;
+                if (!keys.length) { a.href = a.dataset.ownHref; return; }
+                var url = new URL(a.dataset.ownHref);
+                UTM_KEYS.forEach(function (k) { url.searchParams.delete(k); });
+                keys.forEach(function (k) { url.searchParams.set(k, campaign[k]); });
+                a.href = url.toString();
+            });
+        }
+        applyCampaignToStoreLinks();
+        window.addEventListener('storage', function (e) { if (e.key === UTM_STORE || e.key === null) applyCampaignToStoreLinks(); });
+        ['click', 'auxclick'].forEach(function (type) {
+            document.addEventListener(type, function (e) {
+                if (e.target.closest && e.target.closest('a[href^="https://chromewebstore.google.com/detail/grok-media-manager/"]')) applyCampaignToStoreLinks();
+            }, true);
+        });
+        function openGmmCheckout(plan) {
+            var item = GMM_ITEMS[plan]; if (!item) return;
+            var query = { product: 'gmm', plan: plan, lang: 'zh-CN' }, campaign = currentCampaign();
+            Object.keys(campaign).forEach(function (k) { query[k] = campaign[k]; });
+            var url = CHECKOUT_API_BASE + '/api/checkout?' + new URLSearchParams(query).toString();
+            if (typeof gtag === 'function') {
+                gtag('event', 'add_to_cart', { currency: 'USD', value: item.price, items: [item] });
+                gtag('event', 'begin_checkout', { currency: 'USD', value: item.price, items: [item], payment_type: 'stripe_checkout', product: 'gmm' });
+            }
+            toast('正在前往安全结账页面…');
+            setTimeout(function () { window.location.assign(url); }, 500);
+        }
+        document.getElementById('upgrade-form').addEventListener('submit', async function (e) {
+            e.preventDefault();
+            var err = document.getElementById('upgrade-error'); err.classList.add('hidden');
+            var key = document.getElementById('upgrade-key').value.trim();
+            var plan = document.getElementById('upgrade-plan').value;
+            if (!key) { err.textContent = '请先输入你的 Grok Media Downloader 许可证密钥。'; err.classList.remove('hidden'); return; }
+            var btn = document.getElementById('upgrade-submit'); btn.disabled = true;
+            try {
+                var res = await fetch(CHECKOUT_API_BASE + '/api/upgrade', {
+                    method: 'POST', headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(Object.assign({ license_key: key, plan: plan }, currentCampaign()))
+                });
+                var data = await res.json();
+                if (data.url) {
+                    if (typeof gtag === 'function') gtag('event', 'begin_checkout', { currency: 'USD', value: GMM_ITEMS[plan].price, items: [GMM_ITEMS[plan]], payment_type: 'stripe_checkout', product: 'gmm', upgrade: true });
+                    window.location.assign(data.url);
+                    return;
+                }
+                err.textContent = data.error || '该密钥无法用于此次升级优惠。';
+            } catch (ex) {
+                err.textContent = '网络错误，请稍后重试。';
+            }
+            err.classList.remove('hidden'); btn.disabled = false;
+        });
+
+        window.addEventListener('pageshow', function (e) { if (e.persisted) document.getElementById('upgrade-submit').disabled = false; });
+
+        document.getElementById('manage-form').addEventListener('submit', async function (e) {
+            e.preventDefault();
+            var ok = document.getElementById('manage-ok'), err = document.getElementById('manage-error');
+            ok.classList.add('hidden'); err.classList.add('hidden');
+            var input = document.getElementById('manage-email');
+            var email = input.value.trim();
+            if (!email || email.indexOf('@') < 1) { err.textContent = '请输入结账时使用的有效邮箱地址。'; err.classList.remove('hidden'); input.focus(); return; }
+            var btn = document.getElementById('manage-submit'), label = btn.textContent;
+            btn.disabled = true; btn.textContent = '发送中…';
+            try {
+                var res = await fetch(CHECKOUT_API_BASE + '/api/portal/request', {
+                    method: 'POST', headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ email: email })
+                });
+                var data = await res.json().catch(function () { return {}; });
+                if (res.ok) {
+                    ok.textContent = data.message || '如果该邮箱存在 Grok Media Manager 订阅，我们已向其发送订阅管理链接（15 分钟内有效）。';
+                    ok.classList.remove('hidden');
+                    if (typeof gtag === 'function') gtag('event', 'portal_link_request', { product: 'gmm' });
+                } else if (res.status === 429) {
+                    err.textContent = '尝试次数过多，请稍等一分钟后再试。';
+                    err.classList.remove('hidden');
+                } else {
+                    err.textContent = data.error || '订阅管理服务暂时不可用，请稍后重试。';
+                    err.classList.remove('hidden');
+                }
+            } catch (ex) {
+                err.textContent = '订阅管理服务暂时不可用，请稍后重试。';
+                err.classList.remove('hidden');
+            }
+            btn.disabled = false; btn.textContent = label;
+        });
+
+        (function () {
+            var box = document.getElementById('walkthrough');
+            var play = document.getElementById('walkthrough-play');
+            if (!box || !play) return;
+            play.addEventListener('click', function () {
+                var f = document.createElement('iframe');
+                f.src = 'https://www.youtube-nocookie.com/embed/MGLyww0HNMI?autoplay=1&rel=0';
+                f.title = 'Grok Media Manager 演示视频';
+                f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+                f.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
+                f.className = 'absolute inset-0 w-full h-full border-0';
+                box.replaceChild(f, play);
+                if (typeof gtag === 'function') gtag('event', 'video_start', { video_title: 'Grok Media Manager walkthrough', video_provider: 'youtube', product: 'gmm' });
+            });
+        })();
+
+        (function () {
+            var dlg = document.getElementById('shot-dialog');
+            if (!dlg || typeof dlg.showModal !== 'function') return;
+            var figs = Array.prototype.slice.call(document.querySelectorAll('figure[data-shot]'));
+            var img = document.getElementById('shot-img'), title = document.getElementById('shot-title'),
+                chips = document.getElementById('shot-chips'), desc = document.getElementById('shot-desc'),
+                count = document.getElementById('shot-count'), closeBtn = document.getElementById('shot-close');
+            var cur = 0, opener = null;
+            function show(i) {
+                cur = (i + figs.length) % figs.length;
+                var f = figs[cur], src = f.querySelector('img');
+                var full = src.getAttribute('data-full') || src.getAttribute('src');
+                img.removeAttribute('srcset');
+                img.src = full;
+                img.srcset = src.getAttribute('src') + ' 1280w, ' + full + ' 2560w';
+                img.sizes = '(min-width: 1024px) calc(100vw - 380px), 100vw';
+                img.alt = src.alt;
+                title.innerHTML = f.querySelector('h3').innerHTML;
+                chips.innerHTML = '';
+                f.querySelectorAll('figcaption .ui, figcaption .accent').forEach(function (c) { chips.appendChild(c.cloneNode(true)); chips.appendChild(document.createTextNode(' ')); });
+                desc.innerHTML = f.querySelector('.shot-more').innerHTML;
+                count.textContent = (cur + 1) + ' / ' + figs.length;
+                dlg.querySelector('.shot-frame').scrollTop = 0;
+                if (typeof gtag === 'function') gtag('event', 'view_screenshot', { product: 'gmm', screenshot: full.split('/').pop() });
+            }
+            figs.forEach(function (f, i) {
+                f.querySelector('.shot-btn').addEventListener('click', function () {
+                    opener = this; show(i); dlg.showModal(); closeBtn.focus();
+                });
+            });
+            document.getElementById('shot-prev').addEventListener('click', function () { show(cur - 1); });
+            document.getElementById('shot-next').addEventListener('click', function () { show(cur + 1); });
+            closeBtn.addEventListener('click', function () { dlg.close(); });
+            dlg.addEventListener('keydown', function (e) {
+                if (e.key === 'ArrowRight') { e.preventDefault(); show(cur + 1); }
+                if (e.key === 'ArrowLeft') { e.preventDefault(); show(cur - 1); }
+            });
+            dlg.addEventListener('click', function (e) { if (e.target === dlg || e.target.classList.contains('shot-media')) dlg.close(); });
+            dlg.addEventListener('close', function () { img.removeAttribute('src'); img.removeAttribute('srcset'); if (opener) opener.focus(); });
+        })();
+        document.addEventListener('DOMContentLoaded', function () { if (window.lucide) lucide.createIcons(); });
+    </script>
+</body>
+
+</html>

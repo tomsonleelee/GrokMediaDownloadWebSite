@@ -426,6 +426,9 @@ function localizeFooterLanguageLinks() {
     document.querySelectorAll('#footer-lang-links a[data-lang]').forEach(a => {
         const prefix = prefixMap[a.dataset.lang];
         if (prefix !== undefined) a.setAttribute('href', prefix + basePath);
+        a.addEventListener('click', () => {
+            try { localStorage.setItem('gmd_lang_pref', a.dataset.lang); } catch (e) {}
+        });
     });
 }
 

@@ -1,0 +1,1023 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script>
+        // GA4: never load or send from local dev/test hosts (localhost, 127.0.0.1). Production only.
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        if (location.hostname === 'localhost' || location.hostname === '127.0.0.1') {
+            window['ga-disable-G-6YPN8563C6'] = true;
+        } else {
+            var gtagScript = document.createElement('script'); gtagScript.async = true;
+            gtagScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-6YPN8563C6';
+            document.head.appendChild(gtagScript);
+        }
+        gtag('js', new Date());
+        gtag('config', 'G-6YPN8563C6');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grok Media Manager — Organiza, etiqueta y busca tu biblioteca de Grok Imagine | Extensión de Chrome</title>
+    <meta name="description" content="Grok Media Manager es una extensión de Chrome que sincroniza todo lo que creaste en Grok Imagine en un espacio propio: etiquetas sincronizadas en dos sentidos con tus colecciones de Grok, categorías, valoraciones, notas, búsqueda por prompt, cuatro vistas y archivos guardados en tu disco. Gratis, Pro $3/mes o $40 pago único.">
+    <meta name="keywords" content="grok media manager, biblioteca grok imagine, organizar imágenes grok, etiquetas grok, buscar prompts grok, copia de seguridad grok, extensión chrome">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Kario Studio">
+
+    <!-- Canonical -->
+    <link rel="canonical" href="https://grokmedia.kario-studio.com/manager/es/">
+
+    <!-- Hreflang -->
+    <link rel="alternate" hreflang="en" href="https://grokmedia.kario-studio.com/manager/">
+    <link rel="alternate" hreflang="zh-TW" href="https://grokmedia.kario-studio.com/manager/zh-TW/">
+    <link rel="alternate" hreflang="zh-CN" href="https://grokmedia.kario-studio.com/manager/zh-CN/">
+    <link rel="alternate" hreflang="ja" href="https://grokmedia.kario-studio.com/manager/ja/">
+    <link rel="alternate" hreflang="ko" href="https://grokmedia.kario-studio.com/manager/ko/">
+    <link rel="alternate" hreflang="de" href="https://grokmedia.kario-studio.com/manager/de/">
+    <link rel="alternate" hreflang="es" href="https://grokmedia.kario-studio.com/manager/es/">
+    <link rel="alternate" hreflang="x-default" href="https://grokmedia.kario-studio.com/manager/">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://grokmedia.kario-studio.com/manager/es/">
+    <meta property="og:title" content="Grok Media Manager — tu biblioteca de Grok Imagine, en orden">
+    <meta property="og:description" content="Sincroniza, etiqueta, valora, clasifica y busca todo lo que hiciste en Grok Imagine. Etiquetas sincronizadas con tus colecciones de Grok y archivos en tu propio disco. Gratis, Pro $3/mes o $40 una vez.">
+    <meta property="og:image" content="https://grokmedia.kario-studio.com/assets/og-manager.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:locale" content="es_ES">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Grok Media Manager — tu biblioteca de Grok Imagine, en orden">
+    <meta name="twitter:description" content="Sincroniza, etiqueta, valora, clasifica y busca tu biblioteca de Grok Imagine. Gratis, Pro $3/mes o $40 pago único.">
+    <meta name="twitter:image" content="https://grokmedia.kario-studio.com/assets/og-manager.jpg">
+
+    <!-- Schema.org - SoftwareApplication -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Grok Media Manager",
+  "operatingSystem": "Chrome",
+  "applicationCategory": "UtilitiesApplication",
+  "applicationSubCategory": "Browser Extension",
+  "description": "Extensión de Chrome que sincroniza tu biblioteca de Grok Imagine en un espacio de trabajo local: etiquetas sincronizadas con colecciones de Grok, categorías, valoraciones, notas, búsqueda por prompt, cuatro vistas de galería y guardado en disco local.",
+  "url": "https://grokmedia.kario-studio.com/manager/es/",
+  "installUrl": "https://chromewebstore.google.com/detail/grok-media-manager/dkfndiamgeiefohlonpjipakclppgeik",
+  "image": "https://grokmedia.kario-studio.com/assets/og-manager.jpg",
+  "screenshot": "https://grokmedia.kario-studio.com/assets/manager/overview-1600.jpg",
+  "author": {
+    "@type": "Organization",
+    "name": "Kario Studio",
+    "url": "https://www.kario-studio.com"
+  },
+  "offers": [
+    {
+      "@type": "Offer",
+      "name": "Free",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    {
+      "@type": "Offer",
+      "name": "Pro Monthly",
+      "price": "3",
+      "priceCurrency": "USD"
+    },
+    {
+      "@type": "Offer",
+      "name": "Pro Lifetime",
+      "price": "40",
+      "priceCurrency": "USD"
+    }
+  ],
+  "inLanguage": [
+    "en",
+    "zh-TW",
+    "zh-CN",
+    "ja",
+    "ko",
+    "de",
+    "es"
+  ]
+}
+    </script>
+
+    <!-- Schema.org - BreadcrumbList -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Inicio",
+      "item": "https://grokmedia.kario-studio.com/es/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Grok Media Manager",
+      "item": "https://grokmedia.kario-studio.com/manager/es/"
+    }
+  ]
+}
+    </script>
+
+    <!-- Schema.org - FAQPage -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿En qué se diferencia Grok Media Manager de Grok Media Downloader?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Grok Media Downloader extrae archivos de Grok: es un descargador. Grok Media Manager organiza la biblioteca: sincroniza lo que creaste, te permite etiquetar, valorar, clasificar, buscar y agrupar, y guardar copias en tu disco. Son dos extensiones independientes que funcionan juntas."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Dónde se guardan mis datos?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "En tu navegador (IndexedDB) y, en el caso de medios guardados y copias de seguridad, en una carpeta de tu disco que tú eliges. La única llamada al servidor es la validación de licencia. No hay cuentas ni analítica dentro de la extensión; tus prompts y archivos nunca salen de tu dispositivo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué cambia el Manager en Grok?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Solo tus etiquetas. Se sincronizan en dos sentidos con tus colecciones de Grok. Los archivos, prompts, títulos de conversación, valoraciones, categorías y notas nunca se escriben en Grok."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué es gratis y qué necesita Pro?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Gratis: sincronización completa, captura pasiva, etiquetas ilimitadas, valoraciones, notas, búsqueda, filtros, cuatro vistas, agrupación, títulos de conversación, recuperación de prompts y descargas de Chrome, hasta 1.000 elementos en una vista de galería y 3 categorías. Pro elimina los límites y añade Save to Local y Backup & Restore."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo activo Pro después de pagar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La página de confirmación muestra un botón «Activate in Grok Media Manager»; un clic activa Pro. También puedes abrir el icono en Chrome → Open Manager, pegar la clave en License abajo a la izquierda y pulsar Activate."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo cancelo el plan Mensual?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Usa el formulario «Gestionar tu suscripción» (#manage) en esta página: introduce el correo del pago y recibirás un enlace para cancelar, cambiar de tarjeta o ver facturas. Pro sigue activo hasta el final del periodo actual. También puedes escribir a support@kario-studio.com."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cuál es la política de reembolso?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Reembolso completo dentro de los 7 días posteriores a la compra. Envía el número de pedido de tu correo de licencia a support@kario-studio.com y lo reembolsaremos en Stripe. Una licencia reembolsada deja de funcionar."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué idiomas admite?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Inglés, chino tradicional, chino simplificado, japonés, coreano, alemán y español. La extensión sigue el idioma de interfaz de Chrome."
+      }
+    }
+  ]
+}
+    </script>
+
+    <!-- Schema.org - VideoObject -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": "Grok Media Manager – organiza, etiqueta y busca tu biblioteca de Grok Imagine",
+  "description": "Recorrido de dos minutos por la extensión de Chrome Grok Media Manager: sincronización, etiquetas, valoraciones, búsqueda por prompt y guardado local.",
+  "thumbnailUrl": "https://grokmedia.kario-studio.com/assets/manager/walkthrough-poster.jpg",
+  "uploadDate": "2026-11-18",
+  "duration": "PT2M3S",
+  "embedUrl": "https://www.youtube-nocookie.com/embed/MGLyww0HNMI",
+  "contentUrl": "https://www.youtube.com/watch?v=MGLyww0HNMI",
+  "inLanguage": "en",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Kario Studio",
+    "url": "https://www.kario-studio.com"
+  }
+}
+    </script>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+
+    <link rel="icon" href="/assets/manager/gmm-favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/manager/gmm-favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/manager/gmm-favicon-16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/manager/gmm-apple-touch-icon.png">
+    <link rel="stylesheet" href="/css/styles.css?v=20261119">
+    <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+
+    <script src="https://unpkg.com/lucide@1.7.0/dist/umd/lucide.min.js" integrity="sha384-CykfT8/c0napBs4OEPBYSNzMhNhJUvjNEulxWZVAK+p2D3vEfYGg9zyOd8bzqyNO" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    <style>
+        :root {
+            --gmm-accent: #F5C542;
+            --gmm-accent-deep: #E8B92F;
+            --gmm-ink: #0b0f1a;
+        }
+        body { font-family: 'Inter', 'Noto Sans TC', 'Noto Sans SC', 'Noto Sans JP', 'Noto Sans KR', sans-serif; scroll-behavior: smooth; }
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #0f172a; }
+        ::-webkit-scrollbar-thumb { background: #334155; border-radius: 4px; }
+        .accent { color: var(--gmm-accent); }
+        .btn-accent { background: var(--gmm-accent); color: var(--gmm-ink); }
+        .btn-accent:hover { background: var(--gmm-accent-deep); }
+        .ring-accent { border-color: rgba(245, 197, 66, 0.45); }
+        .hero-wash { background: radial-gradient(60% 50% at 70% 20%, rgba(245,197,66,0.10) 0%, rgba(0,0,0,0) 70%); }
+
+        .ledger > div { display: grid; grid-template-columns: 1fr; gap: 6px; padding: 18px 0; border-top: 1px solid #1e293b; }
+        @media (min-width: 768px) { .ledger > div { grid-template-columns: 220px 1fr; gap: 24px; } }
+        .ledger > div:last-child { border-bottom: 1px solid #1e293b; }
+        .ui { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; padding: 1px 6px; border-radius: 4px; background: #1e293b; color: #e2e8f0; white-space: nowrap; }
+
+        .shot-btn { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; position: relative; border-radius: 12px; text-align: left; }
+        .shot-btn:focus-visible { outline: 2px solid var(--gmm-accent); outline-offset: 3px; }
+        .shot-btn img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid #1e293b; transition: border-color .15s; }
+        .shot-btn:hover img, .shot-btn:focus-visible img { border-color: rgba(245,197,66,.6); }
+        .shot-zoom { position: absolute; right: 10px; bottom: 10px; display: inline-flex; align-items: center; gap: 6px; padding: 4px 8px; border-radius: 6px; background: rgba(2,6,23,.8); color: #e2e8f0; font-size: 11px; font-weight: 600; border: 1px solid #334155; }
+        .shot-dialog { border: 0; padding: 0; margin: 0; background: transparent; max-width: none; max-height: none; width: 100vw; height: 100vh; color: #f8fafc; }
+        .shot-dialog::backdrop { background: rgba(2,6,23,.94); }
+        .shot-frame { position: relative; display: grid; grid-template-columns: 1fr; width: min(1480px, 100vw); height: 100vh; margin: 0 auto; overflow: auto; background: #020617; }
+        .shot-media { display: flex; align-items: center; justify-content: center; padding: 60px 16px 8px; min-width: 0; }
+        .shot-media img { max-width: 100%; max-height: 60vh; width: auto; height: auto; border-radius: 10px; border: 1px solid #1e293b; background: #0b0f1a; }
+        .shot-text { padding: 20px 20px 40px; }
+        .shot-nav { display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border-radius: 8px; border: 1px solid #334155; background: #0f172a; color: #e2e8f0; font-size: 14px; font-weight: 500; }
+        .shot-nav:hover { border-color: #64748b; }
+        .shot-nav:focus-visible, .shot-close:focus-visible { outline: 2px solid var(--gmm-accent); outline-offset: 2px; }
+        .shot-close { position: fixed; top: 12px; right: 12px; width: 40px; height: 40px; display: inline-flex; align-items: center; justify-content: center; border-radius: 999px; border: 1px solid #334155; background: #0f172a; color: #e2e8f0; z-index: 2; }
+        @media (min-width: 1024px) {
+            .shot-frame { grid-template-columns: minmax(0, 1fr) 380px; overflow: hidden; }
+            .shot-media { padding: 24px; }
+            .shot-media img { max-height: calc(100vh - 48px); }
+            .shot-frame { background: transparent; }
+            .shot-text { overflow: auto; background: #0f172a; border-left: 1px solid #1e293b; padding: 28px 28px 40px; }
+        }
+        body:has(dialog[open]) { overflow: hidden; }
+        @media (prefers-reduced-motion: no-preference) { .shot-dialog[open] { animation: shot-in .18s ease-out; } }
+        @keyframes shot-in { from { opacity: 0; } to { opacity: 1; } }
+        details > summary { list-style: none; cursor: pointer; }
+        details > summary::-webkit-details-marker { display: none; }
+        details[open] .chev { transform: rotate(180deg); }
+        .gmm-lang-select { appearance: none; background: #0f172a url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%2394a3b8' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 8px center; border: 1px solid #334155; color: #cbd5e1; border-radius: 8px; padding: 5px 26px 5px 10px; font-size: 13px; font-weight: 500; cursor: pointer; line-height: 1.3; }
+        .gmm-lang-select:hover, .gmm-lang-select:focus-visible { border-color: var(--gmm-accent); color: #ffffff; outline: none; }
+        .gmm-lang-select--sm { font-size: 12px; padding: 4px 24px 4px 8px; }
+    </style>
+</head>
+
+<body class="bg-slate-950 text-slate-50 antialiased selection:bg-yellow-400 selection:text-slate-950">
+
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:bg-yellow-400 focus:text-slate-950 focus:px-4 focus:py-2 focus:rounded-lg">Ir al contenido principal</a>
+
+    <nav class="fixed w-full z-50 top-0 left-0 border-b border-slate-800/50 bg-slate-950/80 backdrop-blur-md" aria-label="Main">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <a href="/manager/es/" class="flex items-center gap-2">
+                    <span class="w-8 h-8 rounded-lg flex items-center justify-center btn-accent shadow-lg shadow-yellow-500/10"><i data-lucide="layout-grid" class="w-5 h-5"></i></span>
+                    <span class="font-bold text-lg tracking-tight">Grok Media Manager</span>
+                </a>
+                <div class="hidden md:flex items-center gap-5 text-sm font-medium text-slate-300">
+                    <a href="#features" class="hover:text-white">Funciones</a>
+                    <a href="#how" class="hover:text-white">Cómo funciona</a>
+                    <a href="/manager/privacy.html" class="hover:text-white">Privacidad</a>
+                    <a href="#pricing" class="hover:text-white">Precios</a>
+                    <a href="#faq" class="hover:text-white">Preguntas</a>
+                    <select class="gmm-lang-select" aria-label="Idioma"><option value="en">English</option><option value="zh-TW">繁體中文</option><option value="zh-CN">简体中文</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="de">Deutsch</option><option value="es" selected>Español</option></select>
+                    <a href="/es/" class="text-slate-500 hover:text-slate-300" title="La extensión hermana: un descargador">Grok Media Downloader</a>
+                </div>
+                <div class="md:hidden flex items-center gap-3">
+                    <select class="gmm-lang-select gmm-lang-select--sm" aria-label="Idioma"><option value="en">English</option><option value="zh-TW">繁體中文</option><option value="zh-CN">简体中文</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="de">Deutsch</option><option value="es" selected>Español</option></select>
+                    <a href="#pricing" class="text-sm font-semibold accent">Precios</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main id="main-content">
+
+    <section class="relative pt-28 pb-16 lg:pt-40 lg:pb-24 overflow-hidden">
+        <div class="absolute inset-0 hero-wash"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-5">
+                    <p class="text-sm text-slate-400 mb-5">Extensión de Chrome para Grok Imagine · Gratis, Pro $3/mes o $40 una vez</p>
+                    <h1 class="text-4xl md:text-5xl xl:text-6xl font-extrabold tracking-tight leading-tight mb-6">
+                        Todo lo que creaste en Grok Imagine, <span class="accent">en orden.</span>
+                    </h1>
+                    <p class="text-lg text-slate-400 leading-relaxed mb-8 max-w-xl">
+                        Grok Media Manager sincroniza tu biblioteca en un espacio que te pertenece. Etiqueta, valora, clasifica en categorías, busca por prompt, agrupa por conversación y conserva los archivos en tu propio disco.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-3 mb-6">
+                        <a href="https://chromewebstore.google.com/detail/grok-media-manager/dkfndiamgeiefohlonpjipakclppgeik?utm_source=grokmedia_manager_page&amp;utm_medium=website&amp;utm_campaign=manager&amp;utm_content=hero" target="_blank" rel="noopener" id="cta-chrome" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl font-semibold btn-accent transition-colors" onclick="trackCta('add_to_chrome', this.href)">
+                            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><line x1="21.17" y1="8" x2="12" y2="8"/><line x1="3.95" y1="6.06" x2="8.54" y2="14"/><line x1="10.88" y1="21.94" x2="15.46" y2="14"/></svg>
+                            Añadir a Chrome, gratis
+                        </a>
+                        <a href="#pricing" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl font-semibold bg-slate-800 hover:bg-slate-700 text-white transition-colors">Ver qué añade Pro</a>
+                    </div>
+                    <p class="text-sm text-slate-500">Sin cuenta. Nada se sube a servidores. Funciona en tu propia pestaña con sesión iniciada en grok.com.</p>
+                </div>
+
+                <div class="lg:col-span-7">
+                    <figure class="m-0">
+                        <img src="/assets/manager/overview-1600.jpg" srcset="/assets/manager/overview-1600.jpg 1600w, /assets/manager/overview-2560.jpg 2560w" sizes="(min-width: 1024px) 56vw, 100vw" width="1600" height="1000" fetchpriority="high" decoding="async" alt="Manager en pestaña completa: barra lateral con categorías y tarjeta de sincronización (Sync Full Library, Check for deleted items, Save All to Local), galería en vista cuadrícula con el prompt debajo de cada miniatura y selector Grid, List, Nest y Prompt." class="w-full h-auto rounded-xl border border-slate-800 shadow-2xl shadow-black/60">
+                        <figcaption class="text-xs text-slate-500 mt-3 text-center lg:text-right">La extensión en vista cuadrícula. Imágenes de demostración creadas para esta página.</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="video" class="py-16 lg:py-20 border-t border-slate-800/70">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-8">
+                <h2 class="text-3xl md:text-4xl font-bold mb-3">Míralo en dos minutos</h2>
+                <p class="text-slate-400 max-w-3xl mx-auto">Sincronizar la biblioteca, etiquetar y valorar, volver a encontrar un prompt, guardar copias en tu disco: toda la extensión en un recorrido breve.</p>
+            </div>
+            <div id="walkthrough" class="relative aspect-video rounded-2xl overflow-hidden border border-slate-800 shadow-2xl bg-slate-900">
+                <button type="button" id="walkthrough-play" class="group absolute inset-0 w-full h-full p-0 border-0 bg-transparent cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-yellow-400" aria-label="Reproducir el vídeo de recorrido (2 minutos, abre el reproductor de YouTube)">
+                    <img src="/assets/manager/walkthrough-poster.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Portada del vídeo: organiza tu biblioteca de Grok Imagine, extensión gratuita de Chrome junto a la vista cuadrícula." class="absolute inset-0 w-full h-full object-cover">
+                    <span class="absolute inset-0 bg-slate-950/30 group-hover:bg-slate-950/15 transition-colors"></span>
+                    <span class="sm:hidden absolute inset-0 flex items-center justify-center">
+                        <span class="inline-flex items-center justify-center w-14 h-14 rounded-full btn-accent shadow-xl"><i data-lucide="play" class="w-6 h-6"></i></span>
+                    </span>
+                    <span class="hidden sm:flex absolute bottom-8 right-8">
+                        <span class="inline-flex items-center gap-3 px-6 py-3 rounded-full btn-accent font-semibold text-base shadow-xl">
+                            <i data-lucide="play" class="w-5 h-5"></i>Ver recorrido<span class="text-slate-900/70 font-normal">2:03</span>
+                        </span>
+                    </span>
+                </button>
+            </div>
+            <p class="text-center text-slate-500 text-xs mt-3">Se carga desde YouTube en modo de privacidad mejorada al pulsar reproducir. Música: <a href="https://incompetech.com/music/royalty-free/" target="_blank" rel="noopener noreferrer" class="hover:text-slate-300 underline">"Easy Lemon" by Kevin MacLeod (incompetech.com)</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer" class="hover:text-slate-300 underline">CC BY 4.0</a></p>
+        </div>
+    </section>
+
+    <section class="py-12 border-y border-slate-800/70 bg-slate-900/40">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-8 text-sm">
+            <div>
+                <p class="font-semibold text-white mb-1">Grok Media Manager organiza la biblioteca.</p>
+                <p class="text-slate-400">Sincroniza lo que creaste para etiquetarlo, valorarlo, clasificarlo, buscarlo y agruparlo. Guarda copias en tu disco para que un borrado en Grok no signifique perder el archivo.</p>
+            </div>
+            <div>
+                <p class="font-semibold text-white mb-1"><a href="/es/" class="underline decoration-slate-600 underline-offset-4 hover:decoration-slate-300">Grok Media Downloader</a> saca los archivos de Grok.</p>
+                <p class="text-slate-400">Un descargador para exportación masiva, mejoras HD y colas de generación de vídeo. Son dos extensiones separadas y funcionan juntas sin problema.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="screens" class="py-20 lg:py-28">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl md:text-4xl font-bold mb-3">Seis formas de ver la misma biblioteca</h2>
+            <p class="text-slate-400 mb-12 max-w-2xl">Cada imagen de esta página es la propia extensión. Haz clic en cualquiera para verla en grande con todos los detalles; los nombres de los controles coinciden con la interfaz.</p>
+            <div class="grid md:grid-cols-2 gap-x-8 gap-y-12">
+                <figure data-shot>
+                    <button type="button" class="shot-btn" aria-haspopup="dialog" aria-label="Ampliar: El panel de detalles">
+                        <img src="/assets/manager/detail-1280.jpg" data-full="/assets/manager/detail-2560.jpg" width="1280" height="800" loading="lazy" decoding="async" alt="Panel de detalles de un elemento seleccionado: botones Download, Save to Local y Open on Grok, prompt, etiqueta con Synced with Grok, cinco estrellas, categoría, nota y propiedades del archivo.">
+                        <span class="shot-zoom" aria-hidden="true"><i data-lucide="maximize-2" class="w-3.5 h-3.5"></i>Ampliar</span>
+                    </button>
+                    <figcaption class="mt-4">
+                        <h3 class="font-semibold text-white">El panel de detalles</h3>
+                        <p class="text-sm text-slate-400 mt-1">Un elemento seleccionado. La etiqueta viene de Grok; la valoración, la categoría y la nota viven solo en el Manager.</p>
+                        <p class="mt-2"><span class="ui">Rating</span> <span class="ui">Notes</span> <span class="ui">Category</span></p>
+                        <div class="shot-more hidden">
+                            <p>Haz clic en cualquier elemento y el panel derecho se llena al instante. Arriba hay tres botones: <b>Download</b> mediante descargas de Chrome, <b>Save to Local</b> en tu carpeta de medios (Pro) y <b>Open on Grok</b>.</p>
+                            <p>Debajo aparecen el prompt con botón de copia y las etiquetas. Una etiqueta marcada como <b>Synced with Grok</b> corresponde a una de tus colecciones de Grok: añadirla o quitarla aquí también cambia Grok. Valoración, categoría y notas están en <b>Only in Media Manager</b> y nunca salen de tu dispositivo.</p>
+                            <p>Las propiedades muestran tipo, origen (generado o subido), fuente, modelo, formato, dimensiones, tamaño, fecha de creación y si existe copia local.</p>
+                        </div>
+                    </figcaption>
+                </figure>
+                <figure data-shot>
+                    <button type="button" class="shot-btn" aria-haspopup="dialog" aria-label="Ampliar: Selecciona varios, etiqueta de una vez">
+                        <img src="/assets/manager/bulk-tags-1280.jpg" data-full="/assets/manager/bulk-tags-2560.jpg" width="1280" height="800" loading="lazy" decoding="async" alt="Cuatro elementos seleccionados con la ventana Manage Tags abierta mostrando la etiqueta Landscape en 4 de 4 y un campo para añadir una nueva.">
+                        <span class="shot-zoom" aria-hidden="true"><i data-lucide="maximize-2" class="w-3.5 h-3.5"></i>Ampliar</span>
+                    </button>
+                    <figcaption class="mt-4">
+                        <h3 class="font-semibold text-white">Selecciona varios, etiqueta de una vez</h3>
+                        <p class="text-sm text-slate-400 mt-1">Cuatro seleccionados. Una etiqueta, una categoría o una valoración se aplica a todos al mismo tiempo.</p>
+                        <p class="mt-2"><span class="ui">Select All</span> <span class="ui">Manage Tags</span></p>
+                        <div class="shot-more hidden">
+                            <p>Haz clic para seleccionar elementos, Shift o Ctrl+clic para añadir más, o usa <b>Select All</b> para toda la vista actual. La barra inferior muestra el recuento y las acciones en lote: valorar, asignar categoría, etiquetar, descargar o guardar en local.</p>
+                            <p><b>Manage Tags</b> abre el panel de la imagen. Las etiquetas sincronizadas con Grok salen primero con un contador como 4/4. Marca una etiqueta para añadirla a toda la selección, desmárcala para quitarla o escribe un nombre nuevo y pulsa Add para crearla y aplicarla en un paso.</p>
+                            <p>El panel derecho resume la selección: cuántas imágenes y vídeos incluye y sus acciones masivas.</p>
+                        </div>
+                    </figcaption>
+                </figure>
+                <figure data-shot>
+                    <button type="button" class="shot-btn" aria-haspopup="dialog" aria-label="Ampliar: Vista de lista">
+                        <img src="/assets/manager/list-1280.jpg" data-full="/assets/manager/list-2560.jpg" width="1280" height="800" loading="lazy" decoding="async" alt="Vista List: cada elemento como fila con miniatura, prompt, tipo, origen, tamaño, valoración, etiquetas y fecha, ordenado por valoración.">
+                        <span class="shot-zoom" aria-hidden="true"><i data-lucide="maximize-2" class="w-3.5 h-3.5"></i>Ampliar</span>
+                    </button>
+                    <figcaption class="mt-4">
+                        <h3 class="font-semibold text-white">Vista de lista</h3>
+                        <p class="text-sm text-slate-400 mt-1">La misma biblioteca en columnas: prompt, tipo, origen, tamaño, valoración, etiquetas y fecha. Ordena por cualquiera.</p>
+                        <p class="mt-2"><span class="ui">List</span></p>
+                        <div class="shot-more hidden">
+                            <p>Cambia a <b>List</b> cuando prefieras comparar en lugar de explorar. Cada elemento es una fila: miniatura, prompt completo, tipo (imagen o vídeo), origen, resolución, estrellas, etiquetas y fecha de creación.</p>
+                            <p>Haz clic en cualquier cabecera de columna para ordenar; el icono superior izquierdo permite elegir qué columnas ver. Todos los filtros de la barra superior se aplican igual que en cuadrícula.</p>
+                        </div>
+                    </figcaption>
+                </figure>
+                <figure data-shot>
+                    <button type="button" class="shot-btn" aria-haspopup="dialog" aria-label="Ampliar: Vista por prompt">
+                        <img src="/assets/manager/prompt-1280.jpg" data-full="/assets/manager/prompt-2560.jpg" width="1280" height="800" loading="lazy" decoding="async" alt="Vista Prompt: 18 prompts como grupos plegables, el primero abierto con 25 imágenes generadas y valoración para el grupo.">
+                        <span class="shot-zoom" aria-hidden="true"><i data-lucide="maximize-2" class="w-3.5 h-3.5"></i>Ampliar</span>
+                    </button>
+                    <figcaption class="mt-4">
+                        <h3 class="font-semibold text-white">Vista por prompt</h3>
+                        <p class="text-sm text-slate-400 mt-1">Todo lo generado con un mismo prompt, reunido. Valora el grupo completo y elige la mejor toma.</p>
+                        <p class="mt-2"><span class="ui">Prompt</span></p>
+                        <div class="shot-more hidden">
+                            <p>Grok Imagine suele darte diez o veinte variaciones del mismo prompt. La vista <b>Prompt</b> las agrupa: la cabecera muestra el texto, la cantidad de elementos y un control de estrellas para valorar todo el grupo. Pliega los grupos revisados y céntrate en el siguiente.</p>
+                            <p>El contador de la barra cambia a elementos y prompts distintos. Dentro de cada grupo puedes seleccionar, etiquetar y descargar igual que en cuadrícula.</p>
+                        </div>
+                    </figcaption>
+                </figure>
+                <figure data-shot>
+                    <button type="button" class="shot-btn" aria-haspopup="dialog" aria-label="Ampliar: Vista Nest: imágenes base y vídeos derivados">
+                        <img src="/assets/manager/nest-1280.jpg" data-full="/assets/manager/nest-2560.jpg" width="1280" height="800" loading="lazy" decoding="async" alt="Vista Nest: imágenes fuente con insignia +1 donde se generó un vídeo, y panel de detalles listando el vídeo en Children con enlaces Find y Open on Grok.">
+                        <span class="shot-zoom" aria-hidden="true"><i data-lucide="maximize-2" class="w-3.5 h-3.5"></i>Ampliar</span>
+                    </button>
+                    <figcaption class="mt-4">
+                        <h3 class="font-semibold text-white">Vista Nest: imágenes base y vídeos derivados</h3>
+                        <p class="text-sm text-slate-400 mt-1">Una imagen y el vídeo creado a partir de ella permanecen juntos. La insignia +1 marca el origen; el panel lista sus derivados.</p>
+                        <p class="mt-2"><span class="ui">Nest</span></p>
+                        <div class="shot-more hidden">
+                            <p>Al animar una imagen en Grok, el resultado es un nuevo elemento con su propio ID. La vista <b>Nest</b> los mantiene conectados: la imagen fuente lleva una insignia <b>+1</b> (o +2, +3) por los vídeos generados a partir de ella.</p>
+                            <p>Al seleccionar la imagen base, el panel añade un bloque <b>Relations</b> con la conversación de Grok y una lista <b>Children</b> con cada vídeo derivado, su nivel de calidad, <b>Find</b> para localizarlo en la galería y <b>Open on Grok</b>.</p>
+                        </div>
+                    </figcaption>
+                </figure>
+                <figure data-shot>
+                    <button type="button" class="shot-btn" aria-haspopup="dialog" aria-label="Ampliar: Filtros: solo vídeos">
+                        <img src="/assets/manager/videos-1280.jpg" data-full="/assets/manager/videos-2560.jpg" width="1280" height="800" loading="lazy" decoding="async" alt="Filtro de tipo en Videos: la galería muestra únicamente vídeos, cada miniatura con icono de reproducción.">
+                        <span class="shot-zoom" aria-hidden="true"><i data-lucide="maximize-2" class="w-3.5 h-3.5"></i>Ampliar</span>
+                    </button>
+                    <figcaption class="mt-4">
+                        <h3 class="font-semibold text-white">Filtros: solo vídeos</h3>
+                        <p class="text-sm text-slate-400 mt-1">Filtra por tipo, etiqueta, valoración o nube frente a local, y ordena. Solo vídeos en un clic.</p>
+                        <p class="mt-2"><span class="ui">All Types</span> <span class="ui">Videos</span></p>
+                        <div class="shot-more hidden">
+                            <p>La barra de herramientas incluye los filtros para cualquier vista: <b>Tags</b>, selector de tipo (All Types, Images, <b>Videos</b>), <b>Cloud</b> o <b>Local</b> (todo lo sincronizado o solo lo guardado en disco), valoración mínima y orden.</p>
+                            <p>Aquí está seleccionado Videos, por lo que solo se muestran vídeos con marca de reproducción. Los filtros se combinan: «vídeos, etiqueta Landscape, 4 estrellas o más» en tres clics.</p>
+                        </div>
+                    </figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="py-20 lg:py-28">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl md:text-4xl font-bold mb-3">Todo lo que mantiene en orden</h2>
+            <p class="text-slate-400 mb-10 max-w-2xl">Cada fila usa el nombre exacto del control tal como aparece en la extensión.</p>
+
+            <div class="ledger">
+                <div>
+                    <div><span class="ui">Sync Full Library</span> <span class="ui">Check for deleted items</span></div>
+                    <div class="text-slate-300">Sync Full Library importa cada imagen y vídeo que generaste, tenga o no Me gusta. La primera ejecución recorre toda la biblioteca y tarda unos minutos; las siguientes añaden solo lo nuevo en menos de un minuto. Mientras navegas por grok.com, los elementos nuevos se capturan de forma pasiva. Check for deleted items vuelve a revisar la biblioteca y oculta lo borrado en Grok conservando tus copias locales (se ejecuta automáticamente si han pasado más de 7 días). La opción <em>Only model-generated</em> excluye tus subidas. La calidad de vídeo se registra como SD, HD o 1080p y nunca se degrada.</div>
+                </div>
+                <div>
+                    <div><span class="ui">Tags</span> <span class="ui">Manage Tags</span></div>
+                    <div class="text-slate-300">Las etiquetas son tus colecciones de Grok sincronizadas en ambos sentidos: lo que añades o quitas en el Manager cambia en Grok y viceversa. También lee carpetas antiguas de Grok. Sin límite de etiquetas en Free ni en Pro.</div>
+                </div>
+                <div>
+                    <div><span class="ui">Categories</span> <span class="ui">Set Category</span></div>
+                    <div class="text-slate-300">Un árbol de categorías anidadas que vive solo en el Manager. Arrastra tarjetas a una categoría o asígnala a toda una selección. Free incluye 3 categorías; Pro es ilimitado.</div>
+                </div>
+                <div>
+                    <div><span class="ui">Rating</span> <span class="ui">Notes</span></div>
+                    <div class="text-slate-300">De una a cinco estrellas y notas de texto libre guardadas en local. Valora o clasifica muchos elementos a la vez desde la barra de selección.</div>
+                </div>
+                <div>
+                    <div><span class="ui">Search</span> <span class="ui">Minimum rating</span></div>
+                    <div class="text-slate-300">Busca en prompts, notas e IDs. Filtra por tipo, calidad de vídeo, valoración mínima, etiquetas y Cloud (en Grok) o Local (en tu disco). Ordena por más reciente, más antiguo, prompt, valoración o más derivados.</div>
+                </div>
+                <div>
+                    <div><span class="ui">Grid</span> <span class="ui">List</span> <span class="ui">Nest</span> <span class="ui">Prompt</span></div>
+                    <div class="text-slate-300">Cuatro vistas de galería: Grid; List con las columnas que elijas; Nest para ver cada imagen con sus vídeos derivados; y Prompt agrupado por prompt. Agrupa por día, semana, mes, prompt, valoración o conversación de Grok con su título, y ajusta el tamaño con el deslizador.</div>
+                </div>
+                <div>
+                    <div><span class="ui">Recover prompts</span></div>
+                    <div class="text-slate-300">Los elementos nuevos que llegan sin prompt se completan automáticamente tras sincronizar. Para los antiguos, Recover prompts lee tus conversaciones de Grok para recuperar prompts faltantes y enlazar vídeos con sus imágenes origen. Se puede pausar y reanudar.</div>
+                </div>
+                <div>
+                    <div><span class="ui">Select All</span> <span class="ui">Download</span></div>
+                    <div class="text-slate-300">Selecciona varios elementos con Shift o Ctrl+clic, cuadro de arrastre o Select All. Luego gestiona etiquetas, valora, asigna categoría o descarga con Chrome en plano o en carpetas por categoría.</div>
+                </div>
+                <div>
+                    <div><span class="ui">Save to Local</span> <span class="ui">Save All to Local</span> <span class="text-xs font-semibold accent ml-1">Pro</span></div>
+                    <div class="text-slate-300">Copia los archivos a una carpeta de tu ordenador para que sigan visibles aunque Grok los borre. Guarda una selección o toda la biblioteca. Respeta los límites de Grok: un archivo cada vez, pausa automática con cuenta atrás si Grok la pide y cancelación en cualquier momento.</div>
+                </div>
+                <div>
+                    <div><span class="ui">Backup &amp; Restore</span> <span class="ui">Backup Now</span> <span class="text-xs font-semibold accent ml-1">Pro</span></div>
+                    <div class="text-slate-300">Una copia de seguridad automática diaria de etiquetas, categorías, valoraciones y notas en tu carpeta de medios, conservada 30 días. Las copias manuales se guardan para siempre y puedes restaurar cualquiera.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="how" class="py-20 lg:py-28 border-t border-slate-800/70 bg-slate-900/40">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-16">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-3">Tres lugares para usarlo</h2>
+                    <p class="text-slate-400 mb-8">Una extensión, tres superficies, todas leyendo la misma biblioteca.</p>
+                    <dl class="space-y-6">
+                        <div class="flex gap-4">
+                            <i data-lucide="app-window" class="w-6 h-6 accent flex-shrink-0 mt-0.5"></i>
+                            <div><dt class="font-semibold text-white">Manager en pestaña completa</dt><dd class="text-slate-400 text-sm mt-1">Barra lateral con categorías y sincronización, la galería y el panel de detalles. El centro de organización.</dd></div>
+                        </div>
+                        <div class="flex gap-4">
+                            <i data-lucide="mouse-pointer-click" class="w-6 h-6 accent flex-shrink-0 mt-0.5"></i>
+                            <div><dt class="font-semibold text-white">Ventana emergente de la barra</dt><dd class="text-slate-400 text-sm mt-1">Sync Full Library y Open Manager a un clic desde cualquier pestaña.</dd></div>
+                        </div>
+                        <div class="flex gap-4">
+                            <i data-lucide="panel-right" class="w-6 h-6 accent flex-shrink-0 mt-0.5"></i>
+                            <div><dt class="font-semibold text-white">Panel lateral</dt><dd class="text-slate-400 text-sm mt-1">Explora y busca junto a grok.com mientras sigues generando.</dd></div>
+                        </div>
+                    </dl>
+                    <div class="mt-10 flex gap-5 items-start">
+                        <figure class="flex-1 max-w-xs">
+                            <img src="/assets/manager/popup.jpg" width="760" height="770" loading="lazy" decoding="async" alt="Ventana emergente: recuento de elementos, botón Sync Full Library, casilla de solo generados por el modelo, Save All to Local y Open Manager." class="w-full h-auto rounded-lg border border-slate-800">
+                            <figcaption class="text-xs text-slate-500 mt-2">Ventana emergente</figcaption>
+                        </figure>
+                        <figure class="w-32 sm:w-36 flex-shrink-0">
+                            <img src="/assets/manager/sidepanel.jpg" width="600" height="1333" loading="lazy" decoding="async" alt="Panel lateral: cuadro de búsqueda, galería en tres columnas y tarjeta con Sync Full Library, Check for deleted items y Save All to Local." class="w-full h-auto rounded-lg border border-slate-800">
+                            <figcaption class="text-xs text-slate-500 mt-2">Panel lateral</figcaption>
+                        </figure>
+                    </div>
+                </div>
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-3">Empieza en tres pasos</h2>
+                    <p class="text-slate-400 mb-8">Sin cuenta. Tu biblioteca se queda en tu dispositivo.</p>
+                    <ol class="space-y-6">
+                        <li class="flex gap-4"><span class="w-8 h-8 rounded-full btn-accent font-bold flex items-center justify-center flex-shrink-0">1</span><div><p class="font-semibold text-white">Instala</p><p class="text-slate-400 text-sm mt-1">Añade la extensión gratuita desde <a href="https://chromewebstore.google.com/detail/grok-media-manager/dkfndiamgeiefohlonpjipakclppgeik?utm_source=grokmedia_manager_page&amp;utm_medium=website&amp;utm_campaign=manager&amp;utm_content=how_it_works" target="_blank" rel="noopener" class="accent hover:underline">Chrome Web Store</a>. Funciona junto a tu pestaña con sesión iniciada en grok.com.</p></div></li>
+                        <li class="flex gap-4"><span class="w-8 h-8 rounded-full btn-accent font-bold flex items-center justify-center flex-shrink-0">2</span><div><p class="font-semibold text-white">Sincroniza</p><p class="text-slate-400 text-sm mt-1">Abre grok.com y pulsa <span class="ui">Sync Full Library</span>. La primera vez tarda unos minutos; después solo añade lo nuevo.</p></div></li>
+                        <li class="flex gap-4"><span class="w-8 h-8 rounded-full btn-accent font-bold flex items-center justify-center flex-shrink-0">3</span><div><p class="font-semibold text-white">Organiza</p><p class="text-slate-400 text-sm mt-1">Etiqueta, valora, clasifica, añade notas y busca en toda tu biblioteca. Pro también guarda los archivos en tu disco.</p></div></li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="privacy" class="py-20 lg:py-28">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">Dónde viven tus datos</h2>
+            <div class="space-y-4 text-slate-300 leading-relaxed">
+                <p><strong class="text-white">Todo permanece en tu navegador.</strong> La biblioteca, etiquetas, categorías, valoraciones y notas se guardan en IndexedDB. Los archivos guardados y copias de seguridad van a la carpeta que elijas en tu disco.</p>
+                <p><strong class="text-white">La única llamada al servidor es la validación de licencia.</strong> No hay cuenta ni analítica dentro de la extensión. Tus prompts y archivos nunca salen de tu dispositivo.</p>
+                <p><strong class="text-white">Lee las respuestas de Grok en tu pestaña de grok.com.</strong> Lo único que escribe de vuelta en Grok son los cambios de etiquetas en tus colecciones. Archivos, prompts, títulos de conversación, valoraciones, categorías y notas nunca se escriben en Grok.</p>
+                <p class="text-sm text-slate-500">Todos los detalles, incluido cada permiso de Chrome y por qué se necesita: <a href="/manager/privacy.html" class="accent hover:underline">Política de privacidad</a>.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="compare" class="py-20 lg:py-28 border-t border-slate-800/70 bg-slate-900/40">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl md:text-4xl font-bold mb-3">Free y Pro</h2>
+            <p class="text-slate-400 mb-10">Free es un organizador completo para hasta 1.000 elementos visibles en galería. Pro elimina los límites y guarda tus archivos.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm">
+                    <thead>
+                        <tr class="text-left text-slate-400 border-b border-slate-700">
+                            <th class="py-3 pr-4 font-medium">Función</th>
+                            <th class="py-3 px-4 font-medium w-32">Free</th>
+                            <th class="py-3 px-4 font-medium w-32 accent">Pro</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-800">
+                        <tr><td class="py-3 pr-4 text-slate-300">Sync Full Library, Check for deleted items, captura pasiva</td><td class="py-3 px-4">✓</td><td class="py-3 px-4">✓</td></tr>
+                        <tr><td class="py-3 pr-4 text-slate-300">Etiquetas, sincronización bidireccional con colecciones de Grok</td><td class="py-3 px-4">✓ ilimitado</td><td class="py-3 px-4">✓ ilimitado</td></tr>
+                        <tr><td class="py-3 pr-4 text-slate-300">Valoraciones, notas, búsqueda, filtros, 4 vistas, agrupación</td><td class="py-3 px-4">✓</td><td class="py-3 px-4">✓</td></tr>
+                        <tr><td class="py-3 pr-4 text-slate-300">Títulos de conversación, recuperación de prompts</td><td class="py-3 px-4">✓</td><td class="py-3 px-4">✓</td></tr>
+                        <tr><td class="py-3 pr-4 text-slate-300">Descarga (descargas de Chrome)</td><td class="py-3 px-4">✓</td><td class="py-3 px-4">✓</td></tr>
+                        <tr><td class="py-3 pr-4 text-slate-300">Elementos mostrados en una vista de galería</td><td class="py-3 px-4">primeros 1.000</td><td class="py-3 px-4">ilimitado</td></tr>
+                        <tr><td class="py-3 pr-4 text-slate-300">Categorías</td><td class="py-3 px-4">3</td><td class="py-3 px-4">ilimitado</td></tr>
+                        <tr><td class="py-3 pr-4 text-slate-300">Save to Local (selección / todo)</td><td class="py-3 px-4 text-slate-600">—</td><td class="py-3 px-4">✓</td></tr>
+                        <tr><td class="py-3 pr-4 text-slate-300">Backup &amp; Restore</td><td class="py-3 px-4 text-slate-600">—</td><td class="py-3 px-4">✓</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="grid md:grid-cols-2 gap-x-8 gap-y-10 mt-14">
+                <figure data-shot>
+                    <button type="button" class="shot-btn" aria-haspopup="dialog" aria-label="Ampliar: Save to Local">
+                        <img src="/assets/manager/save-to-local-1280.jpg" data-full="/assets/manager/save-to-local-2560.jpg" width="1280" height="800" loading="lazy" decoding="async" alt="Confirmación de Save to Local: guardar 7.062 elementos (aprox. 8,97 GB) en tu carpeta, aviso de omisión de archivos existentes y botones Save y Cancel.">
+                        <span class="shot-zoom" aria-hidden="true"><i data-lucide="maximize-2" class="w-3.5 h-3.5"></i>Ampliar</span>
+                    </button>
+                    <figcaption class="mt-4">
+                        <h3 class="font-semibold text-white">Save to Local</h3>
+                        <p class="text-sm text-slate-400 mt-1">Save All to Local copia toda tu biblioteca en la carpeta que elijas. Los archivos ya guardados se omiten para repetir sin riesgo.</p>
+                        <p class="mt-2"><span class="ui">Save to Local</span> <span class="text-xs font-semibold accent">Pro</span></p>
+                        <div class="shot-more hidden">
+                            <p>Pro conserva los archivos, no solo los registros. Elige una carpeta una vez y usa <b>Save to Local</b> o <b>Save All to Local</b> para copiar los originales a un ritmo que Grok tolera. Antes de una copia grande verás cuántos elementos y gigabytes se guardarán.</p>
+                            <p>Mientras se ejecuta, aparece un indicador con <b>Cancel</b>, los elementos guardados reciben una marca de verificación y los ya guardados se omiten en la siguiente pasada.</p>
+                            <p>Si Grok borra un archivo más adelante, tu copia local sigue intacta y el filtro <b>Local</b> te muestra exactamente qué conservas.</p>
+                        </div>
+                    </figcaption>
+                </figure>
+                <figure data-shot>
+                    <button type="button" class="shot-btn" aria-haspopup="dialog" aria-label="Ampliar: Backup &amp; Restore">
+                        <img src="/assets/manager/backup-1280.jpg" data-full="/assets/manager/backup-2560.jpg" width="1280" height="800" loading="lazy" decoding="async" alt="Panel Backup &amp; Restore en la barra lateral: Backup Now, Hide Backups, cuatro copias marcadas M (manual) y A (automática) con fecha y tamaño, y Re-link Media Folder.">
+                        <span class="shot-zoom" aria-hidden="true"><i data-lucide="maximize-2" class="w-3.5 h-3.5"></i>Ampliar</span>
+                    </button>
+                    <figcaption class="mt-4">
+                        <h3 class="font-semibold text-white">Backup &amp; Restore</h3>
+                        <p class="text-sm text-slate-400 mt-1">Un clic guarda toda tu biblioteca, etiquetas, valoraciones y notas en un JSON. Restáuralo en cualquier equipo.</p>
+                        <p class="mt-2"><span class="ui">Backup &amp; Restore</span> <span class="ui">Backup Now</span> <span class="text-xs font-semibold accent">Pro</span></p>
+                        <div class="shot-more hidden">
+                            <p><b>Backup Now</b> escribe toda la base de datos en un archivo JSON: registros, etiquetas, valoraciones, categorías, notas y enlaces a tus archivos locales. <b>Restore from Backup</b> lista las copias manuales (<b>M</b>) y las automáticas diarias (<b>A</b>, guardadas 30 días).</p>
+                            <p>Haz clic en una copia para restaurarla en un equipo nuevo, tras reinstalar o para deshacer cambios. Puedes revisar su contenido antes de reemplazar nada y usar <b>Re-link Media Folder</b> si moviste la carpeta. Las copias son archivos tuyos y no se suben a ningún sitio.</p>
+                        </div>
+                    </figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing" class="py-20 lg:py-28">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl md:text-4xl font-bold mb-3">Precios</h2>
+            <p class="text-slate-400 mb-10">Los pagos se procesan mediante Stripe. Al finalizar, un clic activa Pro en la extensión. ¿No quedas satisfecho? Escríbenos en un plazo de 7 días con tu número de pedido para un reembolso completo.</p>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-slate-900 border border-slate-800 rounded-3xl p-8">
+                    <h3 class="text-2xl font-bold text-white mb-1">Mensual (Monthly)</h3>
+                    <p class="text-slate-400 mb-6">Cancela cuando quieras. <a href="#manage" class="underline decoration-slate-600 underline-offset-4 hover:text-white">Gestionar o cancelar suscripción</a></p>
+                    <div class="flex items-baseline gap-1 mb-8"><span class="text-5xl font-extrabold text-white">$3</span><span class="text-slate-500">/ mes</span></div>
+                    <ul class="space-y-3 text-slate-300 text-sm mb-8">
+                        <li class="flex gap-3"><i data-lucide="check" class="w-5 h-5 accent flex-shrink-0"></i>Todas las funciones Pro</li>
+                        <li class="flex gap-3"><i data-lucide="check" class="w-5 h-5 accent flex-shrink-0"></i>Elementos y categorías ilimitados</li>
+                        <li class="flex gap-3"><i data-lucide="check" class="w-5 h-5 accent flex-shrink-0"></i>Save to Local, Backup &amp; Restore</li>
+                    </ul>
+                    <button type="button" onclick="openGmmCheckout('monthly')" class="w-full py-4 rounded-xl font-semibold bg-slate-800 hover:bg-slate-700 text-white transition-colors">Suscribirse mensualmente</button>
+                </div>
+
+                <div class="relative bg-gradient-to-br from-slate-900 to-slate-800 border-2 ring-accent rounded-3xl p-8 shadow-2xl shadow-yellow-500/5">
+                    <span class="absolute -top-3.5 left-8 btn-accent text-xs font-bold px-3 py-1 rounded-full">Mejor valor a largo plazo</span>
+                    <h3 class="text-2xl font-bold text-white mb-1">Lifetime</h3>
+                    <p class="text-slate-400 mb-6">Un solo pago, para siempre.</p>
+                    <div class="flex items-baseline gap-1 mb-8"><span class="text-5xl font-extrabold text-white">$40</span><span class="text-slate-500">/ pago único</span></div>
+                    <ul class="space-y-3 text-slate-300 text-sm mb-8">
+                        <li class="flex gap-3"><i data-lucide="check" class="w-5 h-5 accent flex-shrink-0"></i>Todo lo incluido en Mensual</li>
+                        <li class="flex gap-3"><i data-lucide="check" class="w-5 h-5 accent flex-shrink-0"></i>Sin cargos recurrentes</li>
+                        <li class="flex gap-3"><i data-lucide="check" class="w-5 h-5 accent flex-shrink-0"></i>Todas las actualizaciones futuras incluidas</li>
+                    </ul>
+                    <button type="button" onclick="openGmmCheckout('lifetime')" class="w-full py-4 rounded-xl font-semibold btn-accent transition-colors">Comprar Lifetime</button>
+                </div>
+            </div>
+
+            <details class="mt-10 bg-slate-900/60 border border-slate-800 rounded-2xl">
+                <summary class="px-6 py-4 flex items-center justify-between text-slate-200 font-medium">
+                    <span>¿Ya tienes Grok Media Downloader Pro? Consigue el Manager con descuento.</span>
+                    <i data-lucide="chevron-down" class="chev w-5 h-5 text-slate-500 transition-transform"></i>
+                </summary>
+                <div class="px-6 pb-6 border-t border-slate-800 pt-5">
+                    <p class="text-sm text-slate-400 mb-4">Introduce la clave de licencia de tu compra de <a href="/es/" class="underline decoration-slate-600 underline-offset-4 hover:decoration-slate-300">Grok Media Downloader</a> Pro (la de tu correo de licencia). Mensual incluye el primer mes gratis; Lifetime tiene $10 de descuento. Cada clave sirve una vez.</p>
+                    <form id="upgrade-form" class="flex flex-col sm:flex-row gap-3" novalidate>
+                        <label class="sr-only" for="upgrade-key">Clave de licencia de Grok Media Downloader</label>
+                        <input id="upgrade-key" type="text" autocomplete="off" spellcheck="false" placeholder="Clave de licencia de Grok Media Downloader" required class="flex-1 min-w-0 bg-slate-950 border border-slate-700 rounded-xl px-4 py-3 text-white placeholder-slate-500 focus:outline-none focus:border-yellow-400">
+                        <label class="sr-only" for="upgrade-plan">Plan</label>
+                        <select id="upgrade-plan" class="bg-slate-950 border border-slate-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-yellow-400">
+                            <option value="lifetime">Lifetime, $10 de descuento</option>
+                            <option value="monthly">Mensual, primer mes gratis</option>
+                        </select>
+                        <button type="submit" id="upgrade-submit" class="px-6 py-3 rounded-xl font-semibold btn-accent transition-colors whitespace-nowrap">Canjear mejora</button>
+                    </form>
+                    <p id="upgrade-error" role="alert" class="hidden text-sm text-red-400 mt-3"></p>
+                </div>
+            </details>
+
+            <div id="manage" class="mt-6 bg-slate-900/60 border border-slate-800 rounded-2xl px-6 py-6 scroll-mt-24">
+                <h3 class="text-slate-200 font-medium mb-2">Gestionar tu suscripción</h3>
+                <p class="text-sm text-slate-400 mb-4">Suscriptores mensuales: introduce el correo usado en el pago y te enviaremos un enlace a tu portal para cambiar de tarjeta, ver facturas o cancelar. El enlace caduca en 15 minutos.</p>
+                <form id="manage-form" class="flex flex-col sm:flex-row gap-3" novalidate>
+                    <label class="sr-only" for="manage-email">Correo usado en el pago</label>
+                    <input id="manage-email" type="email" name="email" autocomplete="email" inputmode="email" spellcheck="false" placeholder="Correo usado en el pago" required class="flex-1 min-w-0 bg-slate-950 border border-slate-700 rounded-xl px-4 py-3 text-white placeholder-slate-500 focus:outline-none focus:border-yellow-400">
+                    <button type="submit" id="manage-submit" class="px-6 py-3 rounded-xl font-semibold bg-slate-800 hover:bg-slate-700 text-white transition-colors whitespace-nowrap disabled:opacity-60">Enviar enlace</button>
+                </form>
+                <p id="manage-ok" role="status" class="hidden text-sm text-emerald-400 mt-3"></p>
+                <p id="manage-error" role="alert" class="hidden text-sm text-red-400 mt-3"></p>
+            </div>
+            <p class="text-xs text-slate-500 mt-6">Precios en USD. El pago se abre en api.kario-studio.com, el servicio de licencias para extensiones de Kario Studio.</p>
+        </div>
+    </section>
+
+    <section id="faq" class="py-20 lg:py-28 border-t border-slate-800/70 bg-slate-900/40">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl md:text-4xl font-bold mb-10">Preguntas</h2>
+            <div class="space-y-3">
+                <details class="bg-slate-900 border border-slate-800 rounded-xl">
+                    <summary class="px-6 py-4 flex justify-between items-center font-medium text-white"><span>¿En qué se diferencia Grok Media Manager de Grok Media Downloader?</span><i data-lucide="chevron-down" class="chev w-5 h-5 text-slate-500 transition-transform flex-shrink-0 ml-4"></i></summary>
+                    <div class="px-6 pb-5 text-slate-400 border-t border-slate-800 pt-4">Grok Media Downloader extrae archivos de Grok: es un descargador. Grok Media Manager organiza la biblioteca: sincroniza lo que creaste, te permite etiquetar, valorar, clasificar, buscar y agrupar, y guardar copias en tu disco. Son dos extensiones independientes que funcionan juntas.</div>
+                </details>
+                <details class="bg-slate-900 border border-slate-800 rounded-xl">
+                    <summary class="px-6 py-4 flex justify-between items-center font-medium text-white"><span>¿Dónde se guardan mis datos?</span><i data-lucide="chevron-down" class="chev w-5 h-5 text-slate-500 transition-transform flex-shrink-0 ml-4"></i></summary>
+                    <div class="px-6 pb-5 text-slate-400 border-t border-slate-800 pt-4">En tu navegador (IndexedDB) y, en el caso de medios guardados y copias de seguridad, en una carpeta de tu disco que tú eliges. La única llamada al servidor es la validación de licencia. No hay cuentas ni analítica dentro de la extensión; tus prompts y archivos nunca salen de tu dispositivo.</div>
+                </details>
+                <details class="bg-slate-900 border border-slate-800 rounded-xl">
+                    <summary class="px-6 py-4 flex justify-between items-center font-medium text-white"><span>¿Qué cambia el Manager en Grok?</span><i data-lucide="chevron-down" class="chev w-5 h-5 text-slate-500 transition-transform flex-shrink-0 ml-4"></i></summary>
+                    <div class="px-6 pb-5 text-slate-400 border-t border-slate-800 pt-4">Solo tus etiquetas. Se sincronizan en dos sentidos con tus colecciones de Grok. Los archivos, prompts, títulos de conversación, valoraciones, categorías y notas nunca se escriben en Grok.</div>
+                </details>
+                <details class="bg-slate-900 border border-slate-800 rounded-xl">
+                    <summary class="px-6 py-4 flex justify-between items-center font-medium text-white"><span>¿Qué es gratis y qué necesita Pro?</span><i data-lucide="chevron-down" class="chev w-5 h-5 text-slate-500 transition-transform flex-shrink-0 ml-4"></i></summary>
+                    <div class="px-6 pb-5 text-slate-400 border-t border-slate-800 pt-4">Gratis: sincronización completa, captura pasiva, etiquetas ilimitadas, valoraciones, notas, búsqueda, filtros, cuatro vistas, agrupación, títulos de conversación, recuperación de prompts y descargas de Chrome, hasta 1.000 elementos en una vista de galería y 3 categorías. Pro elimina los límites y añade Save to Local y Backup &amp; Restore.</div>
+                </details>
+                <details class="bg-slate-900 border border-slate-800 rounded-xl">
+                    <summary class="px-6 py-4 flex justify-between items-center font-medium text-white"><span>¿Cómo activo Pro después de pagar?</span><i data-lucide="chevron-down" class="chev w-5 h-5 text-slate-500 transition-transform flex-shrink-0 ml-4"></i></summary>
+                    <div class="px-6 pb-5 text-slate-400 border-t border-slate-800 pt-4">La página de pago completado muestra el botón <span class="ui">Activate in Grok Media Manager</span>; un clic activa Pro. También puedes pulsar el icono de Chrome → <span class="ui">Open Manager</span>, pegar la clave en <span class="ui">License</span> abajo a la izquierda y pulsar <span class="ui">Activate</span>.</div>
+                </details>
+                <details class="bg-slate-900 border border-slate-800 rounded-xl">
+                    <summary class="px-6 py-4 flex justify-between items-center font-medium text-white"><span>¿Cómo cancelo el plan Mensual?</span><i data-lucide="chevron-down" class="chev w-5 h-5 text-slate-500 transition-transform flex-shrink-0 ml-4"></i></summary>
+                    <div class="px-6 pb-5 text-slate-400 border-t border-slate-800 pt-4">Usa el formulario <a href="#manage" class="underline decoration-slate-600 underline-offset-4 hover:text-white">Gestionar tu suscripción</a> de esta página: introduce el correo usado en el pago y te enviaremos un enlace para cancelar, cambiar tu tarjeta o ver facturas. Pro permanece activo hasta el final del periodo facturado. También puedes escribir a <a href="mailto:support@kario-studio.com" class="underline decoration-slate-600 underline-offset-4 hover:text-white">support@kario-studio.com</a>.</div>
+                </details>
+                <details class="bg-slate-900 border border-slate-800 rounded-xl">
+                    <summary class="px-6 py-4 flex justify-between items-center font-medium text-white"><span>¿Cuál es la política de reembolso?</span><i data-lucide="chevron-down" class="chev w-5 h-5 text-slate-500 transition-transform flex-shrink-0 ml-4"></i></summary>
+                    <div class="px-6 pb-5 text-slate-400 border-t border-slate-800 pt-4">Reembolso completo en un plazo de 7 días desde la compra. Escribe a <a href="mailto:support@kario-studio.com" class="underline decoration-slate-600 underline-offset-4 hover:text-white">support@kario-studio.com</a> con el número de pedido y realizaremos el reembolso en Stripe. La licencia reembolsada deja de funcionar.</div>
+                </details>
+                <details class="bg-slate-900 border border-slate-800 rounded-xl">
+                    <summary class="px-6 py-4 flex justify-between items-center font-medium text-white"><span>¿Qué idiomas admite?</span><i data-lucide="chevron-down" class="chev w-5 h-5 text-slate-500 transition-transform flex-shrink-0 ml-4"></i></summary>
+                    <div class="px-6 pb-5 text-slate-400 border-t border-slate-800 pt-4">English, 繁體中文, 简体中文, 日本語, 한국어, Deutsch y Español. La extensión sigue el idioma de Chrome.</div>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <dialog id="shot-dialog" class="shot-dialog" aria-labelledby="shot-title">
+        <div class="shot-frame">
+            <div class="shot-media">
+                <img id="shot-img" src="" alt="" width="1280" height="800" decoding="async">
+            </div>
+            <div class="shot-text">
+                <p id="shot-count" class="text-xs text-slate-500"></p>
+                <h3 id="shot-title" class="text-xl font-bold text-white mt-1"></h3>
+                <p id="shot-chips" class="mt-3"></p>
+                <div id="shot-desc" class="mt-4 text-sm text-slate-300 leading-relaxed space-y-3"></div>
+                <div class="mt-8 flex items-center gap-2">
+                    <button type="button" id="shot-prev" class="shot-nav" aria-label="Captura anterior"><i data-lucide="arrow-left" class="w-4 h-4"></i>Anterior</button>
+                    <button type="button" id="shot-next" class="shot-nav" aria-label="Captura siguiente">Siguiente<i data-lucide="arrow-right" class="w-4 h-4"></i></button>
+                </div>
+            </div>
+            <button type="button" id="shot-close" class="shot-close" aria-label="Cerrar"><i data-lucide="x" class="w-5 h-5"></i></button>
+        </div>
+    </dialog>
+    </main>
+
+    <footer class="bg-slate-950 border-t border-slate-900 py-10 text-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row md:items-center md:justify-between gap-4 text-slate-500">
+            <p>© 2026 <a href="https://www.kario-studio.com" target="_blank" rel="noopener noreferrer" class="hover:text-white">Kario LLC</a> · Grok Media Manager no está afiliado con xAI ni con Grok.</p>
+            <nav class="flex flex-wrap gap-x-5 gap-y-2" aria-label="Footer">
+                <a href="/manager/privacy.html" class="hover:text-white">Privacidad</a>
+                <a href="#pricing" class="hover:text-white">Precios</a>
+                <a href="/es/" class="hover:text-white">Grok Media Downloader</a>
+                <a href="https://www.kario-studio.com" target="_blank" rel="noopener noreferrer" class="hover:text-white">Kario Studio</a>
+            </nav>
+        </div>
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-6 pt-5 border-t border-slate-900/80 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-xs text-slate-500" aria-label="Idioma">
+            <a href="/manager/" hreflang="en" data-gmm-lang="en" class="hover:text-white">English</a> · <a href="/manager/zh-TW/" hreflang="zh-TW" data-gmm-lang="zh-TW" class="hover:text-white">繁體中文</a> · <a href="/manager/zh-CN/" hreflang="zh-CN" data-gmm-lang="zh-CN" class="hover:text-white">简体中文</a> · <a href="/manager/ja/" hreflang="ja" data-gmm-lang="ja" class="hover:text-white">日本語</a> · <a href="/manager/ko/" hreflang="ko" data-gmm-lang="ko" class="hover:text-white">한국어</a> · <a href="/manager/de/" hreflang="de" data-gmm-lang="de" class="hover:text-white">Deutsch</a> · <a href="/manager/es/" hreflang="es" data-gmm-lang="es" class="text-slate-300 font-medium">Español</a>
+        </nav>
+    </footer>
+
+    <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 hidden bg-slate-800 border border-slate-700 text-white px-6 py-3 rounded-lg shadow-2xl text-sm"></div>
+
+    <script>
+        var IS_LOCALHOST = location.hostname === 'localhost' || location.hostname === '127.0.0.1';
+        var CHECKOUT_API_BASE = IS_LOCALHOST ? 'https://grok-media-manager-api.vercel.app' : 'https://api.kario-studio.com';
+        var GMM_ITEMS = {
+            monthly: { item_id: 'gmm_pro_monthly', item_name: 'Grok Media Manager Pro Monthly', price: 3, quantity: 1 },
+            lifetime: { item_id: 'gmm_pro_lifetime', item_name: 'Grok Media Manager Pro Lifetime', price: 40, quantity: 1 }
+        };
+        function toast(text) {
+            var el = document.getElementById('toast');
+            el.textContent = text; el.classList.remove('hidden');
+            clearTimeout(toast.t); toast.t = setTimeout(function () { el.classList.add('hidden'); }, 2500);
+        }
+        function trackCta(name, destination) {
+            if (typeof gtag === 'function') gtag('event', 'cta_click', { cta_name: name, cta_destination: destination, product: 'gmm' });
+        }
+        var UTM_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'];
+        var UTM_STORE = 'gmm_utm', UTM_TTL_MS = 30 * 24 * 60 * 60 * 1000;
+        function cleanUtm(v) { return (typeof v === 'string' && /^[A-Za-z0-9_.-]{1,64}$/.test(v)) ? v : ''; }
+        function pickUtm(source, get) {
+            var tags = {}, found = false;
+            UTM_KEYS.forEach(function (k) { var v = cleanUtm(get(source, k)); if (v) { tags[k] = v; found = true; } });
+            return found ? tags : null;
+        }
+        function savedUtm() {
+            try {
+                var saved = JSON.parse(localStorage.getItem(UTM_STORE) || 'null');
+                if (saved && saved.tags && typeof saved.t === 'number' && Date.now() - saved.t < UTM_TTL_MS) {
+                    return pickUtm(saved.tags, function (o, k) { return o[k]; });
+                }
+            } catch (e) {}
+            return null;
+        }
+        var LANDING_UTM = pickUtm(new URLSearchParams(location.search), function (p, k) { return p.get(k); });
+        if (LANDING_UTM && !savedUtm()) {
+            try { localStorage.setItem(UTM_STORE, JSON.stringify({ t: Date.now(), tags: LANDING_UTM })); } catch (e) {}
+        }
+        function currentCampaign() { return savedUtm() || LANDING_UTM || {}; }
+        function applyCampaignToStoreLinks() {
+            var campaign = currentCampaign(), keys = Object.keys(campaign);
+            document.querySelectorAll('a[href^="https://chromewebstore.google.com/detail/grok-media-manager/"]').forEach(function (a) {
+                if (!a.dataset.ownHref) a.dataset.ownHref = a.href;
+                if (!keys.length) { a.href = a.dataset.ownHref; return; }
+                var url = new URL(a.dataset.ownHref);
+                UTM_KEYS.forEach(function (k) { url.searchParams.delete(k); });
+                keys.forEach(function (k) { url.searchParams.set(k, campaign[k]); });
+                a.href = url.toString();
+            });
+        }
+        applyCampaignToStoreLinks();
+        window.addEventListener('storage', function (e) { if (e.key === UTM_STORE || e.key === null) applyCampaignToStoreLinks(); });
+        ['click', 'auxclick'].forEach(function (type) {
+            document.addEventListener(type, function (e) {
+                if (e.target.closest && e.target.closest('a[href^="https://chromewebstore.google.com/detail/grok-media-manager/"]')) applyCampaignToStoreLinks();
+            }, true);
+        });
+        function openGmmCheckout(plan) {
+            var item = GMM_ITEMS[plan]; if (!item) return;
+            var query = { product: 'gmm', plan: plan, lang: 'es' }, campaign = currentCampaign();
+            Object.keys(campaign).forEach(function (k) { if (!(k in query)) query[k] = campaign[k]; });
+            var url = CHECKOUT_API_BASE + '/api/checkout?' + new URLSearchParams(query).toString();
+            if (typeof gtag === 'function') {
+                gtag('event', 'add_to_cart', { currency: 'USD', value: item.price, items: [item] });
+                gtag('event', 'begin_checkout', { currency: 'USD', value: item.price, items: [item], payment_type: 'stripe_checkout', product: 'gmm' });
+            }
+            toast("Redirigiendo al pago seguro…");
+            setTimeout(function () { window.location.assign(url); }, 500);
+        }
+        document.getElementById('upgrade-form').addEventListener('submit', async function (e) {
+            e.preventDefault();
+            var err = document.getElementById('upgrade-error'); err.classList.add('hidden');
+            var key = document.getElementById('upgrade-key').value.trim();
+            var plan = document.getElementById('upgrade-plan').value;
+            if (!key) { err.textContent = "Introduce primero tu clave de licencia de Grok Media Downloader."; err.classList.remove('hidden'); return; }
+            var btn = document.getElementById('upgrade-submit'); btn.disabled = true;
+            try {
+                var res = await fetch(CHECKOUT_API_BASE + '/api/upgrade', {
+                    method: 'POST', headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(Object.assign({ license_key: key, plan: plan }, currentCampaign()))
+                });
+                var data = await res.json();
+                if (data.url) {
+                    if (typeof gtag === 'function') gtag('event', 'begin_checkout', { currency: 'USD', value: GMM_ITEMS[plan].price, items: [GMM_ITEMS[plan]], payment_type: 'stripe_checkout', product: 'gmm', upgrade: true });
+                    window.location.assign(data.url);
+                    return;
+                }
+                err.textContent = data.error || "Esa clave no se pudo usar para el descuento de mejora.";
+            } catch (ex) {
+                err.textContent = "Error de red. Inténtalo de nuevo.";
+            }
+            err.classList.remove('hidden'); btn.disabled = false;
+        });
+
+        window.addEventListener('pageshow', function (e) { if (e.persisted) document.getElementById('upgrade-submit').disabled = false; });
+
+        document.getElementById('manage-form').addEventListener('submit', async function (e) {
+            e.preventDefault();
+            var ok = document.getElementById('manage-ok'), err = document.getElementById('manage-error');
+            ok.classList.add('hidden'); err.classList.add('hidden');
+            var input = document.getElementById('manage-email');
+            var email = input.value.trim();
+            if (!email || email.indexOf('@') < 1) { err.textContent = "Introduce el correo electrónico usado en el pago."; err.classList.remove('hidden'); input.focus(); return; }
+            var btn = document.getElementById('manage-submit'), label = btn.textContent;
+            btn.disabled = true; btn.textContent = "Enviando…";
+            try {
+                var res = await fetch(CHECKOUT_API_BASE + '/api/portal/request', {
+                    method: 'POST', headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ email: email })
+                });
+                var data = await res.json().catch(function () { return {}; });
+                if (res.ok) {
+                    ok.textContent = data.message || "Si este correo tiene una suscripción de Grok Media Manager, te hemos enviado un enlace para gestionarla. El enlace caduca en 15 minutos.";
+                    ok.classList.remove('hidden');
+                    if (typeof gtag === 'function') gtag('event', 'portal_link_request', { product: 'gmm' });
+                } else if (res.status === 429) {
+                    err.textContent = "Demasiados intentos. Espera un minuto e inténtalo de nuevo.";
+                    err.classList.remove('hidden');
+                } else {
+                    err.textContent = data.error || "La gestión de suscripciones no está disponible ahora mismo. Inténtalo más tarde.";
+                    err.classList.remove('hidden');
+                }
+            } catch (ex) {
+                err.textContent = "La gestión de suscripciones no está disponible ahora mismo. Inténtalo más tarde.";
+                err.classList.remove('hidden');
+            }
+            btn.disabled = false; btn.textContent = label;
+        });
+
+        (function () {
+            var box = document.getElementById('walkthrough');
+            var play = document.getElementById('walkthrough-play');
+            if (!box || !play) return;
+            play.addEventListener('click', function () {
+                var f = document.createElement('iframe');
+                f.src = 'https://www.youtube-nocookie.com/embed/MGLyww0HNMI?autoplay=1&rel=0';
+                f.title = "Recorrido de Grok Media Manager";
+                f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+                f.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
+                f.className = 'absolute inset-0 w-full h-full border-0';
+                box.replaceChild(f, play);
+                if (typeof gtag === 'function') gtag('event', 'video_start', { video_title: 'Grok Media Manager walkthrough', video_provider: 'youtube', product: 'gmm' });
+            });
+        })();
+
+        (function () {
+            var dlg = document.getElementById('shot-dialog');
+            if (!dlg || typeof dlg.showModal !== 'function') return;
+            var figs = Array.prototype.slice.call(document.querySelectorAll('figure[data-shot]'));
+            var img = document.getElementById('shot-img'), title = document.getElementById('shot-title'),
+                chips = document.getElementById('shot-chips'), desc = document.getElementById('shot-desc'),
+                count = document.getElementById('shot-count'), closeBtn = document.getElementById('shot-close');
+            var cur = 0, opener = null;
+            function show(i) {
+                cur = (i + figs.length) % figs.length;
+                var f = figs[cur], src = f.querySelector('img');
+                var full = src.getAttribute('data-full') || src.getAttribute('src');
+                img.removeAttribute('srcset');
+                img.src = full;
+                img.srcset = src.getAttribute('src') + ' 1280w, ' + full + ' 2560w';
+                img.sizes = '(min-width: 1024px) calc(100vw - 380px), 100vw';
+                img.alt = src.alt;
+                title.innerHTML = f.querySelector('h3').innerHTML;
+                chips.innerHTML = '';
+                f.querySelectorAll('figcaption .ui, figcaption .accent').forEach(function (c) { chips.appendChild(c.cloneNode(true)); chips.appendChild(document.createTextNode(' ')); });
+                desc.innerHTML = f.querySelector('.shot-more').innerHTML;
+                count.textContent = (cur + 1) + ' / ' + figs.length;
+                dlg.querySelector('.shot-frame').scrollTop = 0;
+                if (typeof gtag === 'function') gtag('event', 'view_screenshot', { product: 'gmm', screenshot: full.split('/').pop() });
+            }
+            figs.forEach(function (f, i) {
+                f.querySelector('.shot-btn').addEventListener('click', function () {
+                    opener = this; show(i); dlg.showModal(); closeBtn.focus();
+                });
+            });
+            document.getElementById('shot-prev').addEventListener('click', function () { show(cur - 1); });
+            document.getElementById('shot-next').addEventListener('click', function () { show(cur + 1); });
+            closeBtn.addEventListener('click', function () { dlg.close(); });
+            dlg.addEventListener('keydown', function (e) {
+                if (e.key === 'ArrowRight') { e.preventDefault(); show(cur + 1); }
+                if (e.key === 'ArrowLeft') { e.preventDefault(); show(cur - 1); }
+            });
+            dlg.addEventListener('click', function (e) { if (e.target === dlg || e.target.classList.contains('shot-media')) dlg.close(); });
+            dlg.addEventListener('close', function () { img.removeAttribute('src'); img.removeAttribute('srcset'); if (opener) opener.focus(); });
+        })();
+        // 7-language switcher: persist manual preference so auto-detect respects user choice
+        (function () {
+            var map = {
+                'en': '/manager/',
+                'zh-TW': '/manager/zh-TW/',
+                'zh-CN': '/manager/zh-CN/',
+                'ja': '/manager/ja/',
+                'ko': '/manager/ko/',
+                'de': '/manager/de/',
+                'es': '/manager/es/'
+            };
+            function savePref(code) {
+                try { if (map[code]) localStorage.setItem('gmm_lang_pref', code); } catch (e) {}
+            }
+            document.querySelectorAll('.gmm-lang-select').forEach(function (sel) {
+                sel.addEventListener('change', function () {
+                    var code = sel.value;
+                    if (!map[code]) return;
+                    savePref(code);
+                    window.location.assign(map[code] + location.search + location.hash);
+                });
+            });
+            document.querySelectorAll('a[data-gmm-lang]').forEach(function (a) {
+                a.addEventListener('click', function () {
+                    savePref(a.getAttribute('data-gmm-lang'));
+                });
+            });
+        })();
+        document.addEventListener('DOMContentLoaded', function () { if (window.lucide) lucide.createIcons(); });
+    </script>
+</body>
+
+</html>

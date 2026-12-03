@@ -2,6 +2,44 @@
 <html lang="en">
 
 <head>
+    <!-- Auto language redirect on / entry (respects manual choice, skips search bots) -->
+    <script>
+        (function () {
+            try {
+                var ua = navigator.userAgent || '';
+                if (/bot|crawl|spider|slurp|mediapartners|facebookexternalhit|whatsapp|applebot|yandex|baidu|lighthouse/i.test(ua)) return;
+                var map = {
+                    'en': '/',
+                    'zh-TW': '/zh-TW/',
+                    'ja': '/ja/',
+                    'ko': '/ko/',
+                    'es': '/es/',
+                    'de': '/de/'
+                };
+                var pref = '';
+                try { pref = localStorage.getItem('gmd_lang_pref') || ''; } catch (e) {}
+                var target = '';
+                if (pref && map[pref]) {
+                    target = pref;
+                } else {
+                    var list = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || ''];
+                    for (var i = 0; i < list.length; i++) {
+                        var t = String(list[i] || '').toLowerCase();
+                        if (!t) continue;
+                        if (t.indexOf('en') === 0) { target = 'en'; break; }
+                        if (t.indexOf('zh') === 0) { target = 'zh-TW'; break; }
+                        if (t.indexOf('ja') === 0) { target = 'ja'; break; }
+                        if (t.indexOf('ko') === 0) { target = 'ko'; break; }
+                        if (t.indexOf('es') === 0) { target = 'es'; break; }
+                        if (t.indexOf('de') === 0) { target = 'de'; break; }
+                    }
+                }
+                if (target && target !== 'en' && map[target]) {
+                    location.replace(map[target] + location.search + location.hash);
+                }
+            } catch (e) {}
+        })();
+    </script>
     <!-- Google tag (gtag.js) -->
     <script>
         // GA4: never load or send from local dev/test hosts (localhost, 127.0.0.1). Production only.

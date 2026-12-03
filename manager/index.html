@@ -2,6 +2,48 @@
 <html lang="en">
 
 <head>
+    <!-- Auto language redirect on /manager/ entry (respects manual choice, skips search bots) -->
+    <script>
+        (function () {
+            try {
+                var ua = navigator.userAgent || '';
+                if (/bot|crawl|spider|slurp|mediapartners|facebookexternalhit|whatsapp|applebot|yandex|baidu|lighthouse/i.test(ua)) return;
+                var map = {
+                    'en': '/manager/',
+                    'zh-TW': '/manager/zh-TW/',
+                    'zh-CN': '/manager/zh-CN/',
+                    'ja': '/manager/ja/',
+                    'ko': '/manager/ko/',
+                    'de': '/manager/de/',
+                    'es': '/manager/es/'
+                };
+                var pref = '';
+                try { pref = localStorage.getItem('gmm_lang_pref') || ''; } catch (e) {}
+                var target = '';
+                if (pref && map[pref]) {
+                    target = pref;
+                } else {
+                    var list = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || ''];
+                    for (var i = 0; i < list.length; i++) {
+                        var t = String(list[i] || '').toLowerCase();
+                        if (!t) continue;
+                        if (t.indexOf('en') === 0) { target = 'en'; break; }
+                        if (t.indexOf('zh') === 0) {
+                            target = (t.indexOf('tw') !== -1 || t.indexOf('hk') !== -1 || t.indexOf('mo') !== -1 || t.indexOf('hant') !== -1) ? 'zh-TW' : 'zh-CN';
+                            break;
+                        }
+                        if (t.indexOf('ja') === 0) { target = 'ja'; break; }
+                        if (t.indexOf('ko') === 0) { target = 'ko'; break; }
+                        if (t.indexOf('de') === 0) { target = 'de'; break; }
+                        if (t.indexOf('es') === 0) { target = 'es'; break; }
+                    }
+                }
+                if (target && target !== 'en' && map[target]) {
+                    location.replace(map[target] + location.search + location.hash);
+                }
+            } catch (e) {}
+        })();
+    </script>
     <!-- Google tag (gtag.js) -->
     <script>
         // GA4: never load or send from local dev/test hosts (localhost, 127.0.0.1). Production only.
@@ -30,7 +72,12 @@
 
     <!-- Hreflang -->
     <link rel="alternate" hreflang="en" href="https://grokmedia.kario-studio.com/manager/">
+    <link rel="alternate" hreflang="zh-TW" href="https://grokmedia.kario-studio.com/manager/zh-TW/">
     <link rel="alternate" hreflang="zh-CN" href="https://grokmedia.kario-studio.com/manager/zh-CN/">
+    <link rel="alternate" hreflang="ja" href="https://grokmedia.kario-studio.com/manager/ja/">
+    <link rel="alternate" hreflang="ko" href="https://grokmedia.kario-studio.com/manager/ko/">
+    <link rel="alternate" hreflang="de" href="https://grokmedia.kario-studio.com/manager/de/">
+    <link rel="alternate" hreflang="es" href="https://grokmedia.kario-studio.com/manager/es/">
     <link rel="alternate" hreflang="x-default" href="https://grokmedia.kario-studio.com/manager/">
 
     <!-- Open Graph -->
@@ -187,6 +234,9 @@
         details > summary { list-style: none; cursor: pointer; }
         details > summary::-webkit-details-marker { display: none; }
         details[open] .chev { transform: rotate(180deg); }
+        .gmm-lang-select { appearance: none; background: #0f172a url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%2394a3b8' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 8px center; border: 1px solid #334155; color: #cbd5e1; border-radius: 8px; padding: 5px 26px 5px 10px; font-size: 13px; font-weight: 500; cursor: pointer; line-height: 1.3; }
+        .gmm-lang-select:hover, .gmm-lang-select:focus-visible { border-color: var(--gmm-accent); color: #ffffff; outline: none; }
+        .gmm-lang-select--sm { font-size: 12px; padding: 4px 24px 4px 8px; }
     </style>
 </head>
 
@@ -208,11 +258,11 @@
                     <a href="/manager/privacy.html" class="hover:text-white">Privacy policy</a>
                     <a href="#pricing" class="hover:text-white">Pricing</a>
                     <a href="#faq" class="hover:text-white">FAQ</a>
-                    <a href="/manager/zh-CN/" class="text-slate-400 hover:text-white" hreflang="zh-CN">简体中文</a>
+                    <select class="gmm-lang-select" aria-label="Language"><option value="en" selected>English</option><option value="zh-TW">繁體中文</option><option value="zh-CN">简体中文</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="de">Deutsch</option><option value="es">Español</option></select>
                     <a href="/" class="text-slate-500 hover:text-slate-300" title="The sister extension: a downloader">Grok Media Downloader</a>
                 </div>
                 <div class="md:hidden flex items-center gap-4">
-                    <a href="/manager/zh-CN/" class="text-xs text-slate-400 hover:text-white" hreflang="zh-CN">简体中文</a>
+                    <select class="gmm-lang-select gmm-lang-select--sm" aria-label="Language"><option value="en" selected>English</option><option value="zh-TW">繁體中文</option><option value="zh-CN">简体中文</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="de">Deutsch</option><option value="es">Español</option></select>
                     <a href="#pricing" class="text-sm font-semibold accent">Pricing</a>
                 </div>
             </div>
@@ -707,11 +757,13 @@
             <nav class="flex flex-wrap gap-x-5 gap-y-2" aria-label="Footer">
                 <a href="/manager/privacy.html" class="hover:text-white">Privacy policy</a>
                 <a href="#pricing" class="hover:text-white">Pricing</a>
-                <a href="/manager/zh-CN/" class="hover:text-white" hreflang="zh-CN">简体中文</a>
                 <a href="/" class="hover:text-white">Grok Media Downloader</a>
                 <a href="https://www.kario-studio.com" target="_blank" rel="noopener noreferrer" class="hover:text-white">Kario Studio</a>
             </nav>
         </div>
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-6 pt-5 border-t border-slate-900/80 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-xs text-slate-500" aria-label="Language">
+            <a href="/manager/" hreflang="en" data-gmm-lang="en" class="text-slate-300 font-medium">English</a> · <a href="/manager/zh-TW/" hreflang="zh-TW" data-gmm-lang="zh-TW" class="hover:text-white">繁體中文</a> · <a href="/manager/zh-CN/" hreflang="zh-CN" data-gmm-lang="zh-CN" class="hover:text-white">简体中文</a> · <a href="/manager/ja/" hreflang="ja" data-gmm-lang="ja" class="hover:text-white">日本語</a> · <a href="/manager/ko/" hreflang="ko" data-gmm-lang="ko" class="hover:text-white">한국어</a> · <a href="/manager/de/" hreflang="de" data-gmm-lang="de" class="hover:text-white">Deutsch</a> · <a href="/manager/es/" hreflang="es" data-gmm-lang="es" class="hover:text-white">Español</a>
+        </nav>
     </footer>
 
     <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 hidden bg-slate-800 border border-slate-700 text-white px-6 py-3 rounded-lg shadow-2xl text-sm"></div>
@@ -913,6 +965,34 @@
             });
             dlg.addEventListener('click', function (e) { if (e.target === dlg || e.target.classList.contains('shot-media')) dlg.close(); });
             dlg.addEventListener('close', function () { img.removeAttribute('src'); img.removeAttribute('srcset'); if (opener) opener.focus(); });
+        })();
+        // 7-language switcher: persist manual preference so auto-detect respects user choice
+        (function () {
+            var map = {
+                'en': '/manager/',
+                'zh-TW': '/manager/zh-TW/',
+                'zh-CN': '/manager/zh-CN/',
+                'ja': '/manager/ja/',
+                'ko': '/manager/ko/',
+                'de': '/manager/de/',
+                'es': '/manager/es/'
+            };
+            function savePref(code) {
+                try { if (map[code]) localStorage.setItem('gmm_lang_pref', code); } catch (e) {}
+            }
+            document.querySelectorAll('.gmm-lang-select').forEach(function (sel) {
+                sel.addEventListener('change', function () {
+                    var code = sel.value;
+                    if (!map[code]) return;
+                    savePref(code);
+                    window.location.assign(map[code] + location.search + location.hash);
+                });
+            });
+            document.querySelectorAll('a[data-gmm-lang]').forEach(function (a) {
+                a.addEventListener('click', function () {
+                    savePref(a.getAttribute('data-gmm-lang'));
+                });
+            });
         })();
         document.addEventListener('DOMContentLoaded', function () { if (window.lucide) lucide.createIcons(); });
     </script>

@@ -53,6 +53,10 @@ function getLangFromPath() {
 
 // Switch to a specific language
 function switchLanguage(targetLang) {
+    try {
+        localStorage.setItem('gmd_lang_pref', targetLang);
+    } catch (e) { /* storage blocked */ }
+
     const currentLang = getLangFromPath();
     if (targetLang === currentLang) return;
 
@@ -74,7 +78,7 @@ function switchLanguage(targetLang) {
     const prefixMap = { 'en': '', 'zh-TW': '/zh-TW', 'ja': '/ja', 'ko': '/ko', 'es': '/es', 'de': '/de' };
     const newPath = prefixMap[targetLang] + basePath;
 
-    window.location.href = newPath;
+    window.location.href = newPath + window.location.search + window.location.hash;
 }
 
 // Get translation for a given key

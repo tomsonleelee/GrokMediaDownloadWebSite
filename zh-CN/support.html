@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script>
+        // GA4: never load or send from local dev/test hosts (localhost, 127.0.0.1). Production only.
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        if (location.hostname === 'localhost' || location.hostname === '127.0.0.1') {
+            window['ga-disable-G-6YPN8563C6'] = true;
+        } else {
+            var gtagScript = document.createElement('script'); gtagScript.async = true;
+            gtagScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-6YPN8563C6';
+            document.head.appendChild(gtagScript);
+        }
+        gtag('js', new Date());
+        gtag('config', 'G-6YPN8563C6');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>报告问题与联系支持 | Kario Studio</title>
+    <meta name="description" content="使用 Grok Media Downloader 或 Grok Media Manager 时遇到问题？填写表单报告，我们将通过电子邮件回复。">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Kario Studio">
+    <link rel="canonical" href="https://grokmedia.kario-studio.com/zh-CN/support.html">
+    <link rel="alternate" hreflang="en" href="https://grokmedia.kario-studio.com/support.html">
+    <link rel="alternate" hreflang="zh-TW" href="https://grokmedia.kario-studio.com/zh-TW/support.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://grokmedia.kario-studio.com/zh-CN/support.html">
+    <link rel="alternate" hreflang="ja" href="https://grokmedia.kario-studio.com/ja/support.html">
+    <link rel="alternate" hreflang="ko" href="https://grokmedia.kario-studio.com/ko/support.html">
+    <link rel="alternate" hreflang="de" href="https://grokmedia.kario-studio.com/de/support.html">
+    <link rel="alternate" hreflang="es" href="https://grokmedia.kario-studio.com/es/support.html">
+    <link rel="alternate" hreflang="x-default" href="https://grokmedia.kario-studio.com/support.html">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://grokmedia.kario-studio.com/zh-CN/support.html">
+    <meta property="og:title" content="报告问题与联系支持 | Kario Studio">
+    <meta property="og:description" content="使用 Grok Media Downloader 或 Grok Media Manager 时遇到问题？填写表单报告，我们将通过电子邮件回复。">
+    <meta property="og:image" content="https://grokmedia.kario-studio.com/assets/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:locale" content="zh_CN">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="报告问题与联系支持 | Kario Studio">
+    <meta name="twitter:description" content="使用 Grok Media Downloader 或 Grok Media Manager 时遇到问题？填写表单报告，我们将通过电子邮件回复。">
+    <meta name="twitter:image" content="https://grokmedia.kario-studio.com/assets/og-image.jpg">
+
+    <link rel="icon" href="/assets/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="/css/styles.css?v=20261121">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@1.7.0/dist/umd/lucide.min.js" integrity="sha384-CykfT8/c0napBs4OEPBYSNzMhNhJUvjNEulxWZVAK+p2D3vEfYGg9zyOd8bzqyNO" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    <style>
+        body { font-family: 'Inter', 'Noto Sans TC', 'Noto Sans SC', 'Noto Sans JP', 'Noto Sans KR', sans-serif; }
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #0f172a; }
+        ::-webkit-scrollbar-thumb { background: #334155; border-radius: 4px; }
+
+        /* Honeypot: off-screen for people, present for bots. Not display:none, so naive bots still "see" it. */
+        .hp { position: absolute; left: -10000px; top: auto; width: 1px; height: 1px; overflow: hidden; }
+
+        .field { width: 100%; background: #020617; border: 1px solid #334155; border-radius: .75rem; padding: .75rem 1rem; color: #fff; transition: border-color .15s; }
+        .field::placeholder { color: #475569; }
+        .field:focus { outline: none; border-color: #ec4899; box-shadow: 0 0 0 3px rgba(236, 72, 153, .2); }
+        .field[aria-invalid="true"] { border-color: #f87171; }
+        select.field { appearance: none; -webkit-appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%2394a3b8' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m4 6 4 4 4-4'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 1rem center; padding-right: 2.75rem; }
+
+        .support-lang-select { background-color: #0f172a; color: #cbd5e1; border: 1px solid #334155; border-radius: 8px; padding: 5px 28px 5px 10px; font-size: 13px; font-weight: 500; cursor: pointer; appearance: none; -webkit-appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%2394a3b8' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 8px center; transition: border-color .15s, color .15s; }
+        .support-lang-select:hover, .support-lang-select:focus-visible { border-color: #ec4899; color: #ffffff; outline: none; }
+
+        /* Product tiles */
+        .tile input { position: absolute; opacity: 0; pointer-events: none; }
+        .tile span.box { display: flex; align-items: center; gap: .75rem; border: 1px solid #334155; border-radius: .75rem; padding: .75rem 1rem; background: #020617; cursor: pointer; transition: border-color .15s, background .15s; }
+        .tile input:focus-visible + span.box { box-shadow: 0 0 0 3px rgba(236, 72, 153, .35); }
+        .tile input:checked + span.box { border-color: #ec4899; background: rgba(236, 72, 153, .08); }
+        .tile input:checked + span.box .check { opacity: 1; }
+        .tile .check { opacity: 0; margin-left: auto; color: #ec4899; transition: opacity .15s; }
+        .tile .ic { width: 2rem; height: 2rem; border-radius: .5rem; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+        .tile .ic-gmd { background: #db2777; color: #fff; }
+        .tile .ic-gmm { background: #F5C542; color: #0b0f1a; }
+
+        @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+    </style>
+</head>
+
+<body class="bg-slate-950 text-slate-50 antialiased selection:bg-pink-500 selection:text-white">
+
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:bg-pink-500 focus:text-white focus:px-4 focus:py-2 focus:rounded-lg">跳至主要内容</a>
+
+    <nav class="fixed w-full z-50 top-0 left-0 border-b border-slate-800/50 bg-slate-950/80 backdrop-blur-md" aria-label="Main">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <a href="https://www.kario-studio.com" class="flex items-center gap-2" target="_blank" rel="noopener noreferrer">
+                    <span class="w-8 h-8 rounded-lg flex items-center justify-center bg-slate-800 text-white"><i data-lucide="life-buoy" class="w-5 h-5"></i></span>
+                    <span class="font-bold text-lg tracking-tight whitespace-nowrap">Kario Studio <span class="text-slate-400 font-medium hidden sm:inline">联系支持</span></span>
+                </a>
+                <div class="flex items-center gap-4 sm:gap-6 text-xs sm:text-sm font-medium text-slate-300 whitespace-nowrap">
+                    <a href="/" class="hover:text-white hidden sm:inline">Grok Media Downloader</a>
+                    <a href="/manager/zh-CN/" class="hover:text-white hidden sm:inline">Grok Media Manager</a>
+                    <select class="support-lang-select" aria-label="语言"><option value="en">English</option><option value="zh-TW">繁體中文</option><option value="zh-CN" selected>简体中文</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="de">Deutsch</option><option value="es">Español</option></select>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main id="main-content">
+        <section class="pt-32 pb-8 lg:pt-40 lg:pb-10">
+            <div class="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h1 class="text-3xl md:text-4xl font-extrabold tracking-tight">报告问题</h1>
+                <p class="text-slate-400 mt-3 leading-relaxed">功能异常、付款或订阅问题，或功能建议？告诉我们具体情况，我们会通过电子邮件回复。更习惯直接发邮件？请发送至 <a href="mailto:support@kario-studio.com" class="text-pink-400 hover:text-pink-300 underline underline-offset-2">support@kario-studio.com</a>。</p>
+            </div>
+        </section>
+
+        <section class="pb-20">
+            <div class="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8">
+
+                <form id="report-form" class="bg-slate-900 border border-slate-800 rounded-2xl p-6 md:p-8 space-y-6" novalidate>
+
+                    <fieldset>
+                        <legend class="block text-sm font-semibold text-slate-200 mb-2">请问是哪一款扩展？</legend>
+                        <div class="grid sm:grid-cols-2 gap-3">
+                            <label class="tile relative">
+                                <input type="radio" name="product" value="gmd" required>
+                                <span class="box">
+                                    <span class="ic ic-gmd"><i data-lucide="download" class="w-4 h-4"></i></span>
+                                    <span class="text-sm font-semibold text-white">Grok Media Downloader</span>
+                                    <i data-lucide="check" class="check w-5 h-5"></i>
+                                </span>
+                            </label>
+                            <label class="tile relative">
+                                <input type="radio" name="product" value="gmm" required>
+                                <span class="box">
+                                    <span class="ic ic-gmm"><i data-lucide="layout-grid" class="w-4 h-4"></i></span>
+                                    <span class="text-sm font-semibold text-white">Grok Media Manager</span>
+                                    <i data-lucide="check" class="check w-5 h-5"></i>
+                                </span>
+                            </label>
+                        </div>
+                        <p class="field-error text-sm text-red-400 mt-2" data-for="product" hidden>请选择对应的扩展。</p>
+                    </fieldset>
+
+                    <div>
+                        <label for="category" class="block text-sm font-semibold text-slate-200 mb-2">请问是哪类问题？</label>
+                        <select id="category" name="category" class="field" required>
+                            <option value="bug">功能异常或报错</option>
+                            <option value="billing">付款或订阅问题</option>
+                            <option value="license">许可证密钥或激活问题</option>
+                            <option value="feature">功能建议</option>
+                            <option value="other">其他事项</option>
+                        </select>
+                    </div>
+
+                    <div class="grid sm:grid-cols-5 gap-4">
+                        <div class="sm:col-span-3">
+                            <label for="email" class="block text-sm font-semibold text-slate-200 mb-2">你的电子邮箱</label>
+                            <input type="email" id="email" name="email" class="field" autocomplete="email" inputmode="email" placeholder="you@example.com" required>
+                            <p class="text-xs text-slate-500 mt-1.5">我们会回复到此邮箱。涉及许可证或付款问题，请填写购买时使用的邮箱。</p>
+                            <p class="field-error text-sm text-red-400 mt-1.5" data-for="email" hidden>请输入有效的电子邮箱地址，以便我们回复。</p>
+                        </div>
+                        <div class="sm:col-span-2">
+                            <label for="version" class="block text-sm font-semibold text-slate-200 mb-2">扩展版本 <span class="font-normal text-slate-500">（选填）</span></label>
+                            <input type="text" id="version" name="version" class="field" maxlength="32" autocomplete="off" spellcheck="false" placeholder="例如 2.6.4">
+                            <p class="text-xs text-slate-500 mt-1.5">可在 <span class="font-mono">chrome://extensions</span> 查看。</p>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label for="message" class="block text-sm font-semibold text-slate-200 mb-2">发生了什么情况？</label>
+                        <textarea id="message" name="message" class="field" rows="7" minlength="10" maxlength="3000" required placeholder="请描述你的操作步骤、预期结果和实际发生的情况。附上报错信息会很有帮助。"></textarea>
+                        <div class="flex justify-between gap-4 mt-1.5 text-xs text-slate-500">
+                            <span>需要附带截图？提交后可直接通过邮件补充发送给我们。</span>
+                            <span class="whitespace-nowrap"><span id="count">0</span> / 3000</span>
+                        </div>
+                        <p class="field-error text-sm text-red-400 mt-1.5" data-for="message" hidden>请输入至少 10 个字符（最多 3000 个字符）。</p>
+                    </div>
+
+                    <!-- Honeypot: people never see or fill this. Bots that fill every field do. -->
+                    <div class="hp" aria-hidden="true">
+                        <label for="website">Website</label>
+                        <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+                    </div>
+
+                    <div class="pt-2">
+                        <button type="submit" id="submit-btn" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 bg-gradient-to-r from-pink-600 to-purple-600 hover:from-pink-500 hover:to-purple-500 text-white rounded-xl font-bold transition-all shadow-lg shadow-pink-500/20 disabled:opacity-60 disabled:cursor-not-allowed">
+                            <i data-lucide="send" class="w-4 h-4"></i>
+                            <span id="submit-label">发送报告</span>
+                        </button>
+                        <p id="form-status" class="text-sm mt-4 leading-relaxed" role="alert" aria-live="polite" hidden></p>
+                        <p class="text-xs text-slate-500 mt-4">你在此填写的内容仅用于回复你，只会发送到我们的支持邮箱，不会用于其他用途。 <a href="/manager/privacy.html" class="underline underline-offset-2 hover:text-slate-300">隐私政策</a></p>
+                    </div>
+                </form>
+
+                <div id="report-done" class="bg-slate-900 border border-emerald-500/40 rounded-2xl p-6 md:p-8" hidden>
+                    <div class="flex items-start gap-4">
+                        <div class="w-10 h-10 rounded-full bg-emerald-500/15 text-emerald-400 flex items-center justify-center flex-shrink-0"><i data-lucide="check" class="w-5 h-5"></i></div>
+                        <div>
+                            <h2 class="text-xl font-bold text-white">感谢反馈，我们已收到你的报告。</h2>
+                            <p id="done-text" class="text-slate-300 mt-2 leading-relaxed">我们通常会在 1–2 个工作日内通过邮件回复。</p>
+                            <p class="text-slate-400 text-sm mt-3">有截图或视频要补充？可直接回复我们的邮件，或发送至 <a href="mailto:support@kario-studio.com" class="text-pink-400 hover:text-pink-300 underline underline-offset-2">support@kario-studio.com</a>。</p>
+                            <button type="button" id="again-btn" class="mt-5 text-sm font-semibold text-slate-300 hover:text-white underline underline-offset-2">再提交一份报告</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-10 text-sm text-slate-400 leading-relaxed">
+                    <h2 class="text-base font-semibold text-slate-200 mb-2">提供以下信息能帮我们更快定位问题</h2>
+                    <ul class="list-disc pl-5 space-y-1">
+                        <li>你执行的具体步骤，以及页面实际显示的结果。</li>
+                        <li>你的 Chrome 版本，以及是否同时运行了其他扩展。</li>
+                        <li>涉及许可证问题时，请提供付款使用的邮箱及订单号（如有）。切勿发送银行卡信息。</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-slate-950 border-t border-slate-900 py-10 text-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row md:items-center md:justify-between gap-4 text-slate-500">
+            <p>© 2026 <a href="https://www.kario-studio.com" target="_blank" rel="noopener noreferrer" class="hover:text-white">Kario LLC</a> · 与 xAI 或 Grok 无任何隶属关系。</p>
+            <nav class="flex flex-wrap gap-x-5 gap-y-2" aria-label="Footer">
+                <a href="/" class="hover:text-white">Grok Media Downloader</a>
+                <a href="/manager/zh-CN/" class="hover:text-white">Grok Media Manager</a>
+                <a href="/manager/privacy.html" class="hover:text-white">隐私政策</a>
+                <a href="/terms.html" class="hover:text-white">服务条款</a>
+                <a href="/faq.html" class="hover:text-white">常见问题</a>
+                <a href="mailto:support@kario-studio.com" class="hover:text-white">support@kario-studio.com</a>
+            </nav>
+        </div>
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-6 pt-5 border-t border-slate-900 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-xs text-slate-500" aria-label="语言">
+            <a href="/support.html" hreflang="en" data-support-lang="en" class="hover:text-white">English</a> · <a href="/zh-TW/support.html" hreflang="zh-TW" data-support-lang="zh-TW" class="hover:text-white">繁體中文</a> · <a href="/zh-CN/support.html" hreflang="zh-CN" data-support-lang="zh-CN" class="text-slate-300 font-medium">简体中文</a> · <a href="/ja/support.html" hreflang="ja" data-support-lang="ja" class="hover:text-white">日本語</a> · <a href="/ko/support.html" hreflang="ko" data-support-lang="ko" class="hover:text-white">한국어</a> · <a href="/de/support.html" hreflang="de" data-support-lang="de" class="hover:text-white">Deutsch</a> · <a href="/es/support.html" hreflang="es" data-support-lang="es" class="hover:text-white">Español</a>
+        </nav>
+    </footer>
+
+    <script>
+    (function () {
+        'use strict';
+
+        var I18N = {"submit": "发送报告", "sending": "发送中…", "doneTpl": "我们会回复至 {mail}，通常在 1–2 个工作日内发送。", "err400Default": "请检查表单内容后重试。", "errOrEmail": " 或直接发邮件至 {mail}。", "err429": "当前网络提交次数过多，请等待几分钟后重试，或发邮件至 {mail}。", "errServer": "暂时无法保存你的报告，请稍等一分钟后重试，或发邮件至 {mail}。", "errTimeout": "请求超时。请检查网络连接后重试，或发邮件至 {mail}。", "errNetwork": "暂时无法连接服务器。请检查网络连接后重试，或发邮件至 {mail}。"};
+        var LANG_PATHS = {
+            'en': '/support.html',
+            'zh-TW': '/zh-TW/support.html',
+            'zh-CN': '/zh-CN/support.html',
+            'ja': '/ja/support.html',
+            'ko': '/ko/support.html',
+            'de': '/de/support.html',
+            'es': '/es/support.html'
+        };
+
+        // Language switcher (preserves ?product=gmm|gmd&v=... and saves preference)
+        function switchSupportLang(lang) {
+            if (!LANG_PATHS[lang]) return;
+            try { localStorage.setItem('support_lang_pref', lang); } catch (e) {}
+            location.assign(LANG_PATHS[lang] + location.search + location.hash);
+        }
+        document.querySelectorAll('.support-lang-select').forEach(function (sel) {
+            sel.addEventListener('change', function () { switchSupportLang(sel.value); });
+        });
+        document.querySelectorAll('[data-support-lang]').forEach(function (a) {
+            a.addEventListener('click', function (e) {
+                var lang = a.getAttribute('data-support-lang');
+                try { if (lang) localStorage.setItem('support_lang_pref', lang); } catch (err) {}
+                if (location.search || location.hash) {
+                    e.preventDefault();
+                    location.assign(a.getAttribute('href') + location.search + location.hash);
+                }
+            });
+        });
+
+        // Same origin rule as js/components.js: production talks to the license API; local dev
+        // (python3 -m http.server) talks to a stub on 127.0.0.1:8787 unless localStorage.gmd_api_base says otherwise.
+        var IS_LOCALHOST = location.hostname === 'localhost' || location.hostname === '127.0.0.1';
+        var API_BASE = IS_LOCALHOST
+            ? ((function () { try { return localStorage.getItem('gmd_api_base'); } catch (e) { return null; } })() || 'http://127.0.0.1:8787')
+            : 'https://api.kario-studio.com';
+        var ENDPOINT = API_BASE + '/api/report';
+        var MAIL = '<a href="mailto:support@kario-studio.com" class="underline underline-offset-2 hover:text-white">support@kario-studio.com</a>';
+
+        var form = document.getElementById('report-form');
+        var done = document.getElementById('report-done');
+        var status = document.getElementById('form-status');
+        var btn = document.getElementById('submit-btn');
+        var label = document.getElementById('submit-label');
+        var email = document.getElementById('email');
+        var version = document.getElementById('version');
+        var message = document.getElementById('message');
+        var category = document.getElementById('category');
+        var count = document.getElementById('count');
+
+        // --- Prefill from the extension's link: ?product=gmm|gmd&v=<version> ---
+        try {
+            var qs = new URLSearchParams(location.search);
+            var p = (qs.get('product') || '').toLowerCase();
+            var radio = form.querySelector('input[name="product"][value="' + p + '"]');
+            if (radio) radio.checked = true;
+            var v = (qs.get('v') || '').replace(/[^0-9A-Za-z._+-]/g, '').slice(0, 32);
+            if (v) version.value = v;
+        } catch (e) {}
+
+        function escapeHtml(s) {
+            return String(s).replace(/[&<>"']/g, function (c) {
+                return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+            });
+        }
+
+        function showStatus(html, kind) {
+            status.innerHTML = html;
+            status.className = 'text-sm mt-4 leading-relaxed ' + (kind === 'error' ? 'text-red-400' : 'text-slate-300');
+            status.hidden = false;
+        }
+
+        function setFieldError(name, on) {
+            var el = form.querySelector('.field-error[data-for="' + name + '"]');
+            if (el) el.hidden = !on;
+            var input = form.querySelector('[name="' + name + '"]');
+            if (input && input.type !== 'radio') input.setAttribute('aria-invalid', on ? 'true' : 'false');
+        }
+
+        function track(success, reason) {
+            if (typeof gtag !== 'function') return;
+            gtag('event', 'form_submit', { form_name: 'report', success: success, event_category: 'conversion', reason: reason || '' });
+        }
+
+        message.addEventListener('input', function () { count.textContent = message.value.length; });
+        count.textContent = message.value.length;
+
+        form.addEventListener('submit', function (e) {
+            e.preventDefault();
+            status.hidden = true;
+
+            var product = (form.querySelector('input[name="product"]:checked') || {}).value || '';
+            var msg = message.value.trim();
+            var mail = email.value.trim();
+            var ver = version.value.trim().slice(0, 32);
+
+            var bad = false;
+            setFieldError('product', !product); bad = bad || !product;
+            var mailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail);
+            setFieldError('email', !mailOk); bad = bad || !mailOk;
+            var msgOk = msg.length >= 10 && msg.length <= 3000;
+            setFieldError('message', !msgOk); bad = bad || !msgOk;
+            if (bad) {
+                var first = form.querySelector('[aria-invalid="true"], .field-error:not([hidden])');
+                if (first) first.scrollIntoView({ block: 'center' });
+                return;
+            }
+
+            var payload = {
+                product: product,
+                email: mail,
+                category: category.value,
+                message: msg,
+                version: ver,
+                website: document.getElementById('website').value
+            };
+
+            btn.disabled = true;
+            label.textContent = I18N.sending;
+
+            var finished = false;
+            function fail(html, reason) {
+                if (finished) return; finished = true;
+                btn.disabled = false;
+                label.textContent = I18N.submit;
+                showStatus(html, 'error');
+                track(false, reason);
+            }
+
+            var controller = ('AbortController' in window) ? new AbortController() : null;
+            var timer = setTimeout(function () { if (controller) controller.abort(); }, 20000);
+
+            fetch(ENDPOINT, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+                body: JSON.stringify(payload),
+                signal: controller ? controller.signal : undefined
+            }).then(function (res) {
+                clearTimeout(timer);
+                return res.text().then(function (text) {
+                    var data = null;
+                    try { data = text ? JSON.parse(text) : null; } catch (e) {}
+                    return { status: res.status, data: data };
+                });
+            }).then(function (r) {
+                if (r.status === 200 && r.data && r.data.ok) {
+                    finished = true;
+                    form.hidden = true;
+                    done.hidden = false;
+                    document.getElementById('done-text').textContent = I18N.doneTpl.replace('{mail}', mail);
+                    done.scrollIntoView({ block: 'start' });
+                    track(true);
+                    return;
+                }
+                if (r.status === 400) {
+                    var why = (r.data && r.data.error) ? escapeHtml(r.data.error) : I18N.err400Default;
+                    fail(why.replace(/[.!]?\s*$/, '') + I18N.errOrEmail.replace('{mail}', MAIL), 'invalid');
+                } else if (r.status === 429) {
+                    fail(I18N.err429.replace('{mail}', MAIL), 'rate_limited');
+                } else {
+                    fail(I18N.errServer.replace('{mail}', MAIL), 'server_' + r.status);
+                }
+            }).catch(function (err) {
+                clearTimeout(timer);
+                var timedOut = err && err.name === 'AbortError';
+                fail((timedOut ? I18N.errTimeout : I18N.errNetwork).replace('{mail}', MAIL), timedOut ? 'timeout' : 'network');
+            });
+        });
+
+        document.getElementById('again-btn').addEventListener('click', function () {
+            message.value = '';
+            count.textContent = '0';
+            btn.disabled = false;
+            label.textContent = I18N.submit;
+            done.hidden = true;
+            form.hidden = false;
+            status.hidden = true;
+            message.focus();
+        });
+
+        document.addEventListener('DOMContentLoaded', function () { if (window.lucide) lucide.createIcons(); });
+        if (document.readyState !== 'loading' && window.lucide) lucide.createIcons();
+    })();
+    </script>
+</body>
+
+</html>

@@ -2,6 +2,57 @@
 <html lang="en">
 
 <head>
+    <!-- Auto language redirect on /support.html entry (respects manual choice, skips search bots) -->
+    <script>
+        (function () {
+            try {
+                var ua = navigator.userAgent || '';
+                if (/bot|crawl|spider|slurp|mediapartners|facebookexternalhit|whatsapp|applebot|yandex|baidu|lighthouse/i.test(ua)) return;
+                var map = {
+                    'en': '/support.html',
+                    'zh-TW': '/zh-TW/support.html',
+                    'zh-CN': '/zh-CN/support.html',
+                    'ja': '/ja/support.html',
+                    'ko': '/ko/support.html',
+                    'de': '/de/support.html',
+                    'es': '/es/support.html'
+                };
+                var pref = '';
+                try {
+                    var qs = new URLSearchParams(location.search);
+                    var prod = (qs.get('product') || '').toLowerCase();
+                    pref = localStorage.getItem('support_lang_pref')
+                        || (prod === 'gmm' ? localStorage.getItem('gmm_lang_pref') : '')
+                        || (prod === 'gmd' ? localStorage.getItem('gmd_lang_pref') : '')
+                        || localStorage.getItem('gmm_lang_pref')
+                        || localStorage.getItem('gmd_lang_pref')
+                        || '';
+                } catch (e) {}
+                var target = '';
+                if (pref && map[pref]) {
+                    target = pref;
+                } else {
+                    var list = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || ''];
+                    for (var i = 0; i < list.length; i++) {
+                        var t = String(list[i] || '').toLowerCase();
+                        if (!t) continue;
+                        if (t.indexOf('en') === 0) { target = 'en'; break; }
+                        if (t.indexOf('zh') === 0) {
+                            target = (t.indexOf('tw') !== -1 || t.indexOf('hk') !== -1 || t.indexOf('mo') !== -1 || t.indexOf('hant') !== -1) ? 'zh-TW' : 'zh-CN';
+                            break;
+                        }
+                        if (t.indexOf('ja') === 0) { target = 'ja'; break; }
+                        if (t.indexOf('ko') === 0) { target = 'ko'; break; }
+                        if (t.indexOf('de') === 0) { target = 'de'; break; }
+                        if (t.indexOf('es') === 0) { target = 'es'; break; }
+                    }
+                }
+                if (target && target !== 'en' && map[target]) {
+                    location.replace(map[target] + location.search + location.hash);
+                }
+            } catch (e) {}
+        })();
+    </script>
     <!-- Google tag (gtag.js) -->
     <script>
         // GA4: never load or send from local dev/test hosts (localhost, 127.0.0.1). Production only.
@@ -25,6 +76,12 @@
     <meta name="author" content="Kario Studio">
     <link rel="canonical" href="https://grokmedia.kario-studio.com/support.html">
     <link rel="alternate" hreflang="en" href="https://grokmedia.kario-studio.com/support.html">
+    <link rel="alternate" hreflang="zh-TW" href="https://grokmedia.kario-studio.com/zh-TW/support.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://grokmedia.kario-studio.com/zh-CN/support.html">
+    <link rel="alternate" hreflang="ja" href="https://grokmedia.kario-studio.com/ja/support.html">
+    <link rel="alternate" hreflang="ko" href="https://grokmedia.kario-studio.com/ko/support.html">
+    <link rel="alternate" hreflang="de" href="https://grokmedia.kario-studio.com/de/support.html">
+    <link rel="alternate" hreflang="es" href="https://grokmedia.kario-studio.com/es/support.html">
     <link rel="alternate" hreflang="x-default" href="https://grokmedia.kario-studio.com/support.html">
 
     <meta property="og:type" content="website">
@@ -53,7 +110,7 @@
     <script src="https://unpkg.com/lucide@1.7.0/dist/umd/lucide.min.js" integrity="sha384-CykfT8/c0napBs4OEPBYSNzMhNhJUvjNEulxWZVAK+p2D3vEfYGg9zyOd8bzqyNO" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 
     <style>
-        body { font-family: 'Inter', 'Noto Sans TC', 'Noto Sans JP', sans-serif; }
+        body { font-family: 'Inter', 'Noto Sans TC', 'Noto Sans SC', 'Noto Sans JP', 'Noto Sans KR', sans-serif; }
         ::-webkit-scrollbar { width: 8px; }
         ::-webkit-scrollbar-track { background: #0f172a; }
         ::-webkit-scrollbar-thumb { background: #334155; border-radius: 4px; }
@@ -66,6 +123,9 @@
         .field:focus { outline: none; border-color: #ec4899; box-shadow: 0 0 0 3px rgba(236, 72, 153, .2); }
         .field[aria-invalid="true"] { border-color: #f87171; }
         select.field { appearance: none; -webkit-appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%2394a3b8' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m4 6 4 4 4-4'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 1rem center; padding-right: 2.75rem; }
+
+        .support-lang-select { background-color: #0f172a; color: #cbd5e1; border: 1px solid #334155; border-radius: 8px; padding: 5px 28px 5px 10px; font-size: 13px; font-weight: 500; cursor: pointer; appearance: none; -webkit-appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%2394a3b8' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 8px center; transition: border-color .15s, color .15s; }
+        .support-lang-select:hover, .support-lang-select:focus-visible { border-color: #ec4899; color: #ffffff; outline: none; }
 
         /* Product tiles */
         .tile input { position: absolute; opacity: 0; pointer-events: none; }
@@ -94,8 +154,9 @@
                     <span class="font-bold text-lg tracking-tight whitespace-nowrap">Kario Studio <span class="text-slate-400 font-medium hidden sm:inline">Support</span></span>
                 </a>
                 <div class="flex items-center gap-4 sm:gap-6 text-xs sm:text-sm font-medium text-slate-300 whitespace-nowrap">
-                    <a href="/" class="hover:text-white">Grok Media Downloader</a>
-                    <a href="/manager/" class="hover:text-white">Grok Media Manager</a>
+                    <a href="/" class="hover:text-white hidden sm:inline">Grok Media Downloader</a>
+                    <a href="/manager/" class="hover:text-white hidden sm:inline">Grok Media Manager</a>
+                    <select class="support-lang-select" aria-label="Language"><option value="en" selected>English</option><option value="zh-TW">繁體中文</option><option value="zh-CN">简体中文</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="de">Deutsch</option><option value="es">Español</option></select>
                 </div>
             </div>
         </div>
@@ -216,17 +277,53 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row md:items-center md:justify-between gap-4 text-slate-500">
             <p>© 2026 <a href="https://www.kario-studio.com" target="_blank" rel="noopener noreferrer" class="hover:text-white">Kario LLC</a> · Not affiliated with xAI or Grok.</p>
             <nav class="flex flex-wrap gap-x-5 gap-y-2" aria-label="Footer">
+                <a href="/" class="hover:text-white">Grok Media Downloader</a>
+                <a href="/manager/" class="hover:text-white">Grok Media Manager</a>
                 <a href="/privacy.html" class="hover:text-white">Privacy</a>
                 <a href="/terms.html" class="hover:text-white">Terms</a>
                 <a href="/faq.html" class="hover:text-white">FAQ</a>
                 <a href="mailto:support@kario-studio.com" class="hover:text-white">support@kario-studio.com</a>
             </nav>
         </div>
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-6 pt-5 border-t border-slate-900 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-xs text-slate-500" aria-label="Language">
+            <a href="/support.html" hreflang="en" data-support-lang="en" class="text-slate-300 font-medium">English</a> · <a href="/zh-TW/support.html" hreflang="zh-TW" data-support-lang="zh-TW" class="hover:text-white">繁體中文</a> · <a href="/zh-CN/support.html" hreflang="zh-CN" data-support-lang="zh-CN" class="hover:text-white">简体中文</a> · <a href="/ja/support.html" hreflang="ja" data-support-lang="ja" class="hover:text-white">日本語</a> · <a href="/ko/support.html" hreflang="ko" data-support-lang="ko" class="hover:text-white">한국어</a> · <a href="/de/support.html" hreflang="de" data-support-lang="de" class="hover:text-white">Deutsch</a> · <a href="/es/support.html" hreflang="es" data-support-lang="es" class="hover:text-white">Español</a>
+        </nav>
     </footer>
 
     <script>
     (function () {
         'use strict';
+
+        var I18N = {"submit": "Send report", "sending": "Sending…", "doneTpl": "We will reply to {mail}, usually within 1–2 business days.", "err400Default": "Please check the form and try again.", "errOrEmail": " Or e-mail {mail}.", "err429": "Too many reports from this connection. Please wait a few minutes and try again, or e-mail {mail}.", "errServer": "We couldn’t save your report just now. Please try again in a minute, or e-mail {mail}.", "errTimeout": "The request timed out. Check your connection and try again, or e-mail {mail}.", "errNetwork": "We couldn’t reach the server. Check your connection and try again, or e-mail {mail}."};
+        var LANG_PATHS = {
+            'en': '/support.html',
+            'zh-TW': '/zh-TW/support.html',
+            'zh-CN': '/zh-CN/support.html',
+            'ja': '/ja/support.html',
+            'ko': '/ko/support.html',
+            'de': '/de/support.html',
+            'es': '/es/support.html'
+        };
+
+        // Language switcher (preserves ?product=gmm|gmd&v=... and saves preference)
+        function switchSupportLang(lang) {
+            if (!LANG_PATHS[lang]) return;
+            try { localStorage.setItem('support_lang_pref', lang); } catch (e) {}
+            location.assign(LANG_PATHS[lang] + location.search + location.hash);
+        }
+        document.querySelectorAll('.support-lang-select').forEach(function (sel) {
+            sel.addEventListener('change', function () { switchSupportLang(sel.value); });
+        });
+        document.querySelectorAll('[data-support-lang]').forEach(function (a) {
+            a.addEventListener('click', function (e) {
+                var lang = a.getAttribute('data-support-lang');
+                try { if (lang) localStorage.setItem('support_lang_pref', lang); } catch (err) {}
+                if (location.search || location.hash) {
+                    e.preventDefault();
+                    location.assign(a.getAttribute('href') + location.search + location.hash);
+                }
+            });
+        });
 
         // Same origin rule as js/components.js: production talks to the license API; local dev
         // (python3 -m http.server) talks to a stub on 127.0.0.1:8787 unless localStorage.gmd_api_base says otherwise.
@@ -316,13 +413,13 @@
             };
 
             btn.disabled = true;
-            label.textContent = 'Sending…';
+            label.textContent = I18N.sending;
 
             var finished = false;
             function fail(html, reason) {
                 if (finished) return; finished = true;
                 btn.disabled = false;
-                label.textContent = 'Send report';
+                label.textContent = I18N.submit;
                 showStatus(html, 'error');
                 track(false, reason);
             }
@@ -347,24 +444,23 @@
                     finished = true;
                     form.hidden = true;
                     done.hidden = false;
-                    document.getElementById('done-text').textContent =
-                        'We will reply to ' + mail + ', usually within 1–2 business days.';
+                    document.getElementById('done-text').textContent = I18N.doneTpl.replace('{mail}', mail);
                     done.scrollIntoView({ block: 'start' });
                     track(true);
                     return;
                 }
                 if (r.status === 400) {
-                    var why = (r.data && r.data.error) ? escapeHtml(r.data.error) : 'Please check the form and try again.';
-                    fail(why.replace(/[.!]?\s*$/, '.') + ' Or e-mail ' + MAIL + '.', 'invalid');
+                    var why = (r.data && r.data.error) ? escapeHtml(r.data.error) : I18N.err400Default;
+                    fail(why.replace(/[.!]?\s*$/, '') + I18N.errOrEmail.replace('{mail}', MAIL), 'invalid');
                 } else if (r.status === 429) {
-                    fail('Too many reports from this connection. Please wait a few minutes and try again, or e-mail ' + MAIL + '.', 'rate_limited');
+                    fail(I18N.err429.replace('{mail}', MAIL), 'rate_limited');
                 } else {
-                    fail('We couldn’t save your report just now. Please try again in a minute, or e-mail ' + MAIL + '.', 'server_' + r.status);
+                    fail(I18N.errServer.replace('{mail}', MAIL), 'server_' + r.status);
                 }
             }).catch(function (err) {
                 clearTimeout(timer);
                 var timedOut = err && err.name === 'AbortError';
-                fail((timedOut ? 'The request timed out.' : 'We couldn’t reach the server.') + ' Check your connection and try again, or e-mail ' + MAIL + '.', timedOut ? 'timeout' : 'network');
+                fail((timedOut ? I18N.errTimeout : I18N.errNetwork).replace('{mail}', MAIL), timedOut ? 'timeout' : 'network');
             });
         });
 
@@ -372,7 +468,7 @@
             message.value = '';
             count.textContent = '0';
             btn.disabled = false;
-            label.textContent = 'Send report';
+            label.textContent = I18N.submit;
             done.hidden = true;
             form.hidden = false;
             status.hidden = true;

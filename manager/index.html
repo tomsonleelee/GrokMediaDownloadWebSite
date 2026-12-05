@@ -139,6 +139,8 @@
       "@context": "https://schema.org",
       "@type": "FAQPage",
       "mainEntity": [
+        {"@type": "Question", "name": "How do I organize my Grok Imagine images?", "acceptedAnswer": {"@type": "Answer", "text": "Sync your library into the Manager, then tag, categorize, and rate everything you made. Tags sync both ways with your Grok collections, categories are a nested tree that lives only in the Manager, and every view — Grid, List, Nest, Prompt — reads the same organized library. Free covers up to 1,000 items in view and 3 categories; Pro removes both limits."}},
+        {"@type": "Question", "name": "Can I search my Grok Imagine prompts?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Search prompts, notes, and media IDs across your whole library — type a word from a prompt and the Manager shows every image and video made from it. Prompt view groups everything generated from one prompt together, so you can rate the group and pick the keeper. If an older item arrived without its prompt, Recover prompts fills it in from your Grok conversations."}},
         {"@type": "Question", "name": "How is Grok Media Manager different from Grok Media Downloader?", "acceptedAnswer": {"@type": "Answer", "text": "Grok Media Downloader gets files out of Grok: it is a downloader. Grok Media Manager organizes the library: it syncs what you made, lets you tag, rate, categorize, search and group it, and keeps copies on your disk. They are two separate extensions and work side by side."}},
         {"@type": "Question", "name": "Where is my data stored?", "acceptedAnswer": {"@type": "Answer", "text": "In your browser (IndexedDB) and, for saved media and backups, in a folder you pick on your own disk. The only server call is license validation. There is no account and no analytics inside the extension; prompts and media never leave your device."}},
         {"@type": "Question", "name": "What does the Manager change on Grok?", "acceptedAnswer": {"@type": "Answer", "text": "Only your tags. Tags are two-way synced with your Grok collections, so a tag you add or remove in the Manager is added or removed on Grok too. Media, prompts, conversation titles, ratings, categories and notes are never written back to Grok."}},
@@ -302,6 +304,14 @@
                     </figure>
                 </div>
             </div>
+        </div>
+    </section>
+
+    <!-- Organize your Grok Imagine images -->
+    <section id="organize" class="py-14 lg:py-16 border-t border-slate-800/70 bg-slate-900/30">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-2xl md:text-3xl font-bold mb-4">Organize your Grok Imagine images</h2>
+            <p class="text-slate-300 text-base md:text-lg leading-relaxed">If your Grok Imagine library has grown past the point where scrolling finds anything, Grok Media Manager turns it into a library you can organize. Sync everything you made to organize Grok Imagine images and videos in one place — tag each item, file it into categories, rate it, and search Grok Imagine prompts so the picture you made three weeks ago is one search away, not one long scroll away.</p>
         </div>
     </section>
 
@@ -694,6 +704,14 @@
         <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
             <h2 class="text-3xl md:text-4xl font-bold mb-10">Questions</h2>
             <div class="space-y-3">
+                <details class="bg-slate-900 border border-slate-800 rounded-xl">
+                    <summary class="px-6 py-4 flex justify-between items-center font-medium text-white"><span>How do I organize my Grok Imagine images?</span><i data-lucide="chevron-down" class="chev w-5 h-5 text-slate-500 transition-transform flex-shrink-0 ml-4"></i></summary>
+                    <div class="px-6 pb-5 text-slate-400 border-t border-slate-800 pt-4">Sync your library into the Manager, then tag, categorize, and rate everything you made. Tags sync both ways with your Grok collections, categories are a nested tree that lives only in the Manager, and every view — Grid, List, Nest, Prompt — reads the same organized library. Free covers up to 1,000 items in view and 3 categories; Pro removes both limits.</div>
+                </details>
+                <details class="bg-slate-900 border border-slate-800 rounded-xl">
+                    <summary class="px-6 py-4 flex justify-between items-center font-medium text-white"><span>Can I search my Grok Imagine prompts?</span><i data-lucide="chevron-down" class="chev w-5 h-5 text-slate-500 transition-transform flex-shrink-0 ml-4"></i></summary>
+                    <div class="px-6 pb-5 text-slate-400 border-t border-slate-800 pt-4">Yes. Search prompts, notes, and media IDs across your whole library — type a word from a prompt and the Manager shows every image and video made from it. Prompt view groups everything generated from one prompt together, so you can rate the group and pick the keeper. If an older item arrived without its prompt, <span class="ui">Recover prompts</span> fills it in from your Grok conversations.</div>
+                </details>
                 <details class="bg-slate-900 border border-slate-800 rounded-xl">
                     <summary class="px-6 py-4 flex justify-between items-center font-medium text-white"><span>How is Grok Media Manager different from Grok Media Downloader?</span><i data-lucide="chevron-down" class="chev w-5 h-5 text-slate-500 transition-transform flex-shrink-0 ml-4"></i></summary>
                     <div class="px-6 pb-5 text-slate-400 border-t border-slate-800 pt-4">Grok Media Downloader gets files out of Grok: it is a downloader. Grok Media Manager organizes the library: it syncs what you made, lets you tag, rate, categorize, search and group it, and keeps copies on your disk. They are two separate extensions and work side by side.</div>

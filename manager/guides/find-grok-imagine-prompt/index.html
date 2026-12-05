@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        if (location.hostname === 'localhost' || location.hostname === '127.0.0.1' || location.hostname.indexOf('100.') === 0) {
+            window['ga-disable-G-6YPN8563C6'] = true;
+        } else {
+            var gtagScript = document.createElement('script'); gtagScript.async = true;
+            gtagScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-6YPN8563C6';
+            document.head.appendChild(gtagScript);
+        }
+        gtag('js', new Date());
+        gtag('config', 'G-6YPN8563C6');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How to find a Grok Imagine prompt you used before — Grok Media Manager</title>
+    <meta name="description" content="How to search your Grok Imagine prompts by keyword, open Prompt view to compare variations, recover missing prompts, and reuse them with Grok Media Manager.">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Kario Studio">
+
+    <!-- Canonical -->
+    <link rel="canonical" href="https://grokmedia.kario-studio.com/manager/guides/find-grok-imagine-prompt/">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://grokmedia.kario-studio.com/manager/guides/find-grok-imagine-prompt/">
+    <meta property="og:title" content="How to find a Grok Imagine prompt you used before — Grok Media Manager">
+    <meta property="og:description" content="How to search your Grok Imagine prompts by keyword, open Prompt view to compare variations, recover missing prompts, and reuse them with Grok Media Manager.">
+    <meta property="og:image" content="https://grokmedia.kario-studio.com/assets/og-manager.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:locale" content="en_US">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="How to find a Grok Imagine prompt you used before — Grok Media Manager">
+    <meta name="twitter:description" content="Search your Grok Imagine prompts by a single word, compare variations in Prompt view, and recover missing prompts from Grok conversations.">
+    <meta name="twitter:image" content="https://grokmedia.kario-studio.com/assets/og-manager.jpg">
+
+    <!-- Schema.org - BreadcrumbList & Article -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Grok Media Manager", "item": "https://grokmedia.kario-studio.com/manager/" },
+            { "@type": "ListItem", "position": 2, "name": "How to find a Grok Imagine prompt you used before", "item": "https://grokmedia.kario-studio.com/manager/guides/find-grok-imagine-prompt/" }
+          ]
+        },
+        {
+          "@type": "Article",
+          "headline": "How to find a Grok Imagine prompt you used before",
+          "description": "How to search your Grok Imagine prompts by keyword, open Prompt view to compare variations, recover missing prompts, and reuse them with Grok Media Manager.",
+          "image": "https://grokmedia.kario-studio.com/assets/og-manager.jpg",
+          "inLanguage": "en",
+          "datePublished": "2026-12-05",
+          "dateModified": "2026-12-05",
+          "author": { "@type": "Organization", "name": "Kario Studio", "url": "https://www.kario-studio.com" },
+          "publisher": { "@type": "Organization", "name": "Kario LLC", "url": "https://www.kario-studio.com" },
+          "mainEntityOfPage": "https://grokmedia.kario-studio.com/manager/guides/find-grok-imagine-prompt/"
+        }
+      ]
+    }
+    </script>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+
+    <link rel="icon" href="/assets/manager/gmm-favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/manager/gmm-favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/manager/gmm-favicon-16.png">
+    <link rel="apple-touch-icon" href="/assets/manager/gmm-apple-touch-icon.png">
+    <link rel="stylesheet" href="/css/styles.css?v=20261119">
+    <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+
+    <script src="https://unpkg.com/lucide@1.7.0/dist/umd/lucide.min.js" integrity="sha384-CykfT8/c0napBs4OEPBYSNzMhNhJUvjNEulxWZVAK+p2D3vEfYGg9zyOd8bzqyNO" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    <style>
+        :root {
+            --gmm-accent: #F5C542;
+            --gmm-accent-deep: #E8B92F;
+            --gmm-ink: #0b0f1a;
+        }
+        body { font-family: 'Inter', 'Noto Sans TC', 'Noto Sans JP', sans-serif; scroll-behavior: smooth; }
+        .accent { color: var(--gmm-accent); }
+        .btn-accent { background: var(--gmm-accent); color: var(--gmm-ink); }
+        .btn-accent:hover { background: var(--gmm-accent-deep); }
+        .ui { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; padding: 1px 6px; border-radius: 4px; background: #1e293b; color: #e2e8f0; white-space: nowrap; }
+    </style>
+</head>
+
+<body class="bg-slate-950 text-slate-50 antialiased selection:bg-yellow-400 selection:text-slate-950">
+
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:bg-yellow-400 focus:text-slate-950 focus:px-4 focus:py-2 focus:rounded-lg">Skip to main content</a>
+
+    <nav class="fixed w-full z-50 top-0 left-0 border-b border-slate-800/50 bg-slate-950/80 backdrop-blur-md" aria-label="Main">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <a href="/manager/" class="flex items-center gap-2">
+                    <span class="w-8 h-8 rounded-lg flex items-center justify-center btn-accent shadow-lg shadow-yellow-500/10"><i data-lucide="layout-grid" class="w-5 h-5"></i></span>
+                    <span class="font-bold text-lg tracking-tight">Grok Media Manager</span>
+                </a>
+                <div class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-300">
+                    <a href="/manager/#features" class="hover:text-white">Features</a>
+                    <a href="/manager/#how" class="hover:text-white">How it works</a>
+                    <a href="/manager/privacy.html" class="hover:text-white">Privacy policy</a>
+                    <a href="/manager/#pricing" class="hover:text-white">Pricing</a>
+                    <a href="/manager/#faq" class="hover:text-white">FAQ</a>
+                    <a href="/support.html?product=gmm" class="hover:text-white">Support</a>
+                    <a href="/" class="text-slate-500 hover:text-slate-300" title="The sister extension: a downloader">Grok Media Downloader</a>
+                </div>
+                <div class="md:hidden flex items-center gap-4">
+                    <a href="/manager/" class="text-sm font-semibold accent">Overview</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main id="main-content" class="pt-28 pb-24">
+        <article class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <nav aria-label="Breadcrumb" class="text-sm text-slate-400 mb-6">
+                <a href="/manager/" class="hover:text-white">Grok Media Manager</a>
+                <span class="mx-2 text-slate-600">/</span>
+                <span class="text-slate-300">Guide</span>
+            </nav>
+
+            <header class="mb-10">
+                <h1 class="text-3xl md:text-4xl font-extrabold tracking-tight leading-tight text-white mb-5">How to find a Grok Imagine prompt you used before</h1>
+                <p class="text-lg text-slate-300 leading-relaxed">You made an image three weeks ago and you want it back — or you want the prompt that made it, so you can run a variation. You remember one word from the prompt. That is enough.</p>
+            </header>
+
+            <div class="space-y-10 text-slate-300 leading-relaxed">
+                <section>
+                    <h2 class="text-xl md:text-2xl font-bold text-white mb-3">1. Search by a word from the prompt</h2>
+                    <p>In the Manager, search covers prompts, notes, and media IDs. Type a word you remember and it shows every image and video made from that prompt. The side panel lets you search your library next to grok.com without leaving the page.</p>
+                </section>
+
+                <section>
+                    <h2 class="text-xl md:text-2xl font-bold text-white mb-3">2. Open the Prompt view</h2>
+                    <p>Prompt view groups everything generated from one prompt together, so you can see all the variations side by side, rate the group, and pick the keeper. The detail panel shows the prompt with a copy button, plus the tags, rating, category, note, and file details.</p>
+                </section>
+
+                <section>
+                    <h2 class="text-xl md:text-2xl font-bold text-white mb-3">3. If the prompt is missing</h2>
+                    <p>Older items sometimes arrive without their prompt attached. <span class="ui">Recover prompts</span> looks it up in your Grok conversations and fills it in — and links videos back to their source images.</p>
+                </section>
+
+                <section>
+                    <h2 class="text-xl md:text-2xl font-bold text-white mb-3">4. Reuse it</h2>
+                    <p>Copy the prompt from the detail panel, paste it into Grok, and iterate. That is the whole loop: search your Grok Imagine prompts, find the one you meant, run the next version.</p>
+                </section>
+
+                <section class="p-6 rounded-2xl bg-slate-900 border border-slate-800 space-y-4">
+                    <p class="text-slate-300">This guide is about finding a prompt you already used — not a list of new prompt ideas. Free covers up to 1,000 items in view; Pro ($3/month or $40 once) removes the limits.</p>
+                    <div class="flex flex-wrap gap-3">
+                        <a href="https://chromewebstore.google.com/detail/grok-media-manager/dkfndiamgeiefohlonpjipakclppgeik?utm_source=grokmedia_guide&amp;utm_medium=website&amp;utm_campaign=manager&amp;utm_content=guide_prompt" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl font-semibold btn-accent transition-colors">Get Grok Media Manager on Chrome Web Store</a>
+                        <a href="/manager/" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl font-semibold bg-slate-800 hover:bg-slate-700 text-white transition-colors">Start at Grok Media Manager</a>
+                    </div>
+                </section>
+
+                <aside class="pt-6 border-t border-slate-800">
+                    <p class="text-sm text-slate-400">Related guide: <a href="/manager/guides/organize-grok-imagine-images/" class="text-yellow-400 hover:text-yellow-300 underline underline-offset-4">How to organize your Grok Imagine images &rarr;</a></p>
+                </aside>
+            </div>
+        </article>
+    </main>
+
+    <footer class="bg-slate-950 border-t border-slate-900 py-10 text-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row md:items-center md:justify-between gap-4 text-slate-500">
+            <p>© 2026 <a href="https://www.kario-studio.com" target="_blank" rel="noopener noreferrer" class="hover:text-white">Kario LLC</a> · Grok Media Manager is not affiliated with xAI or Grok.</p>
+            <nav class="flex flex-wrap gap-x-5 gap-y-2" aria-label="Footer">
+                <a href="/manager/" class="hover:text-white">Grok Media Manager</a>
+                <a href="/manager/privacy.html" class="hover:text-white">Privacy policy</a>
+                <a href="/manager/#pricing" class="hover:text-white">Pricing</a>
+                <a href="/support.html?product=gmm" class="hover:text-white">Support</a>
+                <a href="/" class="hover:text-white">Grok Media Downloader</a>
+            </nav>
+        </div>
+    </footer>
+
+    <script>if (window.lucide) lucide.createIcons();</script>
+</body>
+
+</html>

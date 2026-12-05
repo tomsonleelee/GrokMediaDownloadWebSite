@@ -1528,4 +1528,18 @@
     <priority>0.3</priority>
   </url>
 
+  <!-- ===== Grok Media Manager Guides (English) ===== -->
+  <url>
+    <loc>https://grokmedia.kario-studio.com/manager/guides/organize-grok-imagine-images/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://grokmedia.kario-studio.com/manager/guides/find-grok-imagine-prompt/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
 </urlset>

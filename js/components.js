@@ -698,32 +698,57 @@ const CHECKOUT_API_BASE = IS_LOCALHOST
     : 'https://api.kario-studio.com';
 window.CHECKOUT_API_BASE = CHECKOUT_API_BASE;
 
+// Cache GA4 client_id / session_id asynchronously as a backup to first-party cookies
+// when forwarding to api.kario-studio.com/api/checkout (never blocks checkout if unavailable).
+const GMD_GA4_ID = 'G-6YPN8563C6';
+const gmdGaIds = { clientId: '', sessionId: '' };
+function refreshGmdGaIds() {
+    if (typeof gtag !== 'function') return;
+    try {
+        gtag('get', GMD_GA4_ID, 'client_id', function (val) {
+            const s = (typeof val === 'string' || typeof val === 'number') ? String(val).trim() : '';
+            if (/^\d+\.\d+$/.test(s)) gmdGaIds.clientId = s;
+        });
+        gtag('get', GMD_GA4_ID, 'session_id', function (val) {
+            const s = (typeof val === 'string' || typeof val === 'number') ? String(val).trim() : '';
+            if (/^\d+$/.test(s)) gmdGaIds.sessionId = s;
+        });
+    } catch (e) { /* never block checkout */ }
+}
+refreshGmdGaIds();
+
 // Stripe Checkout via the license API: GET /api/checkout?product=gmd&lang=… answers 303 to Stripe,
 // which returns the buyer to /{lang}/success/?session_id=… (cancel → /{lang}/pricing/).
 // Same-tab navigation on purpose: the buyer comes back to this origin with the same GA4 client_id,
 // and no popup is involved (window.open after a timeout can be blocked).
 function openCheckout() {
     const lang = (typeof getLangFromPath === 'function') ? getLangFromPath() : (document.documentElement.lang || 'en');
-    const url = CHECKOUT_API_BASE + '/api/checkout?product=gmd&lang=' + encodeURIComponent(lang);
-    Analytics.trackCTA('purchase_pro', url);
-    Analytics.trackExternalLink(url, 'Stripe Checkout');
+    const baseUrl = CHECKOUT_API_BASE + '/api/checkout?product=gmd&lang=' + encodeURIComponent(lang);
+    if (!gmdGaIds.clientId || !gmdGaIds.sessionId) refreshGmdGaIds();
+    Analytics.trackCTA('purchase_pro', baseUrl);
+    Analytics.trackExternalLink(baseUrl, 'Stripe Checkout');
 
     // GA4 e-commerce: add_to_cart → begin_checkout (standard format for funnel)
-    gtag('event', 'add_to_cart', {
-        currency: 'USD',
-        value: 4.99,
-        items: [PRO_ITEM]
-    });
-    gtag('event', 'begin_checkout', {
-        currency: 'USD',
-        value: 4.99,
-        items: [PRO_ITEM],
-        payment_type: 'stripe_checkout'
-    });
+    if (typeof gtag === 'function') {
+        gtag('event', 'add_to_cart', {
+            currency: 'USD',
+            value: 4.99,
+            items: [PRO_ITEM]
+        });
+        gtag('event', 'begin_checkout', {
+            currency: 'USD',
+            value: 4.99,
+            items: [PRO_ITEM],
+            payment_type: 'stripe_checkout'
+        });
+    }
 
     showToast('toast_checkout');
     setTimeout(() => {
-        window.location.assign(url);
+        let finalUrl = baseUrl;
+        if (gmdGaIds.clientId) finalUrl += '&ga_client_id=' + encodeURIComponent(gmdGaIds.clientId);
+        if (gmdGaIds.sessionId) finalUrl += '&ga_session_id=' + encodeURIComponent(gmdGaIds.sessionId);
+        window.location.assign(finalUrl);
     }, 800);
 }
 

@@ -828,6 +828,47 @@
             monthly: { item_id: 'gmm_pro_monthly', item_name: 'Grok Media Manager Pro Monthly', price: 3, quantity: 1 },
             lifetime: { item_id: 'gmm_pro_lifetime', item_name: 'Grok Media Manager Pro Lifetime', price: 40, quantity: 1 }
         };
+        var GMM_GA4_ID = 'G-6YPN8563C6';
+        var gmmGaIds = { ga_client_id: '', ga_session_id: '' };
+        function refreshGmmGaIds() {
+            if (typeof gtag !== 'function') return;
+            try {
+                gtag('get', GMM_GA4_ID, 'client_id', function (val) {
+                    var s = (typeof val === 'string' || typeof val === 'number') ? String(val).trim() : '';
+                    if (/^\d+\.\d+$/.test(s)) gmmGaIds.ga_client_id = s;
+                });
+                gtag('get', GMM_GA4_ID, 'session_id', function (val) {
+                    var s = (typeof val === 'string' || typeof val === 'number') ? String(val).trim() : '';
+                    if (/^\d+$/.test(s)) gmmGaIds.ga_session_id = s;
+                });
+            } catch (e) { /* never block checkout */ }
+        }
+        function gaIdParams() {
+            var out = {};
+            if (gmmGaIds.ga_client_id) out.ga_client_id = gmmGaIds.ga_client_id;
+            if (gmmGaIds.ga_session_id) out.ga_session_id = gmmGaIds.ga_session_id;
+            return out;
+        }
+        refreshGmmGaIds();
+        (function initGmmPricingView() {
+            var pricingEl = document.getElementById('pricing');
+            if (!pricingEl || !('IntersectionObserver' in window)) return;
+            var sent = false;
+            var io = new IntersectionObserver(function (entries) {
+                if (sent || !entries.some(function (en) { return en.isIntersecting; })) return;
+                sent = true;
+                io.disconnect();
+                if (typeof gtag === 'function') {
+                    gtag('event', 'view_item', {
+                        currency: 'USD',
+                        value: GMM_ITEMS.lifetime.price,
+                        product: 'gmm',
+                        items: [GMM_ITEMS.monthly, GMM_ITEMS.lifetime]
+                    });
+                }
+            }, { threshold: 0.25 });
+            io.observe(pricingEl);
+        })();
         function toast(text) {
             var el = document.getElementById('toast');
             el.textContent = text; el.classList.remove('hidden');
@@ -880,13 +921,13 @@
             var item = GMM_ITEMS[plan]; if (!item) return;
             var query = { product: 'gmm', plan: plan, lang: 'es' }, campaign = currentCampaign();
             Object.keys(campaign).forEach(function (k) { if (!(k in query)) query[k] = campaign[k]; });
-            var url = CHECKOUT_API_BASE + '/api/checkout?' + new URLSearchParams(query).toString();
+            if (!gmmGaIds.ga_client_id || !gmmGaIds.ga_session_id) refreshGmmGaIds();
             if (typeof gtag === 'function') {
                 gtag('event', 'add_to_cart', { currency: 'USD', value: item.price, items: [item] });
                 gtag('event', 'begin_checkout', { currency: 'USD', value: item.price, items: [item], payment_type: 'stripe_checkout', product: 'gmm' });
             }
             toast("Redirigiendo al pago seguro…");
-            setTimeout(function () { window.location.assign(url); }, 500);
+            setTimeout(function () { Object.assign(query, gaIdParams()); var url = CHECKOUT_API_BASE + '/api/checkout?' + new URLSearchParams(query).toString(); window.location.assign(url); }, 500);
         }
         document.getElementById('upgrade-form').addEventListener('submit', async function (e) {
             e.preventDefault();
@@ -898,7 +939,7 @@
             try {
                 var res = await fetch(CHECKOUT_API_BASE + '/api/upgrade', {
                     method: 'POST', headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify(Object.assign({ license_key: key, plan: plan }, currentCampaign()))
+                    body: JSON.stringify(Object.assign({ license_key: key, plan: plan }, currentCampaign(), gaIdParams()))
                 });
                 var data = await res.json();
                 if (data.url) {

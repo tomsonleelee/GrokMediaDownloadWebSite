@@ -18,10 +18,6 @@
     if (!sessionId) { try { sessionId = sessionStorage.getItem('gmd_checkout_session') || ''; } catch (e) { /* blocked */ } }
     var legacyOrderId = params.get('order_id') || params.get('checkout_id') || '';
 
-    var PRO = (typeof PRO_ITEM !== 'undefined') ? PRO_ITEM : {
-        item_id: 'pro_lifetime', item_name: 'GrokMediaDownloader PRO Lifetime', price: 4.99, quantity: 1
-    };
-
     var STATES = ['loading', 'paid', 'pending', 'fallback', 'legacy'];
     var pendingPolls = 0;
     var errorRetries = 0;
@@ -30,20 +26,6 @@
     var ERROR_RETRY_MS = [4000, 12000];
 
     function $(id) { return document.getElementById(id); }
-
-    // Analytics never gets the raw session id (it unlocks the key for 24 h): the GA4 transaction_id
-    // is the Stripe payment_intent (order_ref) when the API returned one, else a SHA-256 prefix.
-    var hashedSession = (function () {
-        if (!sessionId) return Promise.resolve('');
-        if (window.crypto && crypto.subtle && window.TextEncoder) {
-            return crypto.subtle.digest('SHA-256', new TextEncoder().encode(sessionId)).then(function (buf) {
-                var h = ''; var b = new Uint8Array(buf);
-                for (var i = 0; i < 8; i++) h += ('0' + b[i].toString(16)).slice(-2);
-                return 'cs_' + h;
-            }).catch(function () { return 'cs_' + sessionId.slice(-10); });
-        }
-        return Promise.resolve('cs_' + sessionId.slice(-10));
-    })();
 
     function showState(name) {
         STATES.forEach(function (s) {
@@ -61,33 +43,9 @@
         if (window.Analytics && typeof Analytics.track === 'function') Analytics.track(eventName, p);
     }
 
-    // GA4 purchase — once per transaction id AND once per checkout session (localStorage dedupe
-    // survives reloads/tabs). The session key matters when the first fire had no order_ref (API
-    // down → 'unknown' with the cs_ hash) and a later reload gets the payment_intent: without it
-    // the two different transaction ids would count the same purchase twice.
-    function firePurchase(txId, value, currency, paymentStatus) {
-        if (typeof gtag !== 'function') return;
-        hashedSession.then(function (sessionKey) {
-            var id = txId || sessionKey;
-            if (id) firePurchaseNow(id, sessionKey, value, currency, paymentStatus);
-        });
-    }
-
-    function firePurchaseNow(txId, sessionKey, value, currency, paymentStatus) {
-        var keys = ['purchase_tracked_' + txId];
-        if (sessionKey && sessionKey !== txId) keys.push('purchase_tracked_' + sessionKey);
-        try { for (var k = 0; k < keys.length; k++) if (localStorage.getItem(keys[k])) return; } catch (e) { /* storage blocked */ }
-        var v = parseFloat(value);
-        if (!isFinite(v) || v <= 0) v = 4.99;
-        gtag('event', 'purchase', {
-            transaction_id: txId,
-            value: v,
-            currency: (currency || 'USD').toUpperCase(),
-            payment_status: paymentStatus,
-            items: [PRO]
-        });
-        try { for (var j = 0; j < keys.length; j++) localStorage.setItem(keys[j], '1'); } catch (e) { /* ignore */ }
-    }
+    // Note: GA4 `purchase` events are reported server-side by api.kario-studio.com's Stripe webhook
+    // via Measurement Protocol (using Stripe payment_intent as transaction_id) so GA4 matches Stripe
+    // without browser/server double-counting. Client-side keeps only license_lookup and license_key_copy.
 
     function renderPaid(d) {
         $('lk-key').textContent = d.license_key;
@@ -97,7 +55,6 @@
         for (var i = 0; i < wraps.length; i++) wraps[i].hidden = !hasEmail;
         renderRef(d.order_ref);
         showState('paid');
-        firePurchase(d.order_ref || '', d.amount_total, d.currency, 'paid');
     }
 
     function renderPending(d) {
@@ -106,18 +63,14 @@
         for (var i = 0; i < wraps.length; i++) wraps[i].hidden = !d.email_masked;
         renderRef(d.order_ref);
         showState('pending');
-        // Stripe only sends buyers here after Checkout completes; async methods settle shortly after.
-        firePurchase(d.order_ref || '', d.amount_total, d.currency, 'pending');
         if (pendingPolls < PENDING_MAX_POLLS) {
             pendingPolls++;
             setTimeout(lookup, PENDING_INTERVAL_MS);
         }
     }
 
-    function renderFallback(reason) {
+    function renderFallback() {
         showState('fallback');
-        // Unknown outcome (API down / rate limited): still count the purchase so revenue isn't lost.
-        if (reason === 'error' || reason === 'rate_limited') firePurchase('', 4.99, 'USD', 'unknown');
     }
 
     function renderRef(ref) {
@@ -209,7 +162,6 @@
             lookup();
         } else if (legacyOrderId) {
             showState('legacy');
-            firePurchase(legacyOrderId, 4.99, 'USD', 'legacy_lemonsqueezy');
         } else {
             showState('fallback');
         }

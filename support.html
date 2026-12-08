@@ -363,6 +363,7 @@
                 var introEl = document.getElementById('support-intro');
                 var introMail = '<a href="mailto:support@kario-studio.com" class="text-pink-400 hover:text-pink-300 underline underline-offset-2">support@kario-studio.com</a>';
                 if (headingEl) headingEl.textContent = UNINSTALL_I18N.h1;
+                document.title = UNINSTALL_I18N.h1 + ' | Kario Studio';
                 if (introEl) introEl.innerHTML = UNINSTALL_I18N.intro.replace('{product}', productLabel).replace('{mail}', introMail);
                 if (message) message.placeholder = UNINSTALL_I18N.placeholder;
             }

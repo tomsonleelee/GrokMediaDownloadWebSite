@@ -114,8 +114,8 @@
     <main id="main-content">
         <section class="pt-32 pb-8 lg:pt-40 lg:pb-10">
             <div class="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8">
-                <h1 class="text-3xl md:text-4xl font-extrabold tracking-tight">回報問題</h1>
-                <p class="text-slate-400 mt-3 leading-relaxed">功能異常、付款或訂閱疑問，或是功能建議？告訴我們發生的狀況，我們會以電子郵件回覆。偏好直接寄信？請寫信到 <a href="mailto:support@kario-studio.com" class="text-pink-400 hover:text-pink-300 underline underline-offset-2">support@kario-studio.com</a>。</p>
+                <h1 id="support-heading" class="text-3xl md:text-4xl font-extrabold tracking-tight">回報問題</h1>
+                <p id="support-intro" class="text-slate-400 mt-3 leading-relaxed">功能異常、付款或訂閱疑問，或是功能建議？告訴我們發生的狀況，我們會以電子郵件回覆。偏好直接寄信？請寫信到 <a href="mailto:support@kario-studio.com" class="text-pink-400 hover:text-pink-300 underline underline-offset-2">support@kario-studio.com</a>。</p>
             </div>
         </section>
 
@@ -294,7 +294,9 @@
         var category = document.getElementById('category');
         var count = document.getElementById('count');
 
-        // --- Prefill from the extension's link: ?product=gmm|gmd&v=<version> ---
+        var UNINSTALL_I18N = {"h1": "很遺憾看到你離開", "intro": "是什麼原因讓你移除 {product}？簡短寫幾句（至少 10 個字）就能幫助我們改進。偏好直接寄信？請寫信到 {mail}。", "placeholder": "哪裡不好用或少了什麼功能？請至少輸入 10 個字。", "fallbackProduct": "擴充功能"};
+
+        // --- Prefill from the extension's link: ?product=gmm|gmd&v=<version>&reason=uninstall ---
         try {
             var qs = new URLSearchParams(location.search);
             var p = (qs.get('product') || '').toLowerCase();
@@ -302,6 +304,17 @@
             if (radio) radio.checked = true;
             var v = (qs.get('v') || '').replace(/[^0-9A-Za-z._+-]/g, '').slice(0, 32);
             if (v) version.value = v;
+            var reason = (qs.get('reason') || '').toLowerCase();
+            if (reason === 'uninstall') {
+                category.value = 'other';
+                var productLabel = p === 'gmm' ? 'Grok Media Manager' : (p === 'gmd' ? 'Grok Media Downloader' : UNINSTALL_I18N.fallbackProduct);
+                var headingEl = document.getElementById('support-heading');
+                var introEl = document.getElementById('support-intro');
+                var introMail = '<a href="mailto:support@kario-studio.com" class="text-pink-400 hover:text-pink-300 underline underline-offset-2">support@kario-studio.com</a>';
+                if (headingEl) headingEl.textContent = UNINSTALL_I18N.h1;
+                if (introEl) introEl.innerHTML = UNINSTALL_I18N.intro.replace('{product}', productLabel).replace('{mail}', introMail);
+                if (message) message.placeholder = UNINSTALL_I18N.placeholder;
+            }
         } catch (e) {}
 
         function escapeHtml(s) {

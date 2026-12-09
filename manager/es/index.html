@@ -693,14 +693,14 @@
                 </div>
             </div>
 
-            <details class="mt-10 bg-slate-900/60 border border-slate-800 rounded-2xl">
+            <details class="mt-10 bg-slate-900/60 border border-slate-800 rounded-2xl scroll-mt-24">
                 <summary class="px-6 py-4 flex items-center justify-between text-slate-200 font-medium">
                     <span>¿Ya tienes Grok Media Downloader Pro? Consigue el Manager con descuento.</span>
                     <i data-lucide="chevron-down" class="chev w-5 h-5 text-slate-500 transition-transform"></i>
                 </summary>
                 <div class="px-6 pb-6 border-t border-slate-800 pt-5">
                     <p class="text-sm text-slate-400 mb-4">Introduce la clave de licencia de tu compra de <a href="/es/" class="underline decoration-slate-600 underline-offset-4 hover:decoration-slate-300">Grok Media Downloader</a> Pro (la de tu correo de licencia). Mensual incluye el primer mes gratis; Lifetime tiene $10 de descuento. Cada clave sirve una vez.</p>
-                    <form id="upgrade-form" class="flex flex-col sm:flex-row gap-3" novalidate>
+                    <form id="upgrade-form" class="flex flex-col sm:flex-row gap-3 scroll-mt-24" novalidate>
                         <label class="sr-only" for="upgrade-key">Clave de licencia de Grok Media Downloader</label>
                         <input id="upgrade-key" type="text" autocomplete="off" spellcheck="false" placeholder="Clave de licencia de Grok Media Downloader" required class="flex-1 min-w-0 bg-slate-950 border border-slate-700 rounded-xl px-4 py-3 text-white placeholder-slate-500 focus:outline-none focus:border-yellow-400">
                         <label class="sr-only" for="upgrade-plan">Plan</label>
@@ -932,6 +932,21 @@
             toast("Redirigiendo al pago seguro…");
             setTimeout(function () { Object.assign(query, gaIdParams()); var url = CHECKOUT_API_BASE + '/api/checkout?' + new URLSearchParams(query).toString(); window.location.assign(url); }, 500);
         }
+        function openUpgradeFromHash() {
+            if (location.hash !== '#upgrade-form') return;
+            var form = document.getElementById('upgrade-form');
+            if (!form) return;
+            var details = form.closest('details');
+            if (details) details.open = true;
+            var target = details || form;
+            requestAnimationFrame(function () {
+                target.scrollIntoView({ block: 'start', behavior: 'auto' });
+            });
+        }
+        openUpgradeFromHash();
+        window.addEventListener('DOMContentLoaded', openUpgradeFromHash);
+        window.addEventListener('hashchange', openUpgradeFromHash);
+        window.addEventListener('load', openUpgradeFromHash);
         document.getElementById('upgrade-form').addEventListener('submit', async function (e) {
             e.preventDefault();
             var err = document.getElementById('upgrade-error'); err.classList.add('hidden');

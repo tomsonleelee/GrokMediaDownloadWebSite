@@ -1,6 +1,6 @@
 # GrokMediaDownloader
 
-> GrokMediaDownloader is a Chrome extension for downloading and managing Grok Imagine media. Batch download images and videos, back up your whole Grok library organized by conversation, upscale videos to HD, automate video generation with Video Gen Queue, merge clips with Story Mode, and capture images as Grok generates them with Stream Capture. Everything runs locally in your browser: media goes straight from Grok to your disk, and the only call to a non-Grok server is the license check. Published by Kario Studio. PRO is a one-time $4.99 lifetime license. Current version: 2.6.6.
+> GrokMediaDownloader is a Chrome extension for downloading and managing Grok Imagine media. Batch download images and videos, back up your whole Grok library organized by conversation, upscale videos to HD, automate video generation with Video Gen Queue, merge clips with Story Mode, and capture images as Grok generates them with Stream Capture. Everything runs locally in your browser: media goes straight from Grok to your disk, and the only call to a non-Grok server is the license check. Published by Kario Studio. PRO is a one-time $4.99 lifetime license. Current version: 2.6.7.
 
 ## Free vs PRO
 - **Free**: Generate List, all three download sources (Favorites, Tag, All Generated Media), image downloads, the whole-library source for the last 7 days, filename templates, prompt-based filenames, .json sidecar files, download history (no duplicates), updates, and 50 Video Gen Queue uses.

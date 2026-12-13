@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script>
+        // GA4: never load or send from local dev/test/Tailnet hosts. Production only.
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        if (location.hostname === 'localhost' || location.hostname === '127.0.0.1' || location.hostname.indexOf('100.') === 0) {
+            window['ga-disable-G-6YPN8563C6'] = true;
+        } else {
+            var gtagScript = document.createElement('script'); gtagScript.async = true;
+            gtagScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-6YPN8563C6';
+            document.head.appendChild(gtagScript);
+        }
+        gtag('js', new Date());
+        gtag('config', 'G-6YPN8563C6');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cómo activar Grok Media Downloader PRO y solucionar errores «Activation Failed» - GrokMediaDownloader</title>
+    <meta name="description" content="Guía paso a paso para activar PRO en Grok Media Downloader y Grok Media Manager, más el significado de cada mensaje de error de activación.">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Kario Studio">
+
+    <!-- Canonical -->
+    <link rel="canonical" href="https://grokmedia.kario-studio.com/es/activate-pro-license.html">
+
+    <!-- Hreflang -->
+    <link rel="alternate" hreflang="zh-TW" href="https://grokmedia.kario-studio.com/zh-TW/activate-pro-license.html">
+    <link rel="alternate" hreflang="en" href="https://grokmedia.kario-studio.com/activate-pro-license.html">
+    <link rel="alternate" hreflang="ja" href="https://grokmedia.kario-studio.com/ja/activate-pro-license.html">
+    <link rel="alternate" hreflang="ko" href="https://grokmedia.kario-studio.com/ko/activate-pro-license.html">
+    <link rel="alternate" hreflang="es" href="https://grokmedia.kario-studio.com/es/activate-pro-license.html">
+    <link rel="alternate" hreflang="de" href="https://grokmedia.kario-studio.com/de/activate-pro-license.html">
+    <link rel="alternate" hreflang="x-default" href="https://grokmedia.kario-studio.com/activate-pro-license.html">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://grokmedia.kario-studio.com/es/activate-pro-license.html">
+    <meta property="og:title" content="¿Cómo activo Grok Media Downloader PRO y qué significan los errores «Activation Failed»?">
+    <meta property="og:description" content="Guía paso a paso para activar PRO en Grok Media Downloader y Grok Media Manager, más el significado de cada mensaje de error de activación.">
+    <meta property="og:image" content="https://grokmedia.kario-studio.com/assets/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:locale:alternate" content="zh_TW">
+    <meta property="og:locale:alternate" content="ja_JP">
+    <meta property="og:locale:alternate" content="ko_KR">
+    <meta property="og:locale:alternate" content="de_DE">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="¿Cómo activo Grok Media Downloader PRO y qué significan los errores «Activation Failed»?">
+    <meta name="twitter:description" content="Guía paso a paso para activar PRO en Grok Media Downloader y Grok Media Manager, más el significado de cada mensaje de error de activación.">
+    <meta name="twitter:image" content="https://grokmedia.kario-studio.com/assets/og-image.jpg">
+
+    <!-- Schema.org - Article -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "¿Cómo activo Grok Media Downloader PRO y qué significan los errores «Activation Failed»?",
+  "description": "Guía paso a paso para activar PRO en Grok Media Downloader y Grok Media Manager, más el significado de cada mensaje de error de activación.",
+  "inLanguage": "es",
+  "datePublished": "2026-12-13",
+  "dateModified": "2026-12-13",
+  "author": {
+    "@type": "Organization",
+    "name": "Kario Studio",
+    "url": "https://www.kario-studio.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Kario Studio",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://grokmedia.kario-studio.com/assets/icon-512.png"
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://grokmedia.kario-studio.com/es/activate-pro-license.html"
+  },
+  "image": "https://grokmedia.kario-studio.com/assets/og-image.jpg"
+}
+    </script>
+
+    <!-- Schema.org - BreadcrumbList -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Inicio",
+      "item": "https://grokmedia.kario-studio.com/es/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Activar licencia PRO",
+      "item": "https://grokmedia.kario-studio.com/es/activate-pro-license.html"
+    }
+  ]
+}
+    </script>
+
+    <!-- Schema.org - FAQPage -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Necesito tener grok.com abierto para activar GMD PRO?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Puedes activar desde cualquier pestaña abriendo el popup y pegando la clave en 🔑 License."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Por qué mi clave GMD-… dice que no es válida?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Las versiones anteriores a 2.6.0 no reconocen claves GMD-. Actualiza la extensión en chrome://extensions y vuelve a intentarlo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Se desactiva PRO si cae el servidor de licencias?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Una vez activado, el estado se guarda en Chrome sync storage y sigue funcionando sin depender del servidor."
+      }
+    }
+  ]
+}
+    </script>
+
+    <!-- PWA -->
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#db2777">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="GrokMedia">
+
+    <!-- Favicon -->
+    <link rel="icon" href="/assets/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+
+    <!-- Preconnect for Performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+
+    <!-- Tailwind CSS -->
+    <link rel="stylesheet" href="/css/styles.css?v=20261119">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&family=Inter:wght@400;600;800&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@1.7.0/dist/umd/lucide.min.js" integrity="sha384-CykfT8/c0napBs4OEPBYSNzMhNhJUvjNEulxWZVAK+p2D3vEfYGg9zyOd8bzqyNO" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    <style>
+        body {
+            font-family: 'Inter', 'Noto Sans TC', 'Noto Sans JP', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .qa-code { white-space: pre-wrap; word-break: break-word; }
+        .qa-td { vertical-align: top; }
+        .hero-glow {
+            background: radial-gradient(circle at center, rgba(16, 185, 129, 0.15) 0%, rgba(0, 0, 0, 0) 70%);
+        }
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #0f172a; }
+        ::-webkit-scrollbar-thumb { background: #334155; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #475569; }
+    </style>
+</head>
+
+<body class="bg-slate-950 text-slate-50 antialiased selection:bg-emerald-500 selection:text-white">
+
+    <!-- Skip Link for Accessibility -->
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:bg-pink-600 focus:text-white focus:px-4 focus:py-2 focus:rounded-lg">Saltar al contenido principal</a>
+
+    <!-- Header Placeholder -->
+    <div id="header-placeholder"><nav class="fixed w-full z-50 top-0 left-0 border-b border-slate-800/50 bg-slate-950/80 backdrop-blur-md"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><div class="flex justify-between items-center h-16"><a href="/es/" class="font-bold text-xl text-white">GrokMedia<span class="text-pink-400">Downloader</span></a><div class="hidden md:flex items-center space-x-6"><a href="/es/" class="text-sm text-slate-300 hover:text-white">Inicio</a><a href="/es/library-download.html" class="text-sm text-pink-400 hover:text-pink-300">Library Download</a><a href="/es/story-mode.html" class="text-sm text-pink-400 hover:text-pink-300">Story Mode</a><a href="/es/video-gen-queue.html" class="text-sm text-pink-400 hover:text-pink-300">Video Gen Queue</a><a href="/es/stream-capture.html" class="text-sm text-pink-400 hover:text-pink-300">Stream Capture</a><a href="/es/project-download.html" class="text-sm text-pink-400 hover:text-pink-300">Project Download</a><a href="/es/pricing.html" class="text-sm text-slate-300 hover:text-white">Precios</a><a href="/es/faq.html" class="text-sm text-slate-300 hover:text-white">FAQ</a></div></div></div></nav></div>
+
+    <main id="main-content">
+    <!-- Hero -->
+    <section class="relative pt-32 pb-12 lg:pt-40 overflow-hidden">
+        <div class="absolute inset-0 hero-glow"></div>
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <nav aria-label="Breadcrumb" class="text-sm text-slate-500 mb-6">
+                <a href="/es/" class="hover:text-white">Inicio</a>
+                <span aria-hidden="true" class="px-2">/</span>
+                <span class="text-slate-300">Activar licencia PRO</span>
+            </nav>
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-300 text-xs font-semibold uppercase tracking-wide mb-6">
+                <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+                <span>Guía de ayuda · Actualizado el 13 de diciembre de 2026</span>
+            </div>
+            <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight mb-6 leading-tight text-white">¿Cómo activo Grok Media Downloader PRO y qué significan los errores «Activation Failed»?</h1>
+            <p class="text-lg text-slate-300 leading-relaxed mb-8">PRO no se activa automáticamente tras pagar: debes pegar tu clave una vez en la extensión. Aquí tienes los pasos exactos para Grok Media Downloader (GMD) y Grok Media Manager (GMM), junto con cada mensaje de error.</p>
+
+            <!-- Short answer -->
+            <div class="rounded-2xl border border-emerald-500/30 bg-emerald-500/5 p-6 md:p-8 mb-8">
+                <p class="text-emerald-300 text-sm font-semibold uppercase tracking-wide mb-3">Respuesta rápida</p>
+                <p class="text-slate-200 leading-relaxed mb-3">En Grok Media Downloader, abre el popup desde <strong class="text-white font-semibold">cualquier pestaña</strong> (no hace falta tener abierto grok.com), baja hasta <strong class="text-white font-semibold">🔑 License</strong>, pega tu clave en <strong class="text-white font-semibold">Enter License Key</strong> y pulsa <strong class="text-white font-semibold">Activate</strong>.</p><p class="text-slate-200 leading-relaxed mb-3">Si tu clave empieza por <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">GMD-…</code>, necesitas la extensión <strong class="text-white font-semibold">v2.6.0 o posterior</strong>. En Grok Media Manager, abre la pestaña del Manager y entra en <strong class="text-white font-semibold">License</strong> al final de la barra lateral izquierda.</p>
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-4">
+                <a href="/es/support.html" class="px-8 py-4 bg-emerald-600 hover:bg-emerald-500 text-white rounded-xl font-bold text-lg transition-all flex items-center justify-center gap-2">
+                    <i data-lucide="life-buoy" class="w-5 h-5"></i>
+                    <span>Contactar con soporte</span>
+                </a>
+                <a href="https://chromewebstore.google.com/detail/grok-media-downloader/niebmpjbnghbfnjbbeajlndkjpgpamhi?utm_source=grokmedia_site&amp;utm_medium=website&amp;utm_campaign=activate-pro-license&amp;utm_content=hero&amp;utm_term=es" target="_blank" rel="noopener" class="px-8 py-4 bg-slate-800 hover:bg-slate-700 text-white rounded-xl font-bold text-lg transition-all flex items-center justify-center gap-2 border border-slate-700">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><line x1="21.17" y1="8" x2="12" y2="8"/><line x1="3.95" y1="6.06" x2="8.54" y2="14"/><line x1="10.88" y1="21.94" x2="15.46" y2="14"/></svg>
+                    <span>Añadir a Chrome</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Guide body -->
+    <div class="pb-8">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <section id="gmd-steps" class="mt-16 scroll-mt-24">
+            <h2 class="text-2xl md:text-3xl font-bold text-white mb-5">Pasos para activar Grok Media Downloader PRO</h2>
+            <ol class="space-y-6 mt-6 mb-6">
+                <li class="flex gap-5 items-start">
+                    <div class="w-10 h-10 rounded-full bg-emerald-500/20 border border-emerald-500/40 flex items-center justify-center flex-shrink-0 text-emerald-300 font-bold" aria-hidden="true">1</div>
+                    <div class="min-w-0 flex-1">
+                        <h3 class="text-lg font-bold mb-2 text-white">Verifica que tienes v2.6.0 o superior</h3>
+                        <p class="text-slate-300 leading-relaxed">Las claves Stripe (<code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">GMD-XXXX-XXXX-XXXX-XXXX</code>) requieren <strong class="text-white font-semibold">v2.6.0+</strong>. Actualiza en <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">chrome://extensions</code> → Modo desarrollador → Actualizar. Las claves antiguas de 36 caracteres de Lemon Squeezy siguen funcionando.</p>
+                    </div>
+                </li>
+                <li class="flex gap-5 items-start">
+                    <div class="w-10 h-10 rounded-full bg-emerald-500/20 border border-emerald-500/40 flex items-center justify-center flex-shrink-0 text-emerald-300 font-bold" aria-hidden="true">2</div>
+                    <div class="min-w-0 flex-1">
+                        <h3 class="text-lg font-bold mb-2 text-white">Abre el popup desde cualquier pestaña</h3>
+                        <p class="text-slate-300 leading-relaxed">La verificación ocurre en segundo plano; no es necesario estar en grok.com.</p>
+                    </div>
+                </li>
+                <li class="flex gap-5 items-start">
+                    <div class="w-10 h-10 rounded-full bg-emerald-500/20 border border-emerald-500/40 flex items-center justify-center flex-shrink-0 text-emerald-300 font-bold" aria-hidden="true">3</div>
+                    <div class="min-w-0 flex-1">
+                        <h3 class="text-lg font-bold mb-2 text-white">Pega la clave en 🔑 License y pulsa Activate</h3>
+                        <p class="text-slate-300 leading-relaxed">Pega la clave en <strong class="text-white font-semibold">Enter License Key</strong> y haz clic en <strong class="text-white font-semibold">Activate</strong>.</p>
+                    </div>
+                </li>
+                <li class="flex gap-5 items-start">
+                    <div class="w-10 h-10 rounded-full bg-emerald-500/20 border border-emerald-500/40 flex items-center justify-center flex-shrink-0 text-emerald-300 font-bold" aria-hidden="true">4</div>
+                    <div class="min-w-0 flex-1">
+                        <h3 class="text-lg font-bold mb-2 text-white">Confirma la insignia PRO</h3>
+                        <p class="text-slate-300 leading-relaxed">Verás <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">✅ Activated! Thank you for your support</code>, la insignia <strong class="text-white font-semibold">PRO</strong> y la línea <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">Activated · GMD-ABCD-••••-••••-WXYZ · Devices: 1 / 3</code>.</p>
+                    </div>
+                </li>
+            </ol>
+            <aside class="mt-6 mb-6 rounded-2xl border border-emerald-500/30 bg-emerald-500/5 p-6">
+                <div class="flex gap-4 items-start">
+                    <i data-lucide="shield-check" class="w-6 h-6 text-emerald-400 flex-shrink-0 mt-0.5"></i>
+                    <div class="min-w-0">
+                        <p class="font-semibold text-white mb-2">Solo necesita servidor una vez</p>
+                        <p class="text-slate-300 leading-relaxed">Tras activar, el estado PRO se guarda en Chrome sync storage; una caída temporal del servidor de licencias nunca desactiva un navegador ya activado.</p>
+                    </div>
+                </div>
+            </aside>
+        </section>
+        <section id="error-table" class="mt-16 scroll-mt-24">
+            <h2 class="text-2xl md:text-3xl font-bold text-white mb-5">Tabla de errores «Activation Failed» (v2.6.0+)</h2>
+            <p class="text-slate-300 leading-relaxed mb-4">Todos los errores empiezan con <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">❌ Activation Failed:</code> (si el campo está vacío verás <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">Please enter License Key</code>).</p>
+            <div class="overflow-x-auto -mx-4 px-4 mb-6">
+                <table class="w-full border-collapse text-sm">
+                    <thead><tr class="border-b border-slate-700"><th class="py-3 px-4 text-left text-white font-bold">Mensaje en el popup</th><th class="py-3 px-4 text-left text-white font-bold">Causa y solución</th></tr></thead>
+                    <tbody>
+                        <tr class="border-b border-slate-800"><td class="py-3 px-4 text-slate-300 qa-td"><code class="text-xs font-mono text-amber-300">This license key is not valid. Check for typos — keys look like GMD-XXXX-XXXX-XXXX-XXXX or a 36-character LemonSqueezy key.</code></td><td class="py-3 px-4 text-slate-300 qa-td">Error tipográfico o formato incorrecto. Pega la clave sin espacios extra y asegúrate de tener v2.6.0+.</td></tr>
+                        <tr class="border-b border-slate-800"><td class="py-3 px-4 text-slate-300 qa-td"><code class="text-xs font-mono text-amber-300">This license key belongs to a different product.</code></td><td class="py-3 px-4 text-slate-300 qa-td">Has pegado la clave de otro producto (por ejemplo, Grok Media Manager).</td></tr>
+                        <tr class="border-b border-slate-800"><td class="py-3 px-4 text-slate-300 qa-td"><code class="text-xs font-mono text-amber-300">Device limit reached (n / max). Uninstall the extension on a device you no longer use to free a slot, or contact support.</code></td><td class="py-3 px-4 text-slate-300 qa-td">Cupos agotados. Consulta <a class="text-emerald-400 underline hover:text-white" href="/es/device-limit-reached.html">cómo liberar o restablecer un cupo</a>.</td></tr>
+                        <tr class="border-b border-slate-800"><td class="py-3 px-4 text-slate-300 qa-td"><code class="text-xs font-mono text-amber-300">This license key has been disabled (refunded or revoked). Contact support if you think this is a mistake.</code></td><td class="py-3 px-4 text-slate-300 qa-td">Clave reembolsada o revocada. Contacta con soporte si crees que es un error.</td></tr>
+                        <tr class="border-b border-slate-800"><td class="py-3 px-4 text-slate-300 qa-td"><code class="text-xs font-mono text-amber-300">Your payment is still being processed. Try again in a few minutes — the key becomes active as soon as the payment settles.</code></td><td class="py-3 px-4 text-slate-300 qa-td">El pago aún se está procesando en Stripe. Reintenta en unos minutos.</td></tr>
+                        <tr class="border-b border-slate-800"><td class="py-3 px-4 text-slate-300 qa-td"><code class="text-xs font-mono text-amber-300">Could not reach the license server. Check your connection and try again in a minute.</code></td><td class="py-3 px-4 text-slate-300 qa-td">Error temporal de red, VPN o servidor. Reintenta en un minuto.</td></tr>
+                        <tr class="border-b border-slate-800"><td class="py-3 px-4 text-slate-300 qa-td"><code class="text-xs font-mono text-amber-300">LemonSqueezy did not respond. Try again in a minute.</code></td><td class="py-3 px-4 text-slate-300 qa-td">Sin respuesta temporal de Lemon Squeezy para una clave antigua. Reintenta en un minuto.</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+        <section id="gmm-activation" class="mt-16 scroll-mt-24">
+            <h2 class="text-2xl md:text-3xl font-bold text-white mb-5">Cómo activar Grok Media Manager (GMM) Pro</h2>
+            <ul class="list-disc pl-5 space-y-2 text-slate-300 leading-relaxed mb-4"><li><strong class="text-white font-semibold">Botón de un clic tras pagar:</strong> si GMM está instalado en el mismo navegador, la página de confirmación de Stripe muestra <strong class="text-white font-semibold">Activate in Grok Media Manager</strong>.</li><li><strong class="text-white font-semibold">Activación manual:</strong> abre el Manager en una pestaña completa (el popup tiene un acceso directo <strong class="text-white font-semibold">Enter license key</strong> que abre la sección) → <strong class="text-white font-semibold">License</strong> abajo a la izquierda → pega en <strong class="text-white font-semibold">License key...</strong> → pulsa <strong class="text-white font-semibold">Activate</strong>.</li><li><strong class="text-white font-semibold">Una vez activo:</strong> el campo se oculta y aparece <strong class="text-white font-semibold">Pro · Lifetime</strong> (o <strong class="text-white font-semibold">Pro · Monthly</strong>) con tu correo y <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">Pro for Grok account …ab12</code>.</li><li><strong class="text-white font-semibold">Alcance de GMM Pro:</strong> una licencia cubre <strong class="text-white font-semibold">una cuenta de Grok en ordenadores y perfiles de Chrome ilimitados</strong>. Para cambiar de cuenta de Grok, responde a tu correo de licencia o espera 60 días de inactividad.</li></ul>
+        </section>
+
+        <section id="faq" class="mt-16 scroll-mt-24">
+            <h2 class="text-2xl md:text-3xl font-bold text-white mb-5">Preguntas frecuentes</h2>
+            <div class="space-y-4">
+                <div class="bg-slate-900 rounded-xl border border-slate-800 p-6">
+                    <h3 class="text-lg font-semibold text-white mb-2">¿Necesito tener grok.com abierto para activar GMD PRO?</h3>
+                    <p class="text-slate-400 leading-relaxed">No. Puedes activar desde cualquier pestaña abriendo el popup y pegando la clave en <strong class="text-white font-semibold">🔑 License</strong>.</p>
+                </div>
+                <div class="bg-slate-900 rounded-xl border border-slate-800 p-6">
+                    <h3 class="text-lg font-semibold text-white mb-2">¿Por qué mi clave GMD-… dice que no es válida?</h3>
+                    <p class="text-slate-400 leading-relaxed">Las versiones anteriores a 2.6.0 no reconocen claves <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">GMD-</code>. Actualiza la extensión en <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">chrome://extensions</code> y vuelve a intentarlo.</p>
+                </div>
+                <div class="bg-slate-900 rounded-xl border border-slate-800 p-6">
+                    <h3 class="text-lg font-semibold text-white mb-2">¿Se desactiva PRO si cae el servidor de licencias?</h3>
+                    <p class="text-slate-400 leading-relaxed">No. Una vez activado, el estado se guarda en Chrome sync storage y sigue funcionando sin depender del servidor.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="related" class="mt-16 scroll-mt-24">
+            <h2 class="text-2xl md:text-3xl font-bold text-white mb-5">Guías relacionadas</h2>
+            <div class="grid sm:grid-cols-2 gap-4">
+                <a href="/es/license-key-not-received.html" class="block bg-slate-900 border border-slate-800 rounded-xl p-5 hover:border-emerald-500/50 transition-all">
+                    <span class="block font-semibold text-white mb-1">¿No recibiste tu clave de licencia?</span>
+                    <span class="block text-sm text-slate-400">Cómo encontrarla o pedir reenvío.</span>
+                </a>
+                <a href="/es/device-limit-reached.html" class="block bg-slate-900 border border-slate-800 rounded-xl p-5 hover:border-emerald-500/50 transition-all">
+                    <span class="block font-semibold text-white mb-1">Solucionar «Device limit reached»</span>
+                    <span class="block text-sm text-slate-400">Reglas de los 3 cupos y restablecimiento gratuito.</span>
+                </a>
+                <a href="/manager/es/guides/media-folder-not-opening/" class="block bg-slate-900 border border-slate-800 rounded-xl p-5 hover:border-emerald-500/50 transition-all">
+                    <span class="block font-semibold text-white mb-1">GMM: No se abre la carpeta multimedia</span>
+                    <span class="block text-sm text-slate-400">Solución para Brave y Chrome.</span>
+                </a>
+                <a href="/es/support.html" class="block bg-slate-900 border border-slate-800 rounded-xl p-5 hover:border-emerald-500/50 transition-all">
+                    <span class="block font-semibold text-white mb-1">Contactar con soporte</span>
+                    <span class="block text-sm text-slate-400">Envíanos el error exacto y la versión de la extensión.</span>
+                </a>
+            </div>
+        </section>
+        </div>
+    </div>
+
+    <!-- CTA Section -->
+    <section class="mt-16 py-24 bg-gradient-to-b from-slate-900 to-slate-950 border-t border-slate-800">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">¿Necesitas ayuda con Grok Media Downloader?</h2>
+            <p class="text-slate-400 mb-8">Comprueba la última versión en Chrome Web Store o escríbenos desde el formulario de soporte.</p>
+            <div class="inline-flex flex-col sm:flex-row gap-4">
+                <a href="https://chromewebstore.google.com/detail/grok-media-downloader/niebmpjbnghbfnjbbeajlndkjpgpamhi?utm_source=grokmedia_site&amp;utm_medium=website&amp;utm_campaign=activate-pro-license&amp;utm_content=bottom_cta&amp;utm_term=es" target="_blank" rel="noopener" class="px-8 py-4 bg-slate-800 hover:bg-slate-700 text-white rounded-xl font-bold text-lg transition-all flex items-center justify-center gap-2 border border-slate-700">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><line x1="21.17" y1="8" x2="12" y2="8"/><line x1="3.95" y1="6.06" x2="8.54" y2="14"/><line x1="10.88" y1="21.94" x2="15.46" y2="14"/></svg>
+                    <span>Añadir a Chrome</span>
+                </a>
+                <a href="/es/support.html" class="px-8 py-4 bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 text-white rounded-xl font-bold text-lg transition-all flex items-center justify-center gap-2">
+                    <i data-lucide="life-buoy" class="w-5 h-5"></i>
+                    <span>Contactar con soporte</span>
+                </a>
+            </div>
+            <p class="text-slate-500 text-sm mt-6">Pago único. Los usuarios gratuitos también reciben actualizaciones.</p>
+        </div>
+    </section>
+    </main>
+
+    <!-- Footer Placeholder -->
+    <div id="footer-placeholder"><footer class="bg-slate-950 border-t border-slate-900 py-8 text-sm"><div class="max-w-7xl mx-auto px-4 text-center text-slate-500"><a href="/es/privacy.html" class="hover:text-white">Política de privacidad</a> · <a href="/es/terms.html" class="hover:text-white">Términos del servicio</a> · <a href="/manager/" class="hover:text-white">Grok Media Manager</a> · © 2026 <a href="https://www.kario-studio.com" target="_blank" rel="noopener noreferrer" class="hover:text-white">Kario LLC</a> &middot; <a href="https://github.com/tomsonlee150/GrokMediaDownloader" target="_blank" rel="noopener noreferrer" class="hover:text-white" aria-label="GitHub"><svg class="w-4 h-4 inline-block align-text-bottom" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a><nav class="mt-3" aria-label="Idiomas"><a href="/activate-pro-license.html" hreflang="en" class="hover:text-white">English</a> · <a href="/zh-TW/activate-pro-license.html" hreflang="zh-TW" class="hover:text-white">繁體中文</a> · <a href="/ja/activate-pro-license.html" hreflang="ja" class="hover:text-white">日本語</a> · <a href="/ko/activate-pro-license.html" hreflang="ko" class="hover:text-white">한국어</a> · <a href="/es/activate-pro-license.html" hreflang="es" class="hover:text-white text-slate-300">Español</a> · <a href="/de/activate-pro-license.html" hreflang="de" class="hover:text-white">Deutsch</a></nav></div></footer></div>
+
+    <!-- Scripts -->
+    <script src="/js/i18n.js?v=20261119"></script>
+    <script src="/js/components.js?v=20261119"></script>
+</body>
+
+</html>

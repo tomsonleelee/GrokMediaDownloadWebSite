@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script>
+        // GA4: never load or send from local dev/test/Tailnet hosts. Production only.
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        if (location.hostname === 'localhost' || location.hostname === '127.0.0.1' || location.hostname.indexOf('100.') === 0) {
+            window['ga-disable-G-6YPN8563C6'] = true;
+        } else {
+            var gtagScript = document.createElement('script'); gtagScript.async = true;
+            gtagScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-6YPN8563C6';
+            document.head.appendChild(gtagScript);
+        }
+        gtag('js', new Date());
+        gtag('config', 'G-6YPN8563C6');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grok Media Downloader ‘Device limit reached’ 오류 해결 및 슬롯 해제 - GrokMediaDownloader</title>
+    <meta name="description" content="재설치나 새 PC에서 기기 한도 초과 오류가 뜨나요? 3개 슬롯 계산 기준, 삭제 시 자동 해제 및 무료 초기화 방법을 안내합니다.">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Kario Studio">
+
+    <!-- Canonical -->
+    <link rel="canonical" href="https://grokmedia.kario-studio.com/ko/device-limit-reached.html">
+
+    <!-- Hreflang -->
+    <link rel="alternate" hreflang="zh-TW" href="https://grokmedia.kario-studio.com/zh-TW/device-limit-reached.html">
+    <link rel="alternate" hreflang="en" href="https://grokmedia.kario-studio.com/device-limit-reached.html">
+    <link rel="alternate" hreflang="ja" href="https://grokmedia.kario-studio.com/ja/device-limit-reached.html">
+    <link rel="alternate" hreflang="ko" href="https://grokmedia.kario-studio.com/ko/device-limit-reached.html">
+    <link rel="alternate" hreflang="es" href="https://grokmedia.kario-studio.com/es/device-limit-reached.html">
+    <link rel="alternate" hreflang="de" href="https://grokmedia.kario-studio.com/de/device-limit-reached.html">
+    <link rel="alternate" hreflang="x-default" href="https://grokmedia.kario-studio.com/device-limit-reached.html">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://grokmedia.kario-studio.com/ko/device-limit-reached.html">
+    <meta property="og:title" content="‘Device limit reached’ 오류가 뜹니다. 활성화 슬롯은 어떻게 비우나요?">
+    <meta property="og:description" content="재설치나 새 PC에서 기기 한도 초과 오류가 뜨나요? 3개 슬롯 계산 기준, 삭제 시 자동 해제 및 무료 초기화 방법을 안내합니다.">
+    <meta property="og:image" content="https://grokmedia.kario-studio.com/assets/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:locale" content="ko_KR">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:locale:alternate" content="zh_TW">
+    <meta property="og:locale:alternate" content="ja_JP">
+    <meta property="og:locale:alternate" content="es_ES">
+    <meta property="og:locale:alternate" content="de_DE">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="‘Device limit reached’ 오류가 뜹니다. 활성화 슬롯은 어떻게 비우나요?">
+    <meta name="twitter:description" content="재설치나 새 PC에서 기기 한도 초과 오류가 뜨나요? 3개 슬롯 계산 기준, 삭제 시 자동 해제 및 무료 초기화 방법을 안내합니다.">
+    <meta name="twitter:image" content="https://grokmedia.kario-studio.com/assets/og-image.jpg">
+
+    <!-- Schema.org - Article -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "‘Device limit reached’ 오류가 뜹니다. 활성화 슬롯은 어떻게 비우나요?",
+  "description": "재설치나 새 PC에서 기기 한도 초과 오류가 뜨나요? 3개 슬롯 계산 기준, 삭제 시 자동 해제 및 무료 초기화 방법을 안내합니다.",
+  "inLanguage": "ko",
+  "datePublished": "2026-12-13",
+  "dateModified": "2026-12-13",
+  "author": {
+    "@type": "Organization",
+    "name": "Kario Studio",
+    "url": "https://www.kario-studio.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Kario Studio",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://grokmedia.kario-studio.com/assets/icon-512.png"
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://grokmedia.kario-studio.com/ko/device-limit-reached.html"
+  },
+  "image": "https://grokmedia.kario-studio.com/assets/og-image.jpg"
+}
+    </script>
+
+    <!-- Schema.org - BreadcrumbList -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "홈",
+      "item": "https://grokmedia.kario-studio.com/ko/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "기기 한도 초과",
+      "item": "https://grokmedia.kario-studio.com/ko/device-limit-reached.html"
+    }
+  ]
+}
+    </script>
+
+    <!-- Schema.org - FAQPage -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "같은 PC에서 재설치하면 슬롯을 추가로 쓰나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "v2.6.0 이상에서 정상 삭제 후 재설치하거나 Chrome 동기화로 ID가 유지되면 추가 슬롯을 쓰지 않습니다. 정상 삭제 없이 포맷·프로필 삭제한 경우에만 지원팀 초기화가 필요합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "여러 Grok 계정에서 하나의 PRO 키를 쓸 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네. GMD는 브라우저/프로필 기준입니다. (참고: Grok Media Manager는 Grok 계정 1개에 연동되며 PC 및 Chrome 프로필 수 제한이 없습니다.)"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "슬롯을 초기화해도 기존 키는 그대로 유효한가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네. 기존 키는 그대로 유지되며 사용 중인 슬롯만 0으로 초기화됩니다."
+      }
+    }
+  ]
+}
+    </script>
+
+    <!-- PWA -->
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#db2777">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="GrokMedia">
+
+    <!-- Favicon -->
+    <link rel="icon" href="/assets/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+
+    <!-- Preconnect for Performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+
+    <!-- Tailwind CSS -->
+    <link rel="stylesheet" href="/css/styles.css?v=20261119">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&family=Inter:wght@400;600;800&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@1.7.0/dist/umd/lucide.min.js" integrity="sha384-CykfT8/c0napBs4OEPBYSNzMhNhJUvjNEulxWZVAK+p2D3vEfYGg9zyOd8bzqyNO" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    <style>
+        body {
+            font-family: 'Inter', 'Noto Sans TC', 'Noto Sans JP', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .qa-code { white-space: pre-wrap; word-break: break-word; }
+        .qa-td { vertical-align: top; }
+        .hero-glow {
+            background: radial-gradient(circle at center, rgba(16, 185, 129, 0.15) 0%, rgba(0, 0, 0, 0) 70%);
+        }
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #0f172a; }
+        ::-webkit-scrollbar-thumb { background: #334155; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #475569; }
+    </style>
+</head>
+
+<body class="bg-slate-950 text-slate-50 antialiased selection:bg-emerald-500 selection:text-white">
+
+    <!-- Skip Link for Accessibility -->
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:bg-pink-600 focus:text-white focus:px-4 focus:py-2 focus:rounded-lg">본문으로 건너뛰기</a>
+
+    <!-- Header Placeholder -->
+    <div id="header-placeholder"><nav class="fixed w-full z-50 top-0 left-0 border-b border-slate-800/50 bg-slate-950/80 backdrop-blur-md"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><div class="flex justify-between items-center h-16"><a href="/ko/" class="font-bold text-xl text-white">GrokMedia<span class="text-pink-400">Downloader</span></a><div class="hidden md:flex items-center space-x-6"><a href="/ko/" class="text-sm text-slate-300 hover:text-white">홈</a><a href="/ko/library-download.html" class="text-sm text-pink-400 hover:text-pink-300">전체 라이브러리</a><a href="/ko/story-mode.html" class="text-sm text-pink-400 hover:text-pink-300">스토리 모드</a><a href="/ko/video-gen-queue.html" class="text-sm text-pink-400 hover:text-pink-300">동영상 생성 대기열</a><a href="/ko/stream-capture.html" class="text-sm text-pink-400 hover:text-pink-300">스트림 캡처</a><a href="/ko/project-download.html" class="text-sm text-pink-400 hover:text-pink-300">프로젝트 다운로드</a><a href="/ko/pricing.html" class="text-sm text-slate-300 hover:text-white">가격</a><a href="/ko/faq.html" class="text-sm text-slate-300 hover:text-white">FAQ</a></div></div></div></nav></div>
+
+    <main id="main-content">
+    <!-- Hero -->
+    <section class="relative pt-32 pb-12 lg:pt-40 overflow-hidden">
+        <div class="absolute inset-0 hero-glow"></div>
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <nav aria-label="Breadcrumb" class="text-sm text-slate-500 mb-6">
+                <a href="/ko/" class="hover:text-white">홈</a>
+                <span aria-hidden="true" class="px-2">/</span>
+                <span class="text-slate-300">기기 한도 초과</span>
+            </nav>
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-300 text-xs font-semibold uppercase tracking-wide mb-6">
+                <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+                <span>도움말 가이드 · 2026년 12월 13일 업데이트</span>
+            </div>
+            <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight mb-6 leading-tight text-white">‘Device limit reached’ 오류가 뜹니다. 활성화 슬롯은 어떻게 비우나요?</h1>
+            <p class="text-lg text-slate-300 leading-relaxed mb-8">새 PC로 옮기거나 Chrome을 재설치한 뒤 활성화 한도 오류가 나타나도 다시 구매할 필요는 없습니다. v2.6.0+ 슬롯 계산 방식, 자동 해제 방법 및 무료 초기화 절차를 확인하세요.</p>
+
+            <!-- Short answer -->
+            <div class="rounded-2xl border border-emerald-500/30 bg-emerald-500/5 p-6 md:p-8 mb-8">
+                <p class="text-emerald-300 text-sm font-semibold uppercase tracking-wide mb-3">핵심 답변</p>
+                <p class="text-slate-200 leading-relaxed mb-3">Grok Media Downloader PRO 키 하나당 <strong class="text-white font-semibold">3개의 활성화 슬롯</strong>이 제공됩니다(기존 Lemon Squeezy 키는 구매 당시 한도 유지). v2.6.0 이상에서는 사용하지 않는 브라우저에서 확장 프로그램을 정상 삭제하면 슬롯이 자동 해제됩니다.</p><p class="text-slate-200 leading-relaxed mb-3">기존 PC를 포맷했거나 프로필을 바로 삭제한 경우, 또는 v2.5.x 이하에서 활성화한 슬롯이 남았다면 <a class="text-emerald-400 underline hover:text-white" href="/ko/support.html">지원팀에 문의</a>해 주세요. 무료로 초기화해 드립니다.</p>
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-4">
+                <a href="/ko/support.html" class="px-8 py-4 bg-emerald-600 hover:bg-emerald-500 text-white rounded-xl font-bold text-lg transition-all flex items-center justify-center gap-2">
+                    <i data-lucide="life-buoy" class="w-5 h-5"></i>
+                    <span>지원팀에 문의</span>
+                </a>
+                <a href="https://chromewebstore.google.com/detail/grok-media-downloader/niebmpjbnghbfnjbbeajlndkjpgpamhi?utm_source=grokmedia_site&amp;utm_medium=website&amp;utm_campaign=device-limit-reached&amp;utm_content=hero&amp;utm_term=ko" target="_blank" rel="noopener" class="px-8 py-4 bg-slate-800 hover:bg-slate-700 text-white rounded-xl font-bold text-lg transition-all flex items-center justify-center gap-2 border border-slate-700">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><line x1="21.17" y1="8" x2="12" y2="8"/><line x1="3.95" y1="6.06" x2="8.54" y2="14"/><line x1="10.88" y1="21.94" x2="15.46" y2="14"/></svg>
+                    <span>Chrome에 추가</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Guide body -->
+    <div class="pb-8">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <section id="what-error-looks-like" class="mt-16 scroll-mt-24">
+            <h2 class="text-2xl md:text-3xl font-bold text-white mb-5">오류 메시지 및 상태 표시</h2>
+            <p class="text-slate-300 leading-relaxed mb-4">v2.6.0 이상에서 한도에 도달하면 팝업에 아래 메시지가 표시됩니다:</p>
+            <div class="mt-5 mb-5 rounded-xl border border-slate-800 bg-slate-900 p-4 overflow-x-auto">
+                <pre class="text-xs sm:text-sm font-mono text-slate-200 qa-code leading-relaxed">❌ Activation Failed: Device limit reached (n / max). Uninstall the extension on a device you no longer use to free a slot, or contact support.</pre>
+            </div>
+            <p class="text-slate-300 leading-relaxed mb-4">활성화 후 상태 줄에는 <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">Activated · GMD-ABCD-••••-••••-WXYZ · Devices: 1 / 3</code>가 표시됩니다(활성화 시점 기준 숫자이며 자동 갱신되지 않습니다. LS 폴백 시 <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">(? / ?)</code> 표시).</p>
+        </section>
+        <section id="how-slots-count" class="mt-16 scroll-mt-24">
+            <h2 class="text-2xl md:text-3xl font-bold text-white mb-5">슬롯 계산 기준</h2>
+            <figure class="mt-6 mb-6 rounded-2xl overflow-hidden border border-slate-800 bg-slate-900">
+                <div class="p-4 md:p-6"><svg viewBox="0 0 680 155" class="w-full h-auto" role="img" aria-label="3개 슬롯 계산 예시: 동기화 켜진 Chrome 프로필은 1슬롯 공유, Brave는 별도 슬롯, 다른 계정은 별도 슬롯">
+  <rect x="8" y="18" width="204" height="120" rx="14" fill="#0f172a" stroke="#10b981" stroke-width="1.5"/>
+  <text x="110" y="44" text-anchor="middle" fill="#34d399" font-size="12" font-weight="700">슬롯 1 / 3</text>
+  <text x="110" y="68" text-anchor="middle" fill="#e2e8f0" font-size="12">Chrome (동기화 켜짐)</text>
+  <text x="110" y="90" text-anchor="middle" fill="#94a3b8" font-size="11">같은 Google 계정 +</text>
+  <text x="110" y="108" text-anchor="middle" fill="#94a3b8" font-size="11">확장 프로그램 동기화 켜짐</text>
+  <text x="110" y="124" text-anchor="middle" fill="#6ee7b7" font-size="10">프로필 간 1슬롯 공유</text>
+  <rect x="238" y="18" width="204" height="120" rx="14" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="340" y="44" text-anchor="middle" fill="#38bdf8" font-size="12" font-weight="700">슬롯 2 / 3</text>
+  <text x="340" y="68" text-anchor="middle" fill="#e2e8f0" font-size="12">Brave (같은 PC)</text>
+  <text x="340" y="90" text-anchor="middle" fill="#94a3b8" font-size="11">브라우저별 독립 저장소</text>
+  <text x="340" y="108" text-anchor="middle" fill="#94a3b8" font-size="11">각각 별도 기기 ID 생성</text>
+  <text x="340" y="124" text-anchor="middle" fill="#7dd3fc" font-size="10">별도 1슬롯 차지</text>
+  <rect x="468" y="18" width="204" height="120" rx="14" fill="#0f172a" stroke="#f472b6" stroke-width="1.5"/>
+  <text x="570" y="44" text-anchor="middle" fill="#f472b6" font-size="12" font-weight="700">슬롯 3 / 3</text>
+  <text x="570" y="68" text-anchor="middle" fill="#e2e8f0" font-size="12">노트북 / 다른 프로필</text>
+  <text x="570" y="90" text-anchor="middle" fill="#94a3b8" font-size="11">다른 Google 계정 또는</text>
+  <text x="570" y="108" text-anchor="middle" fill="#94a3b8" font-size="11">동기화 꺼짐</text>
+  <text x="570" y="124" text-anchor="middle" fill="#f9a8d4" font-size="10">별도 1슬롯 차지</text>
+</svg></div>
+                <figcaption class="px-4 py-2 text-xs text-slate-400 border-t border-slate-800">슬롯은 Grok 계정이 아니라 브라우저 저장소 및 동기화 단위로 계산됩니다.</figcaption>
+            </figure>
+            <ul class="list-disc pl-5 space-y-2 text-slate-300 leading-relaxed mb-4"><li><strong class="text-white font-semibold">같은 Google 계정 + Chrome ‘확장 프로그램’ 동기화 켜짐:</strong> 여러 프로필이 같은 device ID를 공유해 <strong class="text-white font-semibold">1개 슬롯</strong>으로 계산됩니다(동기화 완료 전 수동 입력 시 새 ID가 생성되어 2개가 될 수 있습니다).</li><li><strong class="text-white font-semibold">다른 Google 계정 또는 동기화 꺼짐:</strong> 각 프로필마다 <strong class="text-white font-semibold">1개 슬롯</strong>씩 별도 계산됩니다.</li><li><strong class="text-white font-semibold">같은 PC의 다른 브라우저:</strong> Chrome과 Brave는 저장소가 분리되어 <strong class="text-white font-semibold">2개 슬롯</strong>을 사용합니다.</li><li><strong class="text-white font-semibold">여러 Grok 계정:</strong> 브라우저/프로필 기준이므로 활성화된 브라우저에서 여러 Grok 계정을 전환해도 추가 슬롯을 쓰지 않습니다.</li></ul>
+        </section>
+        <section id="free-a-slot" class="mt-16 scroll-mt-24">
+            <h2 class="text-2xl md:text-3xl font-bold text-white mb-5">슬롯 해제 및 무료 초기화 방법</h2>
+            <ol class="space-y-6 mt-6 mb-6">
+                <li class="flex gap-5 items-start">
+                    <div class="w-10 h-10 rounded-full bg-emerald-500/20 border border-emerald-500/40 flex items-center justify-center flex-shrink-0 text-emerald-300 font-bold" aria-hidden="true">1</div>
+                    <div class="min-w-0 flex-1">
+                        <h3 class="text-lg font-bold mb-2 text-white">안 쓰는 브라우저에서 정상 삭제 (v2.6.0+)</h3>
+                        <p class="text-slate-300 leading-relaxed">v2.6.0 이상에서 라이선스 API로 활성화하면 일회용 토큰이 포함된 삭제 URL(키 미포함)이 등록되어 정상 삭제 시 슬롯이 자동 해제됩니다.</p>
+                    </div>
+                </li>
+                <li class="flex gap-5 items-start">
+                    <div class="w-10 h-10 rounded-full bg-emerald-500/20 border border-emerald-500/40 flex items-center justify-center flex-shrink-0 text-emerald-300 font-bold" aria-hidden="true">2</div>
+                    <div class="min-w-0 flex-1">
+                        <h3 class="text-lg font-bold mb-2 text-white">정상 삭제가 불가능하면 무료 초기화 요청</h3>
+                        <p class="text-slate-300 leading-relaxed">OS 재설치, 프로필 직접 삭제, v2.5.x 이하 또는 LS 폴백 활성화는 자동 해제되지 않습니다. <a class="text-emerald-400 underline hover:text-white" href="/ko/support.html">지원 양식</a>으로 구매 이메일을 보내주시면 무료로 초기화해 드립니다.</p>
+                    </div>
+                </li>
+            </ol>
+            <aside class="mt-6 mb-6 rounded-2xl border border-amber-500/30 bg-amber-500/5 p-6">
+                <div class="flex gap-4 items-start">
+                    <i data-lucide="alert-triangle" class="w-6 h-6 text-amber-400 flex-shrink-0 mt-0.5"></i>
+                    <div class="min-w-0">
+                        <p class="font-semibold text-white mb-2">오류 해결을 위해 삭제·재설치를 반복하지 마세요</p>
+                        <p class="text-slate-300 leading-relaxed">구버전(v2.5.x 이하)에서는 재설치할 때마다 슬롯이 소모되었습니다. 문제가 생기면 반복 재설치 대신 지원팀에 문의해 주세요.</p>
+                    </div>
+                </div>
+            </aside>
+        </section>
+
+        <section id="faq" class="mt-16 scroll-mt-24">
+            <h2 class="text-2xl md:text-3xl font-bold text-white mb-5">자주 묻는 질문</h2>
+            <div class="space-y-4">
+                <div class="bg-slate-900 rounded-xl border border-slate-800 p-6">
+                    <h3 class="text-lg font-semibold text-white mb-2">같은 PC에서 재설치하면 슬롯을 추가로 쓰나요?</h3>
+                    <p class="text-slate-400 leading-relaxed">v2.6.0 이상에서 정상 삭제 후 재설치하거나 Chrome 동기화로 ID가 유지되면 추가 슬롯을 쓰지 않습니다. 정상 삭제 없이 포맷·프로필 삭제한 경우에만 지원팀 초기화가 필요합니다.</p>
+                </div>
+                <div class="bg-slate-900 rounded-xl border border-slate-800 p-6">
+                    <h3 class="text-lg font-semibold text-white mb-2">여러 Grok 계정에서 하나의 PRO 키를 쓸 수 있나요?</h3>
+                    <p class="text-slate-400 leading-relaxed">네. GMD는 브라우저/프로필 기준입니다. (참고: <a class="text-emerald-400 underline hover:text-white" href="/manager/ko/">Grok Media Manager</a>는 Grok 계정 1개에 연동되며 PC 및 Chrome 프로필 수 제한이 없습니다.)</p>
+                </div>
+                <div class="bg-slate-900 rounded-xl border border-slate-800 p-6">
+                    <h3 class="text-lg font-semibold text-white mb-2">슬롯을 초기화해도 기존 키는 그대로 유효한가요?</h3>
+                    <p class="text-slate-400 leading-relaxed">네. 기존 키는 그대로 유지되며 사용 중인 슬롯만 0으로 초기화됩니다.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="related" class="mt-16 scroll-mt-24">
+            <h2 class="text-2xl md:text-3xl font-bold text-white mb-5">관련 가이드</h2>
+            <div class="grid sm:grid-cols-2 gap-4">
+                <a href="/ko/activate-pro-license.html" class="block bg-slate-900 border border-slate-800 rounded-xl p-5 hover:border-emerald-500/50 transition-all">
+                    <span class="block font-semibold text-white mb-1">PRO 활성화 및 오류 해결</span>
+                    <span class="block text-sm text-slate-400">키 입력 방법과 오류 코드별 해결법.</span>
+                </a>
+                <a href="/ko/license-key-not-received.html" class="block bg-slate-900 border border-slate-800 rounded-xl p-5 hover:border-emerald-500/50 transition-all">
+                    <span class="block font-semibold text-white mb-1">라이선스 키를 못 받으셨나요?</span>
+                    <span class="block text-sm text-slate-400">키 확인 위치와 재발송 요청 안내.</span>
+                </a>
+                <a href="/ko/supported-browsers.html" class="block bg-slate-900 border border-slate-800 rounded-xl p-5 hover:border-emerald-500/50 transition-all">
+                    <span class="block font-semibold text-white mb-1">지원 브라우저 및 기기</span>
+                    <span class="block text-sm text-slate-400">Chrome, Brave, Edge, Opera, Firefox, 모바일 안내.</span>
+                </a>
+                <a href="/ko/support.html" class="block bg-slate-900 border border-slate-800 rounded-xl p-5 hover:border-emerald-500/50 transition-all">
+                    <span class="block font-semibold text-white mb-1">지원팀에 문의</span>
+                    <span class="block text-sm text-slate-400">무료로 기기 슬롯 초기화를 요청하세요.</span>
+                </a>
+            </div>
+        </section>
+        </div>
+    </div>
+
+    <!-- CTA Section -->
+    <section class="mt-16 py-24 bg-gradient-to-b from-slate-900 to-slate-950 border-t border-slate-800">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">Grok Media Downloader 사용 중 도움이 필요하신가요?</h2>
+            <p class="text-slate-400 mb-8">Chrome 웹 스토어에서 최신 버전을 확인하거나 지원 양식으로 문의해 주세요.</p>
+            <div class="inline-flex flex-col sm:flex-row gap-4">
+                <a href="https://chromewebstore.google.com/detail/grok-media-downloader/niebmpjbnghbfnjbbeajlndkjpgpamhi?utm_source=grokmedia_site&amp;utm_medium=website&amp;utm_campaign=device-limit-reached&amp;utm_content=bottom_cta&amp;utm_term=ko" target="_blank" rel="noopener" class="px-8 py-4 bg-slate-800 hover:bg-slate-700 text-white rounded-xl font-bold text-lg transition-all flex items-center justify-center gap-2 border border-slate-700">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><line x1="21.17" y1="8" x2="12" y2="8"/><line x1="3.95" y1="6.06" x2="8.54" y2="14"/><line x1="10.88" y1="21.94" x2="15.46" y2="14"/></svg>
+                    <span>Chrome에 추가</span>
+                </a>
+                <a href="/ko/support.html" class="px-8 py-4 bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 text-white rounded-xl font-bold text-lg transition-all flex items-center justify-center gap-2">
+                    <i data-lucide="life-buoy" class="w-5 h-5"></i>
+                    <span>지원팀에 문의</span>
+                </a>
+            </div>
+            <p class="text-slate-500 text-sm mt-6">일회성 결제입니다. 무료 사용자도 업데이트를 받습니다.</p>
+        </div>
+    </section>
+    </main>
+
+    <!-- Footer Placeholder -->
+    <div id="footer-placeholder"><footer class="bg-slate-950 border-t border-slate-900 py-8 text-sm"><div class="max-w-7xl mx-auto px-4 text-center text-slate-500"><a href="/ko/privacy.html" class="hover:text-white">개인정보 처리방침</a> · <a href="/ko/terms.html" class="hover:text-white">이용약관</a> · <a href="/manager/" class="hover:text-white">Grok Media Manager</a> · © 2026 <a href="https://www.kario-studio.com" target="_blank" rel="noopener noreferrer" class="hover:text-white">Kario LLC</a> &middot; <a href="https://github.com/tomsonlee150/GrokMediaDownloader" target="_blank" rel="noopener noreferrer" class="hover:text-white" aria-label="GitHub"><svg class="w-4 h-4 inline-block align-text-bottom" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a> <nav class="mt-3" aria-label="언어"><a href="/device-limit-reached.html" hreflang="en" class="hover:text-white">English</a> · <a href="/zh-TW/device-limit-reached.html" hreflang="zh-TW" class="hover:text-white">繁體中文</a> · <a href="/ja/device-limit-reached.html" hreflang="ja" class="hover:text-white">日本語</a> · <a href="/ko/device-limit-reached.html" hreflang="ko" class="hover:text-white text-slate-300">한국어</a> · <a href="/es/device-limit-reached.html" hreflang="es" class="hover:text-white">Español</a> · <a href="/de/device-limit-reached.html" hreflang="de" class="hover:text-white">Deutsch</a></nav></div></footer></div>
+
+    <!-- Scripts -->
+    <script src="/js/i18n.js?v=20261119"></script>
+    <script src="/js/components.js?v=20261119"></script>
+</body>
+
+</html>

@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script>
+        // GA4: never load or send from local dev/test/Tailnet hosts. Production only.
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        if (location.hostname === 'localhost' || location.hostname === '127.0.0.1' || location.hostname.indexOf('100.') === 0) {
+            window['ga-disable-G-6YPN8563C6'] = true;
+        } else {
+            var gtagScript = document.createElement('script'); gtagScript.async = true;
+            gtagScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-6YPN8563C6';
+            document.head.appendChild(gtagScript);
+        }
+        gtag('js', new Date());
+        gtag('config', 'G-6YPN8563C6');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grok Media Downloader PRO 활성화 방법 및 ‘Activation Failed’ 오류 해결 - GrokMediaDownloader</title>
+    <meta name="description" content="GMD와 GMM에서 라이선스 키를 입력해 PRO를 활성화하는 단계별 방법과 모든 활성화 오류 코드의 의미를 정리했습니다.">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Kario Studio">
+
+    <!-- Canonical -->
+    <link rel="canonical" href="https://grokmedia.kario-studio.com/ko/activate-pro-license.html">
+
+    <!-- Hreflang -->
+    <link rel="alternate" hreflang="zh-TW" href="https://grokmedia.kario-studio.com/zh-TW/activate-pro-license.html">
+    <link rel="alternate" hreflang="en" href="https://grokmedia.kario-studio.com/activate-pro-license.html">
+    <link rel="alternate" hreflang="ja" href="https://grokmedia.kario-studio.com/ja/activate-pro-license.html">
+    <link rel="alternate" hreflang="ko" href="https://grokmedia.kario-studio.com/ko/activate-pro-license.html">
+    <link rel="alternate" hreflang="es" href="https://grokmedia.kario-studio.com/es/activate-pro-license.html">
+    <link rel="alternate" hreflang="de" href="https://grokmedia.kario-studio.com/de/activate-pro-license.html">
+    <link rel="alternate" hreflang="x-default" href="https://grokmedia.kario-studio.com/activate-pro-license.html">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://grokmedia.kario-studio.com/ko/activate-pro-license.html">
+    <meta property="og:title" content="Grok Media Downloader PRO는 어떻게 활성화하며, ‘Activation Failed’ 오류는 무슨 뜻인가요?">
+    <meta property="og:description" content="GMD와 GMM에서 라이선스 키를 입력해 PRO를 활성화하는 단계별 방법과 모든 활성화 오류 코드의 의미를 정리했습니다.">
+    <meta property="og:image" content="https://grokmedia.kario-studio.com/assets/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:locale" content="ko_KR">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:locale:alternate" content="zh_TW">
+    <meta property="og:locale:alternate" content="ja_JP">
+    <meta property="og:locale:alternate" content="es_ES">
+    <meta property="og:locale:alternate" content="de_DE">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Grok Media Downloader PRO는 어떻게 활성화하며, ‘Activation Failed’ 오류는 무슨 뜻인가요?">
+    <meta name="twitter:description" content="GMD와 GMM에서 라이선스 키를 입력해 PRO를 활성화하는 단계별 방법과 모든 활성화 오류 코드의 의미를 정리했습니다.">
+    <meta name="twitter:image" content="https://grokmedia.kario-studio.com/assets/og-image.jpg">
+
+    <!-- Schema.org - Article -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Grok Media Downloader PRO는 어떻게 활성화하며, ‘Activation Failed’ 오류는 무슨 뜻인가요?",
+  "description": "GMD와 GMM에서 라이선스 키를 입력해 PRO를 활성화하는 단계별 방법과 모든 활성화 오류 코드의 의미를 정리했습니다.",
+  "inLanguage": "ko",
+  "datePublished": "2026-12-13",
+  "dateModified": "2026-12-13",
+  "author": {
+    "@type": "Organization",
+    "name": "Kario Studio",
+    "url": "https://www.kario-studio.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Kario Studio",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://grokmedia.kario-studio.com/assets/icon-512.png"
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://grokmedia.kario-studio.com/ko/activate-pro-license.html"
+  },
+  "image": "https://grokmedia.kario-studio.com/assets/og-image.jpg"
+}
+    </script>
+
+    <!-- Schema.org - BreadcrumbList -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "홈",
+      "item": "https://grokmedia.kario-studio.com/ko/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "PRO 활성화 방법",
+      "item": "https://grokmedia.kario-studio.com/ko/activate-pro-license.html"
+    }
+  ]
+}
+    </script>
+
+    <!-- Schema.org - FAQPage -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "PRO 활성화할 때 grok.com 탭을 열어 두어야 하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "아니요. 어느 탭에서든 팝업의 🔑 License에서 활성화할 수 있습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "GMD-… 키가 유효하지 않다고 뜨는 이유는?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "v2.6.0 미만 버전은 GMD- 키를 인식하지 못합니다. chrome://extensions에서 업데이트 후 다시 시도하세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "라이선스 서버 장애 시 PRO가 풀리나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "아니요. 한 번 활성화되면 Chrome sync storage에 저장되어 서버가 일시 중단되어도 유지됩니다."
+      }
+    }
+  ]
+}
+    </script>
+
+    <!-- PWA -->
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#db2777">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="GrokMedia">
+
+    <!-- Favicon -->
+    <link rel="icon" href="/assets/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+
+    <!-- Preconnect for Performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+
+    <!-- Tailwind CSS -->
+    <link rel="stylesheet" href="/css/styles.css?v=20261119">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&family=Inter:wght@400;600;800&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@1.7.0/dist/umd/lucide.min.js" integrity="sha384-CykfT8/c0napBs4OEPBYSNzMhNhJUvjNEulxWZVAK+p2D3vEfYGg9zyOd8bzqyNO" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    <style>
+        body {
+            font-family: 'Inter', 'Noto Sans TC', 'Noto Sans JP', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .qa-code { white-space: pre-wrap; word-break: break-word; }
+        .qa-td { vertical-align: top; }
+        .hero-glow {
+            background: radial-gradient(circle at center, rgba(16, 185, 129, 0.15) 0%, rgba(0, 0, 0, 0) 70%);
+        }
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #0f172a; }
+        ::-webkit-scrollbar-thumb { background: #334155; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #475569; }
+    </style>
+</head>
+
+<body class="bg-slate-950 text-slate-50 antialiased selection:bg-emerald-500 selection:text-white">
+
+    <!-- Skip Link for Accessibility -->
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:bg-pink-600 focus:text-white focus:px-4 focus:py-2 focus:rounded-lg">본문으로 건너뛰기</a>
+
+    <!-- Header Placeholder -->
+    <div id="header-placeholder"><nav class="fixed w-full z-50 top-0 left-0 border-b border-slate-800/50 bg-slate-950/80 backdrop-blur-md"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><div class="flex justify-between items-center h-16"><a href="/ko/" class="font-bold text-xl text-white">GrokMedia<span class="text-pink-400">Downloader</span></a><div class="hidden md:flex items-center space-x-6"><a href="/ko/" class="text-sm text-slate-300 hover:text-white">홈</a><a href="/ko/library-download.html" class="text-sm text-pink-400 hover:text-pink-300">전체 라이브러리</a><a href="/ko/story-mode.html" class="text-sm text-pink-400 hover:text-pink-300">스토리 모드</a><a href="/ko/video-gen-queue.html" class="text-sm text-pink-400 hover:text-pink-300">동영상 생성 대기열</a><a href="/ko/stream-capture.html" class="text-sm text-pink-400 hover:text-pink-300">스트림 캡처</a><a href="/ko/project-download.html" class="text-sm text-pink-400 hover:text-pink-300">프로젝트 다운로드</a><a href="/ko/pricing.html" class="text-sm text-slate-300 hover:text-white">가격</a><a href="/ko/faq.html" class="text-sm text-slate-300 hover:text-white">FAQ</a></div></div></div></nav></div>
+
+    <main id="main-content">
+    <!-- Hero -->
+    <section class="relative pt-32 pb-12 lg:pt-40 overflow-hidden">
+        <div class="absolute inset-0 hero-glow"></div>
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <nav aria-label="Breadcrumb" class="text-sm text-slate-500 mb-6">
+                <a href="/ko/" class="hover:text-white">홈</a>
+                <span aria-hidden="true" class="px-2">/</span>
+                <span class="text-slate-300">PRO 활성화 방법</span>
+            </nav>
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-300 text-xs font-semibold uppercase tracking-wide mb-6">
+                <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+                <span>도움말 가이드 · 2026년 12월 13일 업데이트</span>
+            </div>
+            <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight mb-6 leading-tight text-white">Grok Media Downloader PRO는 어떻게 활성화하며, ‘Activation Failed’ 오류는 무슨 뜻인가요?</h1>
+            <p class="text-lg text-slate-300 leading-relaxed mb-8">결제 후 PRO는 자동으로 켜지지 않으며 확장 프로그램에 라이선스 키를 한 번 입력해야 합니다. Grok Media Downloader(GMD)와 Grok Media Manager(GMM)의 정확한 활성화 방법과 오류 코드별 해결책을 안내합니다.</p>
+
+            <!-- Short answer -->
+            <div class="rounded-2xl border border-emerald-500/30 bg-emerald-500/5 p-6 md:p-8 mb-8">
+                <p class="text-emerald-300 text-sm font-semibold uppercase tracking-wide mb-3">핵심 답변</p>
+                <p class="text-slate-200 leading-relaxed mb-3">Grok Media Downloader에서는 <strong class="text-white font-semibold">어느 탭에서든</strong> 확장 프로그램 아이콘을 눌러(grok.com을 열 필요 없음) <strong class="text-white font-semibold">🔑 License</strong> 영역의 <strong class="text-white font-semibold">Enter License Key</strong>에 키를 붙여넣고 <strong class="text-white font-semibold">Activate</strong>를 클릭하세요.</p><p class="text-slate-200 leading-relaxed mb-3">2026년 11월 이후 발급된 <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">GMD-…</code> 키는 <strong class="text-white font-semibold">v2.6.0 이상</strong>이 필요합니다. Grok Media Manager는 전체 탭으로 연 뒤 왼쪽 사이드바 하단의 <strong class="text-white font-semibold">License</strong>에서 입력합니다.</p>
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-4">
+                <a href="/ko/support.html" class="px-8 py-4 bg-emerald-600 hover:bg-emerald-500 text-white rounded-xl font-bold text-lg transition-all flex items-center justify-center gap-2">
+                    <i data-lucide="life-buoy" class="w-5 h-5"></i>
+                    <span>지원팀에 문의</span>
+                </a>
+                <a href="https://chromewebstore.google.com/detail/grok-media-downloader/niebmpjbnghbfnjbbeajlndkjpgpamhi?utm_source=grokmedia_site&amp;utm_medium=website&amp;utm_campaign=activate-pro-license&amp;utm_content=hero&amp;utm_term=ko" target="_blank" rel="noopener" class="px-8 py-4 bg-slate-800 hover:bg-slate-700 text-white rounded-xl font-bold text-lg transition-all flex items-center justify-center gap-2 border border-slate-700">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><line x1="21.17" y1="8" x2="12" y2="8"/><line x1="3.95" y1="6.06" x2="8.54" y2="14"/><line x1="10.88" y1="21.94" x2="15.46" y2="14"/></svg>
+                    <span>Chrome에 추가</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Guide body -->
+    <div class="pb-8">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <section id="gmd-steps" class="mt-16 scroll-mt-24">
+            <h2 class="text-2xl md:text-3xl font-bold text-white mb-5">Grok Media Downloader PRO 활성화 단계</h2>
+            <ol class="space-y-6 mt-6 mb-6">
+                <li class="flex gap-5 items-start">
+                    <div class="w-10 h-10 rounded-full bg-emerald-500/20 border border-emerald-500/40 flex items-center justify-center flex-shrink-0 text-emerald-300 font-bold" aria-hidden="true">1</div>
+                    <div class="min-w-0 flex-1">
+                        <h3 class="text-lg font-bold mb-2 text-white">확장 프로그램 버전 확인(v2.6.0 이상)</h3>
+                        <p class="text-slate-300 leading-relaxed">Stripe 키(<code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">GMD-XXXX-XXXX-XXXX-XXXX</code>)는 <strong class="text-white font-semibold">v2.6.0 이상</strong>에서 인식됩니다. <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">chrome://extensions</code>에서 개발자 모드를 켜고 ‘업데이트’를 누르세요. 기존 36자리 Lemon Squeezy 키도 작동합니다.</p>
+                    </div>
+                </li>
+                <li class="flex gap-5 items-start">
+                    <div class="w-10 h-10 rounded-full bg-emerald-500/20 border border-emerald-500/40 flex items-center justify-center flex-shrink-0 text-emerald-300 font-bold" aria-hidden="true">2</div>
+                    <div class="min-w-0 flex-1">
+                        <h3 class="text-lg font-bold mb-2 text-white">아무 탭에서나 팝업 열기</h3>
+                        <p class="text-slate-300 leading-relaxed">백그라운드에서 인증되므로 grok.com 탭을 열어둘 필요가 없습니다.</p>
+                    </div>
+                </li>
+                <li class="flex gap-5 items-start">
+                    <div class="w-10 h-10 rounded-full bg-emerald-500/20 border border-emerald-500/40 flex items-center justify-center flex-shrink-0 text-emerald-300 font-bold" aria-hidden="true">3</div>
+                    <div class="min-w-0 flex-1">
+                        <h3 class="text-lg font-bold mb-2 text-white">🔑 License에 키 붙여넣기 후 Activate 클릭</h3>
+                        <p class="text-slate-300 leading-relaxed"><strong class="text-white font-semibold">Enter License Key</strong>에 붙여넣고 <strong class="text-white font-semibold">Activate</strong>를 클릭합니다(진행 중 <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">Verifying...</code> 표시).</p>
+                    </div>
+                </li>
+                <li class="flex gap-5 items-start">
+                    <div class="w-10 h-10 rounded-full bg-emerald-500/20 border border-emerald-500/40 flex items-center justify-center flex-shrink-0 text-emerald-300 font-bold" aria-hidden="true">4</div>
+                    <div class="min-w-0 flex-1">
+                        <h3 class="text-lg font-bold mb-2 text-white">PRO 배지 확인</h3>
+                        <p class="text-slate-300 leading-relaxed"><code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">✅ Activated! Thank you for your support</code>와 <strong class="text-white font-semibold">PRO</strong> 배지, <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">Activated · GMD-ABCD-••••-••••-WXYZ · Devices: 1 / 3</code>가 표시됩니다.</p>
+                    </div>
+                </li>
+            </ol>
+            <aside class="mt-6 mb-6 rounded-2xl border border-emerald-500/30 bg-emerald-500/5 p-6">
+                <div class="flex gap-4 items-start">
+                    <i data-lucide="shield-check" class="w-6 h-6 text-emerald-400 flex-shrink-0 mt-0.5"></i>
+                    <div class="min-w-0">
+                        <p class="font-semibold text-white mb-2">한 번 활성화하면 오프라인에서도 유지</p>
+                        <p class="text-slate-300 leading-relaxed">라이선스 서버는 최초 활성화 시 한 번만 통신합니다. 이후 Chrome sync storage에 저장되므로 서버 장애가 나도 이미 활성화된 브라우저의 PRO는 꺼지지 않습니다.</p>
+                    </div>
+                </div>
+            </aside>
+        </section>
+        <section id="error-table" class="mt-16 scroll-mt-24">
+            <h2 class="text-2xl md:text-3xl font-bold text-white mb-5">‘Activation Failed’ 오류 코드 전체 안내(v2.6.0+)</h2>
+            <p class="text-slate-300 leading-relaxed mb-4">모든 오류는 <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">❌ Activation Failed:</code>로 시작합니다(빈칸 제출 시 <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">Please enter License Key</code>).</p>
+            <div class="overflow-x-auto -mx-4 px-4 mb-6">
+                <table class="w-full border-collapse text-sm">
+                    <thead><tr class="border-b border-slate-700"><th class="py-3 px-4 text-left text-white font-bold">팝업 오류 원문</th><th class="py-3 px-4 text-left text-white font-bold">원인 및 해결 방법</th></tr></thead>
+                    <tbody>
+                        <tr class="border-b border-slate-800"><td class="py-3 px-4 text-slate-300 qa-td"><code class="text-xs font-mono text-amber-300">This license key is not valid. Check for typos — keys look like GMD-XXXX-XXXX-XXXX-XXXX or a 36-character LemonSqueezy key.</code></td><td class="py-3 px-4 text-slate-300 qa-td">오타 또는 형식 불일치. 공백 없이 전체 키를 붙여넣으세요. v2.6.0 미만이라면 먼저 업데이트하세요.</td></tr>
+                        <tr class="border-b border-slate-800"><td class="py-3 px-4 text-slate-300 qa-td"><code class="text-xs font-mono text-amber-300">This license key belongs to a different product.</code></td><td class="py-3 px-4 text-slate-300 qa-td">다른 제품(예: Grok Media Manager)의 키를 입력했습니다.</td></tr>
+                        <tr class="border-b border-slate-800"><td class="py-3 px-4 text-slate-300 qa-td"><code class="text-xs font-mono text-amber-300">Device limit reached (n / max). Uninstall the extension on a device you no longer use to free a slot, or contact support.</code></td><td class="py-3 px-4 text-slate-300 qa-td">슬롯이 모두 사용 중입니다. <a class="text-emerald-400 underline hover:text-white" href="/ko/device-limit-reached.html">슬롯 해제 및 초기화 안내</a>를 확인하세요.</td></tr>
+                        <tr class="border-b border-slate-800"><td class="py-3 px-4 text-slate-300 qa-td"><code class="text-xs font-mono text-amber-300">This license key has been disabled (refunded or revoked). Contact support if you think this is a mistake.</code></td><td class="py-3 px-4 text-slate-300 qa-td">환불 또는 취소된 키입니다. 착오라고 생각되면 지원팀에 문의하세요.</td></tr>
+                        <tr class="border-b border-slate-800"><td class="py-3 px-4 text-slate-300 qa-td"><code class="text-xs font-mono text-amber-300">Your payment is still being processed. Try again in a few minutes — the key becomes active as soon as the payment settles.</code></td><td class="py-3 px-4 text-slate-300 qa-td">결제가 정산 중입니다. 몇 분 뒤 다시 Activate를 눌러 주세요.</td></tr>
+                        <tr class="border-b border-slate-800"><td class="py-3 px-4 text-slate-300 qa-td"><code class="text-xs font-mono text-amber-300">Could not reach the license server. Check your connection and try again in a minute.</code></td><td class="py-3 px-4 text-slate-300 qa-td">일시적 네트워크·VPN·방화벽 문제일 수 있습니다. 1분 뒤 다시 시도해 주세요.</td></tr>
+                        <tr class="border-b border-slate-800"><td class="py-3 px-4 text-slate-300 qa-td"><code class="text-xs font-mono text-amber-300">LemonSqueezy did not respond. Try again in a minute.</code></td><td class="py-3 px-4 text-slate-300 qa-td">구형 36자리 키 확인 서버가 일시 응답하지 않습니다. 잠시 후 다시 시도하세요.</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+        <section id="gmm-activation" class="mt-16 scroll-mt-24">
+            <h2 class="text-2xl md:text-3xl font-bold text-white mb-5">Grok Media Manager(GMM) Pro 활성화 방법</h2>
+            <ul class="list-disc pl-5 space-y-2 text-slate-300 leading-relaxed mb-4"><li><strong class="text-white font-semibold">결제 완료 페이지 원클릭 버튼:</strong> 같은 브라우저에 GMM이 설치되어 있으면 <strong class="text-white font-semibold">Activate in Grok Media Manager</strong> 버튼이 나타나 클릭 한 번으로 활성화됩니다.</li><li><strong class="text-white font-semibold">수동 입력:</strong> Manager를 전체 탭으로 열고(툴바 팝업의 <strong class="text-white font-semibold">Enter license key</strong> 버튼으로 바로 이동 가능) 왼쪽 사이드바 하단 <strong class="text-white font-semibold">License</strong> → <strong class="text-white font-semibold">License key...</strong>에 붙여넣고 <strong class="text-white font-semibold">Activate</strong>(또는 Enter)를 누르세요.</li><li><strong class="text-white font-semibold">활성화 완료 화면:</strong> 입력창이 숨겨지고 <strong class="text-white font-semibold">Pro · Lifetime</strong>(월간은 <strong class="text-white font-semibold">Pro · Monthly</strong>) 배지와 구매 이메일, <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">Pro for Grok account …ab12</code>가 표시됩니다.</li><li><strong class="text-white font-semibold">GMM 라이선스 범위:</strong> 키 1개로 <strong class="text-white font-semibold">Grok 계정 1개에 연결되며 컴퓨터 및 Chrome 프로필 수는 무제한</strong>입니다. 다른 Grok 계정으로 옮기려면 라이선스 메일에 회신해 지원팀에 문의하거나 60일간 미사용 시 자동 해제됩니다.</li></ul>
+        </section>
+
+        <section id="faq" class="mt-16 scroll-mt-24">
+            <h2 class="text-2xl md:text-3xl font-bold text-white mb-5">자주 묻는 질문</h2>
+            <div class="space-y-4">
+                <div class="bg-slate-900 rounded-xl border border-slate-800 p-6">
+                    <h3 class="text-lg font-semibold text-white mb-2">PRO 활성화할 때 grok.com 탭을 열어 두어야 하나요?</h3>
+                    <p class="text-slate-400 leading-relaxed">아니요. 어느 탭에서든 팝업의 <strong class="text-white font-semibold">🔑 License</strong>에서 활성화할 수 있습니다.</p>
+                </div>
+                <div class="bg-slate-900 rounded-xl border border-slate-800 p-6">
+                    <h3 class="text-lg font-semibold text-white mb-2">GMD-… 키가 유효하지 않다고 뜨는 이유는?</h3>
+                    <p class="text-slate-400 leading-relaxed">v2.6.0 미만 버전은 <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">GMD-</code> 키를 인식하지 못합니다. <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">chrome://extensions</code>에서 업데이트 후 다시 시도하세요.</p>
+                </div>
+                <div class="bg-slate-900 rounded-xl border border-slate-800 p-6">
+                    <h3 class="text-lg font-semibold text-white mb-2">라이선스 서버 장애 시 PRO가 풀리나요?</h3>
+                    <p class="text-slate-400 leading-relaxed">아니요. 한 번 활성화되면 Chrome sync storage에 저장되어 서버가 일시 중단되어도 유지됩니다.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="related" class="mt-16 scroll-mt-24">
+            <h2 class="text-2xl md:text-3xl font-bold text-white mb-5">관련 가이드</h2>
+            <div class="grid sm:grid-cols-2 gap-4">
+                <a href="/ko/license-key-not-received.html" class="block bg-slate-900 border border-slate-800 rounded-xl p-5 hover:border-emerald-500/50 transition-all">
+                    <span class="block font-semibold text-white mb-1">라이선스 키를 못 받으셨나요?</span>
+                    <span class="block text-sm text-slate-400">결제 화면, 메일 제목 검색 및 재발송 방법.</span>
+                </a>
+                <a href="/ko/device-limit-reached.html" class="block bg-slate-900 border border-slate-800 rounded-xl p-5 hover:border-emerald-500/50 transition-all">
+                    <span class="block font-semibold text-white mb-1">기기 한도 초과 해결</span>
+                    <span class="block text-sm text-slate-400">3개 슬롯 규칙과 무료 초기화.</span>
+                </a>
+                <a href="/manager/ko/guides/media-folder-not-opening/" class="block bg-slate-900 border border-slate-800 rounded-xl p-5 hover:border-emerald-500/50 transition-all">
+                    <span class="block font-semibold text-white mb-1">GMM: 미디어 폴더가 안 열릴 때</span>
+                    <span class="block text-sm text-slate-400">Brave 및 Chrome 폴더 선택 오류 해결.</span>
+                </a>
+                <a href="/ko/support.html" class="block bg-slate-900 border border-slate-800 rounded-xl p-5 hover:border-emerald-500/50 transition-all">
+                    <span class="block font-semibold text-white mb-1">지원팀에 문의</span>
+                    <span class="block text-sm text-slate-400">오류 원문과 확장 프로그램 버전을 보내주세요.</span>
+                </a>
+            </div>
+        </section>
+        </div>
+    </div>
+
+    <!-- CTA Section -->
+    <section class="mt-16 py-24 bg-gradient-to-b from-slate-900 to-slate-950 border-t border-slate-800">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">Grok Media Downloader 사용 중 도움이 필요하신가요?</h2>
+            <p class="text-slate-400 mb-8">Chrome 웹 스토어에서 최신 버전을 확인하거나 지원 양식으로 문의해 주세요.</p>
+            <div class="inline-flex flex-col sm:flex-row gap-4">
+                <a href="https://chromewebstore.google.com/detail/grok-media-downloader/niebmpjbnghbfnjbbeajlndkjpgpamhi?utm_source=grokmedia_site&amp;utm_medium=website&amp;utm_campaign=activate-pro-license&amp;utm_content=bottom_cta&amp;utm_term=ko" target="_blank" rel="noopener" class="px-8 py-4 bg-slate-800 hover:bg-slate-700 text-white rounded-xl font-bold text-lg transition-all flex items-center justify-center gap-2 border border-slate-700">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><line x1="21.17" y1="8" x2="12" y2="8"/><line x1="3.95" y1="6.06" x2="8.54" y2="14"/><line x1="10.88" y1="21.94" x2="15.46" y2="14"/></svg>
+                    <span>Chrome에 추가</span>
+                </a>
+                <a href="/ko/support.html" class="px-8 py-4 bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 text-white rounded-xl font-bold text-lg transition-all flex items-center justify-center gap-2">
+                    <i data-lucide="life-buoy" class="w-5 h-5"></i>
+                    <span>지원팀에 문의</span>
+                </a>
+            </div>
+            <p class="text-slate-500 text-sm mt-6">일회성 결제입니다. 무료 사용자도 업데이트를 받습니다.</p>
+        </div>
+    </section>
+    </main>
+
+    <!-- Footer Placeholder -->
+    <div id="footer-placeholder"><footer class="bg-slate-950 border-t border-slate-900 py-8 text-sm"><div class="max-w-7xl mx-auto px-4 text-center text-slate-500"><a href="/ko/privacy.html" class="hover:text-white">개인정보 처리방침</a> · <a href="/ko/terms.html" class="hover:text-white">이용약관</a> · <a href="/manager/" class="hover:text-white">Grok Media Manager</a> · © 2026 <a href="https://www.kario-studio.com" target="_blank" rel="noopener noreferrer" class="hover:text-white">Kario LLC</a> &middot; <a href="https://github.com/tomsonlee150/GrokMediaDownloader" target="_blank" rel="noopener noreferrer" class="hover:text-white" aria-label="GitHub"><svg class="w-4 h-4 inline-block align-text-bottom" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a> <nav class="mt-3" aria-label="언어"><a href="/activate-pro-license.html" hreflang="en" class="hover:text-white">English</a> · <a href="/zh-TW/activate-pro-license.html" hreflang="zh-TW" class="hover:text-white">繁體中文</a> · <a href="/ja/activate-pro-license.html" hreflang="ja" class="hover:text-white">日本語</a> · <a href="/ko/activate-pro-license.html" hreflang="ko" class="hover:text-white text-slate-300">한국어</a> · <a href="/es/activate-pro-license.html" hreflang="es" class="hover:text-white">Español</a> · <a href="/de/activate-pro-license.html" hreflang="de" class="hover:text-white">Deutsch</a></nav></div></footer></div>
+
+    <!-- Scripts -->
+    <script src="/js/i18n.js?v=20261119"></script>
+    <script src="/js/components.js?v=20261119"></script>
+</body>
+
+</html>

@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script>
+        // GA4: never load or send from local dev/test/Tailnet hosts. Production only.
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        if (location.hostname === 'localhost' || location.hostname === '127.0.0.1' || location.hostname.indexOf('100.') === 0) {
+            window['ga-disable-G-6YPN8563C6'] = true;
+        } else {
+            var gtagScript = document.createElement('script'); gtagScript.async = true;
+            gtagScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-6YPN8563C6';
+            document.head.appendChild(gtagScript);
+        }
+        gtag('js', new Date());
+        gtag('config', 'G-6YPN8563C6');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fix &#x27;Device limit reached&#x27; in Grok Media Downloader — Free an activation slot - GrokMediaDownloader</title>
+    <meta name="description" content="Seeing &#x27;Device limit reached&#x27; after reinstalling Chrome or switching computers? Learn how the 3 activation slots count and how to free or reset a slot for free.">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Kario Studio">
+
+    <!-- Canonical -->
+    <link rel="canonical" href="https://grokmedia.kario-studio.com/device-limit-reached.html">
+
+    <!-- Hreflang -->
+    <link rel="alternate" hreflang="zh-TW" href="https://grokmedia.kario-studio.com/zh-TW/device-limit-reached.html">
+    <link rel="alternate" hreflang="en" href="https://grokmedia.kario-studio.com/device-limit-reached.html">
+    <link rel="alternate" hreflang="ja" href="https://grokmedia.kario-studio.com/ja/device-limit-reached.html">
+    <link rel="alternate" hreflang="ko" href="https://grokmedia.kario-studio.com/ko/device-limit-reached.html">
+    <link rel="alternate" hreflang="es" href="https://grokmedia.kario-studio.com/es/device-limit-reached.html">
+    <link rel="alternate" hreflang="de" href="https://grokmedia.kario-studio.com/de/device-limit-reached.html">
+    <link rel="alternate" hreflang="x-default" href="https://grokmedia.kario-studio.com/device-limit-reached.html">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://grokmedia.kario-studio.com/device-limit-reached.html">
+    <meta property="og:title" content="Grok Media Downloader says &#x27;Device limit reached&#x27;. How do I free an activation slot?">
+    <meta property="og:description" content="Seeing &#x27;Device limit reached&#x27; after reinstalling Chrome or switching computers? Learn how the 3 activation slots count and how to free or reset a slot for free.">
+    <meta property="og:image" content="https://grokmedia.kario-studio.com/assets/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="zh_TW">
+    <meta property="og:locale:alternate" content="ja_JP">
+    <meta property="og:locale:alternate" content="ko_KR">
+    <meta property="og:locale:alternate" content="es_ES">
+    <meta property="og:locale:alternate" content="de_DE">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Grok Media Downloader says &#x27;Device limit reached&#x27;. How do I free an activation slot?">
+    <meta name="twitter:description" content="Seeing &#x27;Device limit reached&#x27; after reinstalling Chrome or switching computers? Learn how the 3 activation slots count and how to free or reset a slot for free.">
+    <meta name="twitter:image" content="https://grokmedia.kario-studio.com/assets/og-image.jpg">
+
+    <!-- Schema.org - Article -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Grok Media Downloader says 'Device limit reached'. How do I free an activation slot?",
+  "description": "Seeing 'Device limit reached' after reinstalling Chrome or switching computers? Learn how the 3 activation slots count and how to free or reset a slot for free.",
+  "inLanguage": "en",
+  "datePublished": "2026-12-13",
+  "dateModified": "2026-12-13",
+  "author": {
+    "@type": "Organization",
+    "name": "Kario Studio",
+    "url": "https://www.kario-studio.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Kario Studio",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://grokmedia.kario-studio.com/assets/icon-512.png"
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://grokmedia.kario-studio.com/device-limit-reached.html"
+  },
+  "image": "https://grokmedia.kario-studio.com/assets/og-image.jpg"
+}
+    </script>
+
+    <!-- Schema.org - BreadcrumbList -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://grokmedia.kario-studio.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Device limit reached",
+      "item": "https://grokmedia.kario-studio.com/device-limit-reached.html"
+    }
+  ]
+}
+    </script>
+
+    <!-- Schema.org - FAQPage -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does reinstalling Grok Media Downloader on the same computer use another slot?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not on v2.6.0+ when you uninstall normally (which frees the old slot) or when Chrome Sync preserves your device ID. However, wiping the OS or deleting a Chrome profile without a normal uninstall leaves the old slot occupied until support resets it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use one PRO key with more than one Grok account?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Grok Media Downloader slots count browsers and profiles, not Grok accounts. (Note: Grok Media Manager uses a different model—one GMM Pro license covers one Grok account on unlimited computers and Chrome profiles.)"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does resetting my activation slots invalidate my license key?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Your existing key stays valid—resetting simply clears old device slots back to 0 so you can activate on your current browser."
+      }
+    }
+  ]
+}
+    </script>
+
+    <!-- PWA -->
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#db2777">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="GrokMedia">
+
+    <!-- Favicon -->
+    <link rel="icon" href="/assets/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+
+    <!-- Preconnect for Performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+
+    <!-- Tailwind CSS -->
+    <link rel="stylesheet" href="/css/styles.css?v=20261119">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&family=Inter:wght@400;600;800&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@1.7.0/dist/umd/lucide.min.js" integrity="sha384-CykfT8/c0napBs4OEPBYSNzMhNhJUvjNEulxWZVAK+p2D3vEfYGg9zyOd8bzqyNO" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    <style>
+        body {
+            font-family: 'Inter', 'Noto Sans TC', 'Noto Sans JP', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .qa-code { white-space: pre-wrap; word-break: break-word; }
+        .qa-td { vertical-align: top; }
+        .hero-glow {
+            background: radial-gradient(circle at center, rgba(16, 185, 129, 0.15) 0%, rgba(0, 0, 0, 0) 70%);
+        }
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #0f172a; }
+        ::-webkit-scrollbar-thumb { background: #334155; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #475569; }
+    </style>
+</head>
+
+<body class="bg-slate-950 text-slate-50 antialiased selection:bg-emerald-500 selection:text-white">
+
+    <!-- Skip Link for Accessibility -->
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:bg-pink-600 focus:text-white focus:px-4 focus:py-2 focus:rounded-lg">Skip to main content</a>
+
+    <!-- Header Placeholder -->
+    <div id="header-placeholder"><nav class="fixed w-full z-50 top-0 left-0 border-b border-slate-800/50 bg-slate-950/80 backdrop-blur-md"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><div class="flex justify-between items-center h-16"><a href="/" class="font-bold text-xl text-white">GrokMedia<span class="text-pink-400">Downloader</span></a><div class="hidden md:flex items-center space-x-6"><a href="/" class="text-sm text-slate-300 hover:text-white">Home</a><a href="/library-download.html" class="text-sm text-pink-400 hover:text-pink-300">Library Download</a><a href="/story-mode.html" class="text-sm text-pink-400 hover:text-pink-300">Story Mode</a><a href="/video-gen-queue.html" class="text-sm text-pink-400 hover:text-pink-300">Video Gen Queue</a><a href="/stream-capture.html" class="text-sm text-pink-400 hover:text-pink-300">Stream Capture</a><a href="/project-download.html" class="text-sm text-pink-400 hover:text-pink-300">Project Download</a><a href="/pricing.html" class="text-sm text-slate-300 hover:text-white">Pricing</a><a href="/faq.html" class="text-sm text-slate-300 hover:text-white">FAQ</a></div></div></div></nav></div>
+
+    <main id="main-content">
+    <!-- Hero -->
+    <section class="relative pt-32 pb-12 lg:pt-40 overflow-hidden">
+        <div class="absolute inset-0 hero-glow"></div>
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <nav aria-label="Breadcrumb" class="text-sm text-slate-500 mb-6">
+                <a href="/" class="hover:text-white">Home</a>
+                <span aria-hidden="true" class="px-2">/</span>
+                <span class="text-slate-300">Device limit reached</span>
+            </nav>
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-300 text-xs font-semibold uppercase tracking-wide mb-6">
+                <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+                <span>Help guide · Updated 13 December 2026</span>
+            </div>
+            <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight mb-6 leading-tight text-white">Grok Media Downloader says &#x27;Device limit reached&#x27;. How do I free an activation slot?</h1>
+            <p class="text-lg text-slate-300 leading-relaxed mb-8">Seeing an activation limit error after moving to a new PC, reinstalling Chrome, or adding another browser does not mean you need a new key. Here is how activation slots are counted in v2.6.0+, how uninstalling frees a slot, and how to get a free reset when an old machine is gone.</p>
+
+            <!-- Short answer -->
+            <div class="rounded-2xl border border-emerald-500/30 bg-emerald-500/5 p-6 md:p-8 mb-8">
+                <p class="text-emerald-300 text-sm font-semibold uppercase tracking-wide mb-3">Short answer</p>
+                <p class="text-slate-200 leading-relaxed mb-3">Each Grok Media Downloader PRO key includes <strong class="text-white font-semibold">3 activation slots</strong> (legacy Lemon Squeezy keys keep their original limit). On v2.6.0 or newer, normally uninstalling the extension from a browser you no longer use automatically frees that slot.</p><p class="text-slate-200 leading-relaxed mb-3">If the old PC is wiped, the browser profile was deleted, or the slot came from v2.5.x or earlier, <a class="text-emerald-400 underline hover:text-white" href="/support.html">contact support</a> and we will reset your slots for free—your existing key stays valid.</p>
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-4">
+                <a href="/support.html" class="px-8 py-4 bg-emerald-600 hover:bg-emerald-500 text-white rounded-xl font-bold text-lg transition-all flex items-center justify-center gap-2">
+                    <i data-lucide="life-buoy" class="w-5 h-5"></i>
+                    <span>Contact Support</span>
+                </a>
+                <a href="https://chromewebstore.google.com/detail/grok-media-downloader/niebmpjbnghbfnjbbeajlndkjpgpamhi?utm_source=grokmedia_site&amp;utm_medium=website&amp;utm_campaign=device-limit-reached&amp;utm_content=hero&amp;utm_term=en" target="_blank" rel="noopener" class="px-8 py-4 bg-slate-800 hover:bg-slate-700 text-white rounded-xl font-bold text-lg transition-all flex items-center justify-center gap-2 border border-slate-700">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><line x1="21.17" y1="8" x2="12" y2="8"/><line x1="3.95" y1="6.06" x2="8.54" y2="14"/><line x1="10.88" y1="21.94" x2="15.46" y2="14"/></svg>
+                    <span>Add to Chrome</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Guide body -->
+    <div class="pb-8">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <section id="what-error-looks-like" class="mt-16 scroll-mt-24">
+            <h2 class="text-2xl md:text-3xl font-bold text-white mb-5">What the error and status look like</h2>
+            <p class="text-slate-300 leading-relaxed mb-4">On version 2.6.0 and newer, hitting the limit displays this message in the popup:</p>
+            <div class="mt-5 mb-5 rounded-xl border border-slate-800 bg-slate-900 p-4 overflow-x-auto">
+                <pre class="text-xs sm:text-sm font-mono text-slate-200 qa-code leading-relaxed">❌ Activation Failed: Device limit reached (n / max). Uninstall the extension on a device you no longer use to free a slot, or contact support.</pre>
+            </div>
+            <p class="text-slate-300 leading-relaxed mb-4">Once activated, the popup status line shows <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">Activated · GMD-ABCD-••••-••••-WXYZ · Devices: 1 / 3</code> (that count is a snapshot from when you activated and does not auto-update later; legacy Lemon Squeezy fallback activations show <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">(? / ?)</code>).</p>
+        </section>
+        <section id="how-slots-count" class="mt-16 scroll-mt-24">
+            <h2 class="text-2xl md:text-3xl font-bold text-white mb-5">How activation slots are counted</h2>
+            <figure class="mt-6 mb-6 rounded-2xl overflow-hidden border border-slate-800 bg-slate-900">
+                <div class="p-4 md:p-6"><svg viewBox="0 0 680 155" class="w-full h-auto" role="img" aria-label="How the 3 activation slots work: synced Chrome profiles share 1 slot, Brave counts as a second slot, another PC counts as a third slot">
+  <rect x="8" y="18" width="204" height="120" rx="14" fill="#0f172a" stroke="#10b981" stroke-width="1.5"/>
+  <text x="110" y="44" text-anchor="middle" fill="#34d399" font-size="12" font-weight="700">Slot 1 / 3</text>
+  <text x="110" y="68" text-anchor="middle" fill="#e2e8f0" font-size="12">Chrome (Sync ON)</text>
+  <text x="110" y="90" text-anchor="middle" fill="#94a3b8" font-size="11">Same Google account</text>
+  <text x="110" y="108" text-anchor="middle" fill="#94a3b8" font-size="11">with Extension Sync ON</text>
+  <text x="110" y="124" text-anchor="middle" fill="#6ee7b7" font-size="10">Profiles share 1 slot</text>
+  <rect x="238" y="18" width="204" height="120" rx="14" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="340" y="44" text-anchor="middle" fill="#38bdf8" font-size="12" font-weight="700">Slot 2 / 3</text>
+  <text x="340" y="68" text-anchor="middle" fill="#e2e8f0" font-size="12">Brave (same PC)</text>
+  <text x="340" y="90" text-anchor="middle" fill="#94a3b8" font-size="11">Separate browser storage</text>
+  <text x="340" y="108" text-anchor="middle" fill="#94a3b8" font-size="11">= separate device ID</text>
+  <text x="340" y="124" text-anchor="middle" fill="#7dd3fc" font-size="10">Counts as its own slot</text>
+  <rect x="468" y="18" width="204" height="120" rx="14" fill="#0f172a" stroke="#f472b6" stroke-width="1.5"/>
+  <text x="570" y="44" text-anchor="middle" fill="#f472b6" font-size="12" font-weight="700">Slot 3 / 3</text>
+  <text x="570" y="68" text-anchor="middle" fill="#e2e8f0" font-size="12">Laptop / 2nd Profile</text>
+  <text x="570" y="90" text-anchor="middle" fill="#94a3b8" font-size="11">Different Google account</text>
+  <text x="570" y="108" text-anchor="middle" fill="#94a3b8" font-size="11">or Sync turned OFF</text>
+  <text x="570" y="124" text-anchor="middle" fill="#f9a8d4" font-size="10">Counts as its own slot</text>
+</svg></div>
+                <figcaption class="px-4 py-2 text-xs text-slate-400 border-t border-slate-800">Slots track browser storage/sync identity—not your Grok account.</figcaption>
+            </figure>
+            <ul class="list-disc pl-5 space-y-2 text-slate-300 leading-relaxed mb-4"><li><strong class="text-white font-semibold">Same Google account with Chrome Extension Sync ON:</strong> Chrome profiles signed into the same Google account with Extension Sync turned on share a single synced device ID and count as <strong class="text-white font-semibold">1 slot</strong>. Usually the second profile becomes PRO automatically once Chrome Sync finishes (note: manually activating the second profile before sync completes generates a new ID and uses a second slot).</li><li><strong class="text-white font-semibold">Different Google accounts or Sync OFF:</strong> each Chrome profile counts as <strong class="text-white font-semibold">1 separate slot</strong>.</li><li><strong class="text-white font-semibold">Multiple browsers on one PC:</strong> Chrome and Brave (or Edge) keep separate browser storage, so they count as <strong class="text-white font-semibold">2 separate slots</strong> even on the same computer.</li><li><strong class="text-white font-semibold">Multiple Grok accounts:</strong> slots are tied to the browser/profile, <strong class="text-white font-semibold">not</strong> to your Grok account—so you can switch Grok accounts in an activated browser without using extra slots.</li></ul>
+        </section>
+        <section id="free-a-slot" class="mt-16 scroll-mt-24">
+            <h2 class="text-2xl md:text-3xl font-bold text-white mb-5">How to free a slot (or get a free reset)</h2>
+            <ol class="space-y-6 mt-6 mb-6">
+                <li class="flex gap-5 items-start">
+                    <div class="w-10 h-10 rounded-full bg-emerald-500/20 border border-emerald-500/40 flex items-center justify-center flex-shrink-0 text-emerald-300 font-bold" aria-hidden="true">1</div>
+                    <div class="min-w-0 flex-1">
+                        <h3 class="text-lg font-bold mb-2 text-white">Uninstall from a browser you no longer use (v2.6.0+)</h3>
+                        <p class="text-slate-300 leading-relaxed">When you activated through the licensing API on v2.6.0 or newer, Chrome registered a one-time uninstall URL (containing only a single-use token, never your key). Normally uninstalling the extension from Chrome opens that URL and frees the slot automatically.</p>
+                    </div>
+                </li>
+                <li class="flex gap-5 items-start">
+                    <div class="w-10 h-10 rounded-full bg-emerald-500/20 border border-emerald-500/40 flex items-center justify-center flex-shrink-0 text-emerald-300 font-bold" aria-hidden="true">2</div>
+                    <div class="min-w-0 flex-1">
+                        <h3 class="text-lg font-bold mb-2 text-white">Request a free slot reset when you can't uninstall cleanly</h3>
+                        <p class="text-slate-300 leading-relaxed">Slots are <strong class="text-white font-semibold">not</strong> freed automatically if you reinstalled your OS, deleted a Chrome profile directly, hit a browser crash, or activated on v2.5.x or older (or through the Lemon Squeezy fallback). Send your purchase email or masked key via the <a class="text-emerald-400 underline hover:text-white" href="/support.html">support form</a> and we will reset the count for free.</p>
+                    </div>
+                </li>
+            </ol>
+            <aside class="mt-6 mb-6 rounded-2xl border border-amber-500/30 bg-amber-500/5 p-6">
+                <div class="flex gap-4 items-start">
+                    <i data-lucide="alert-triangle" class="w-6 h-6 text-amber-400 flex-shrink-0 mt-0.5"></i>
+                    <div class="min-w-0">
+                        <p class="font-semibold text-white mb-2">Avoid repeatedly reinstalling to troubleshoot a bug</p>
+                        <p class="text-slate-300 leading-relaxed">On older versions (v2.5.x and below), every reinstall used up an activation slot. On v2.6.0+, a normal uninstall frees the slot first, but if something looks stuck, contact support instead of reinstalling over and over.</p>
+                    </div>
+                </div>
+            </aside>
+        </section>
+
+        <section id="faq" class="mt-16 scroll-mt-24">
+            <h2 class="text-2xl md:text-3xl font-bold text-white mb-5">Frequently asked questions</h2>
+            <div class="space-y-4">
+                <div class="bg-slate-900 rounded-xl border border-slate-800 p-6">
+                    <h3 class="text-lg font-semibold text-white mb-2">Does reinstalling Grok Media Downloader on the same computer use another slot?</h3>
+                    <p class="text-slate-400 leading-relaxed">Not on v2.6.0+ when you uninstall normally (which frees the old slot) or when Chrome Sync preserves your device ID. However, wiping the OS or deleting a Chrome profile without a normal uninstall leaves the old slot occupied until support resets it.</p>
+                </div>
+                <div class="bg-slate-900 rounded-xl border border-slate-800 p-6">
+                    <h3 class="text-lg font-semibold text-white mb-2">Can I use one PRO key with more than one Grok account?</h3>
+                    <p class="text-slate-400 leading-relaxed">Yes. Grok Media Downloader slots count browsers and profiles, not Grok accounts. (Note: <a class="text-emerald-400 underline hover:text-white" href="/manager/">Grok Media Manager</a> uses a different model—one GMM Pro license covers one Grok account on unlimited computers and Chrome profiles.)</p>
+                </div>
+                <div class="bg-slate-900 rounded-xl border border-slate-800 p-6">
+                    <h3 class="text-lg font-semibold text-white mb-2">Does resetting my activation slots invalidate my license key?</h3>
+                    <p class="text-slate-400 leading-relaxed">No. Your existing key stays valid—resetting simply clears old device slots back to 0 so you can activate on your current browser.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="related" class="mt-16 scroll-mt-24">
+            <h2 class="text-2xl md:text-3xl font-bold text-white mb-5">Related guides</h2>
+            <div class="grid sm:grid-cols-2 gap-4">
+                <a href="/activate-pro-license.html" class="block bg-slate-900 border border-slate-800 rounded-xl p-5 hover:border-emerald-500/50 transition-all">
+                    <span class="block font-semibold text-white mb-1">How to activate PRO &amp; fix activation errors</span>
+                    <span class="block text-sm text-slate-400">Step-by-step activation and every error code explained.</span>
+                </a>
+                <a href="/license-key-not-received.html" class="block bg-slate-900 border border-slate-800 rounded-xl p-5 hover:border-emerald-500/50 transition-all">
+                    <span class="block font-semibold text-white mb-1">Didn&#x27;t receive your license key?</span>
+                    <span class="block text-sm text-slate-400">How to locate your key or ask support to resend it.</span>
+                </a>
+                <a href="/supported-browsers.html" class="block bg-slate-900 border border-slate-800 rounded-xl p-5 hover:border-emerald-500/50 transition-all">
+                    <span class="block font-semibold text-white mb-1">Supported browsers &amp; devices</span>
+                    <span class="block text-sm text-slate-400">Chrome, Brave, Edge, Opera, Firefox, Safari, and mobile.</span>
+                </a>
+                <a href="/support.html" class="block bg-slate-900 border border-slate-800 rounded-xl p-5 hover:border-emerald-500/50 transition-all">
+                    <span class="block font-semibold text-white mb-1">Contact Support</span>
+                    <span class="block text-sm text-slate-400">Request a free device-slot reset.</span>
+                </a>
+            </div>
+        </section>
+        </div>
+    </div>
+
+    <!-- CTA Section -->
+    <section class="mt-16 py-24 bg-gradient-to-b from-slate-900 to-slate-950 border-t border-slate-800">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">Need a hand with Grok Media Downloader?</h2>
+            <p class="text-slate-400 mb-8">Check the latest version on the Chrome Web Store, or send us a message through our support form.</p>
+            <div class="inline-flex flex-col sm:flex-row gap-4">
+                <a href="https://chromewebstore.google.com/detail/grok-media-downloader/niebmpjbnghbfnjbbeajlndkjpgpamhi?utm_source=grokmedia_site&amp;utm_medium=website&amp;utm_campaign=device-limit-reached&amp;utm_content=bottom_cta&amp;utm_term=en" target="_blank" rel="noopener" class="px-8 py-4 bg-slate-800 hover:bg-slate-700 text-white rounded-xl font-bold text-lg transition-all flex items-center justify-center gap-2 border border-slate-700">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><line x1="21.17" y1="8" x2="12" y2="8"/><line x1="3.95" y1="6.06" x2="8.54" y2="14"/><line x1="10.88" y1="21.94" x2="15.46" y2="14"/></svg>
+                    <span>Add to Chrome</span>
+                </a>
+                <a href="/support.html" class="px-8 py-4 bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 text-white rounded-xl font-bold text-lg transition-all flex items-center justify-center gap-2">
+                    <i data-lucide="life-buoy" class="w-5 h-5"></i>
+                    <span>Contact Support</span>
+                </a>
+            </div>
+            <p class="text-slate-500 text-sm mt-6">One-time payment. Free users get updates too.</p>
+        </div>
+    </section>
+    </main>
+
+    <!-- Footer Placeholder -->
+    <div id="footer-placeholder"><footer class="bg-slate-950 border-t border-slate-900 py-8 text-sm"><div class="max-w-7xl mx-auto px-4 text-center text-slate-500"><a href="/privacy.html" class="hover:text-white">Privacy Policy</a> · <a href="/terms.html" class="hover:text-white">Terms of Service</a> · <a href="/manager/" class="hover:text-white">Grok Media Manager</a> · © 2026 <a href="https://www.kario-studio.com" target="_blank" rel="noopener noreferrer" class="hover:text-white">Kario LLC</a> &middot; <a href="https://github.com/tomsonlee150/GrokMediaDownloader" target="_blank" rel="noopener noreferrer" class="hover:text-white" aria-label="GitHub"><svg class="w-4 h-4 inline-block align-text-bottom" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a> <nav class="mt-3" aria-label="Languages"><a href="/device-limit-reached.html" hreflang="en" class="hover:text-white text-slate-300">English</a> · <a href="/zh-TW/device-limit-reached.html" hreflang="zh-TW" class="hover:text-white">繁體中文</a> · <a href="/ja/device-limit-reached.html" hreflang="ja" class="hover:text-white">日本語</a> · <a href="/ko/device-limit-reached.html" hreflang="ko" class="hover:text-white">한국어</a> · <a href="/es/device-limit-reached.html" hreflang="es" class="hover:text-white">Español</a> · <a href="/de/device-limit-reached.html" hreflang="de" class="hover:text-white">Deutsch</a></nav></div></footer></div>
+
+    <!-- Scripts -->
+    <script src="/js/i18n.js?v=20261119"></script>
+    <script src="/js/components.js?v=20261119"></script>
+</body>
+
+</html>

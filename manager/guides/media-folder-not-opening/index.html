@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        if (location.hostname === 'localhost' || location.hostname === '127.0.0.1' || location.hostname.indexOf('100.') === 0) {
+            window['ga-disable-G-6YPN8563C6'] = true;
+        } else {
+            var gtagScript = document.createElement('script'); gtagScript.async = true;
+            gtagScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-6YPN8563C6';
+            document.head.appendChild(gtagScript);
+        }
+        gtag('js', new Date());
+        gtag('config', 'G-6YPN8563C6');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grok Media Manager can&#x27;t open or select my media folder — How to fix it — Grok Media Manager</title>
+    <meta name="description" content="Fix media folder picker errors in Grok Media Manager (v1.0.5+): enable File System Access API in Brave, allow browser file editing in Chrome, and understand folder structure.">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Kario Studio">
+
+    <!-- Canonical -->
+    <link rel="canonical" href="https://grokmedia.kario-studio.com/manager/guides/media-folder-not-opening/">
+
+    <!-- Hreflang -->
+    <link rel="alternate" hreflang="en" href="https://grokmedia.kario-studio.com/manager/guides/media-folder-not-opening/">
+    <link rel="alternate" hreflang="zh-TW" href="https://grokmedia.kario-studio.com/manager/zh-TW/guides/media-folder-not-opening/">
+    <link rel="alternate" hreflang="zh-CN" href="https://grokmedia.kario-studio.com/manager/zh-CN/guides/media-folder-not-opening/">
+    <link rel="alternate" hreflang="ja" href="https://grokmedia.kario-studio.com/manager/ja/guides/media-folder-not-opening/">
+    <link rel="alternate" hreflang="ko" href="https://grokmedia.kario-studio.com/manager/ko/guides/media-folder-not-opening/">
+    <link rel="alternate" hreflang="es" href="https://grokmedia.kario-studio.com/manager/es/guides/media-folder-not-opening/">
+    <link rel="alternate" hreflang="de" href="https://grokmedia.kario-studio.com/manager/de/guides/media-folder-not-opening/">
+    <link rel="alternate" hreflang="x-default" href="https://grokmedia.kario-studio.com/manager/guides/media-folder-not-opening/">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://grokmedia.kario-studio.com/manager/guides/media-folder-not-opening/">
+    <meta property="og:title" content="Grok Media Manager can&#x27;t open or select my media folder — How to fix it — Grok Media Manager">
+    <meta property="og:description" content="Fix media folder picker errors in Grok Media Manager (v1.0.5+): enable File System Access API in Brave, allow browser file editing in Chrome, and understand folder structure.">
+    <meta property="og:image" content="https://grokmedia.kario-studio.com/assets/og-manager.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="zh_TW">
+    <meta property="og:locale:alternate" content="zh_CN">
+    <meta property="og:locale:alternate" content="ja_JP">
+    <meta property="og:locale:alternate" content="ko_KR">
+    <meta property="og:locale:alternate" content="es_ES">
+    <meta property="og:locale:alternate" content="de_DE">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Grok Media Manager can&#x27;t open or select my media folder — How to fix it — Grok Media Manager">
+    <meta name="twitter:description" content="Fix media folder picker errors in Grok Media Manager (v1.0.5+): enable File System Access API in Brave, allow browser file editing in Chrome, and understand folder structure.">
+    <meta name="twitter:image" content="https://grokmedia.kario-studio.com/assets/og-manager.jpg">
+
+    <!-- Schema.org -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Grok Media Manager",
+          "item": "https://grokmedia.kario-studio.com/manager/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Grok Media Manager can't open or select my media folder. How do I fix it?",
+          "item": "https://grokmedia.kario-studio.com/manager/guides/media-folder-not-opening/"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Grok Media Manager can't open or select my media folder. How do I fix it?",
+      "description": "Fix media folder picker errors in Grok Media Manager (v1.0.5+): enable File System Access API in Brave, allow browser file editing in Chrome, and understand folder structure.",
+      "image": "https://grokmedia.kario-studio.com/assets/og-manager.jpg",
+      "inLanguage": "en",
+      "datePublished": "2026-12-13",
+      "dateModified": "2026-12-13",
+      "author": {
+        "@type": "Organization",
+        "name": "Kario Studio",
+        "url": "https://www.kario-studio.com"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Kario LLC",
+        "url": "https://www.kario-studio.com"
+      },
+      "mainEntityOfPage": "https://grokmedia.kario-studio.com/manager/guides/media-folder-not-opening/"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why did GMM show '(TypeError)' in Brave?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Brave disables the File System Access API by default. GMM v1.0.4 displayed '(TypeError)'; v1.0.5+ explains how to enable brave://flags/#file-system-access-api and relaunch Brave."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I still download files without selecting a media folder?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The regular Download button works on both Free and Pro without a media folder and saves directly to your browser's default download directory."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will pointing GMM at my Grok Media Downloader folder import those files?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. GMM syncs directly from your Grok account via Sync Full Library and uses its own media-ID filenames inside images/ and videos/."
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <link rel="icon" href="/assets/manager/gmm-favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/manager/gmm-favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/manager/gmm-favicon-16.png">
+    <link rel="apple-touch-icon" href="/assets/manager/gmm-apple-touch-icon.png">
+    <link rel="stylesheet" href="/css/styles.css?v=20261119">
+    <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+
+    <script src="https://unpkg.com/lucide@1.7.0/dist/umd/lucide.min.js" integrity="sha384-CykfT8/c0napBs4OEPBYSNzMhNhJUvjNEulxWZVAK+p2D3vEfYGg9zyOd8bzqyNO" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    <style>
+        :root {
+            --gmm-accent: #F5C542;
+            --gmm-accent-deep: #E8B92F;
+            --gmm-ink: #0b0f1a;
+        }
+        body { font-family: 'Inter', 'Noto Sans TC', 'Noto Sans SC', 'Noto Sans JP', sans-serif; scroll-behavior: smooth; }
+        .accent { color: var(--gmm-accent); }
+        .btn-accent { background: var(--gmm-accent); color: var(--gmm-ink); }
+        .btn-accent:hover { background: var(--gmm-accent-deep); }
+        .ui { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; padding: 1px 6px; border-radius: 4px; background: #1e293b; color: #e2e8f0; white-space: nowrap; }
+        .qa-code { white-space: pre-wrap; word-break: break-word; }
+        .qa-td { vertical-align: top; }
+        .gmm-lang-select { background: #0f172a; color: #e2e8f0; border: 1px solid #334155; border-radius: 8px; padding: 4px 8px; font-size: 13px; }
+    </style>
+</head>
+
+<body class="bg-slate-950 text-slate-50 antialiased selection:bg-yellow-400 selection:text-slate-950">
+
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:bg-yellow-400 focus:text-slate-950 focus:px-4 focus:py-2 focus:rounded-lg">Skip to main content</a>
+
+    <nav class="fixed w-full z-50 top-0 left-0 border-b border-slate-800/50 bg-slate-950/80 backdrop-blur-md" aria-label="Main">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <a href="/manager/" class="flex items-center gap-2">
+                    <span class="w-8 h-8 rounded-lg flex items-center justify-center btn-accent shadow-lg shadow-yellow-500/10"><i data-lucide="layout-grid" class="w-5 h-5"></i></span>
+                    <span class="font-bold text-lg tracking-tight">Grok Media Manager</span>
+                </a>
+                <div class="hidden md:flex items-center gap-5 text-sm font-medium text-slate-300">
+                    <a href="/manager/#features" class="hover:text-white">Features</a>
+                    <a href="/manager/#how" class="hover:text-white">How it works</a>
+                    <a href="/manager/privacy.html" class="hover:text-white">Privacy policy</a>
+                    <a href="/manager/#pricing" class="hover:text-white">Pricing</a>
+                    <a href="/manager/#faq" class="hover:text-white">FAQ</a>
+                    <a href="/support.html?product=gmm" class="hover:text-white">Support</a>
+                    <select class="gmm-lang-select" aria-label="Language" onchange="if(this.value)location.href=this.value"><option value="/manager/guides/media-folder-not-opening/" selected>English</option><option value="/manager/zh-TW/guides/media-folder-not-opening/">繁體中文</option><option value="/manager/zh-CN/guides/media-folder-not-opening/">简体中文</option><option value="/manager/ja/guides/media-folder-not-opening/">日本語</option><option value="/manager/ko/guides/media-folder-not-opening/">한국어</option><option value="/manager/es/guides/media-folder-not-opening/">Español</option><option value="/manager/de/guides/media-folder-not-opening/">Deutsch</option></select>
+                    <a href="/" class="text-slate-500 hover:text-slate-300">Grok Media Downloader</a>
+                </div>
+                <div class="md:hidden flex items-center gap-3">
+                    <select class="gmm-lang-select" aria-label="Language" onchange="if(this.value)location.href=this.value"><option value="/manager/guides/media-folder-not-opening/" selected>English</option><option value="/manager/zh-TW/guides/media-folder-not-opening/">繁體中文</option><option value="/manager/zh-CN/guides/media-folder-not-opening/">简体中文</option><option value="/manager/ja/guides/media-folder-not-opening/">日本語</option><option value="/manager/ko/guides/media-folder-not-opening/">한국어</option><option value="/manager/es/guides/media-folder-not-opening/">Español</option><option value="/manager/de/guides/media-folder-not-opening/">Deutsch</option></select>
+                    <a href="/manager/" class="text-sm font-semibold accent">Overview</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main id="main-content" class="pt-28 pb-24">
+        <article class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <nav aria-label="Breadcrumb" class="text-sm text-slate-400 mb-6">
+                <a href="/manager/" class="hover:text-white">Grok Media Manager</a>
+                <span class="px-2 text-slate-600">/</span>
+                <span class="text-slate-300">Guide</span>
+            </nav>
+
+            <header class="mb-10">
+                <h1 class="text-3xl md:text-4xl font-extrabold tracking-tight leading-tight text-white mb-5">Grok Media Manager can&#x27;t open or select my media folder. How do I fix it?</h1>
+                <p class="text-lg text-slate-300 leading-relaxed mb-6">Choosing a local media folder lets Grok Media Manager Pro save images, videos, thumbnails, and JSON backups straight to disk. If the folder picker fails to open—or shows an error in Brave or Chrome—here is how to fix it in under a minute.</p>
+                <div class="rounded-2xl border border-amber-500/30 bg-amber-500/5 p-6">
+                    <p class="text-amber-300 text-xs font-semibold uppercase tracking-wide mb-3">Short answer</p>
+                    <p class="text-slate-200 leading-relaxed mb-3"><strong class="text-white font-semibold">On Brave:</strong> Brave disables the browser’s folder-picker API by default. Open <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">brave://flags/#file-system-access-api</code>, set <strong class="text-white font-semibold">File System Access API</strong> to <strong class="text-white font-semibold">Enabled</strong>, relaunch Brave, and select your folder again.</p><p class="text-slate-200 leading-relaxed mb-3"><strong class="text-white font-semibold">On Chrome:</strong> make sure you are running <strong class="text-white font-semibold">GMM v1.0.5 or newer</strong>, pick the folder inside the Manager tab (not the toolbar popup), create a fresh folder (for example inside Documents), and allow the browser’s file-editing prompt.</p>
+                </div>
+            </header>
+
+            <div class="space-y-8 text-slate-300 leading-relaxed">
+                <section id="brave-fix" class="scroll-mt-24">
+                    <h2 class="text-xl md:text-2xl font-bold text-white mb-4">1. Fix on Brave (File System Access API flag)</h2>
+            <p class="text-slate-300 leading-relaxed mb-4">On GMM v1.0.5 and newer, Brave displays this message when the folder-picker API is turned off (v1.0.4 showed <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">The folder couldn’t be opened (TypeError)</code>):</p>
+            <div class="mt-5 mb-5 rounded-xl border border-slate-800 bg-slate-900 p-4 overflow-x-auto">
+                <pre class="text-xs sm:text-sm font-mono text-slate-200 qa-code leading-relaxed">This browser has turned off choosing a folder, which Save to Local and backups need. In Brave: open brave://flags/#file-system-access-api, set “File System Access API” to Enabled, then relaunch Brave.</pre>
+            </div>
+            <ol class="space-y-6 mt-6 mb-6">
+                <li class="flex gap-5 items-start">
+                    <div class="w-10 h-10 rounded-full bg-emerald-500/20 border border-emerald-500/40 flex items-center justify-center flex-shrink-0 text-emerald-300 font-bold" aria-hidden="true">1</div>
+                    <div class="min-w-0 flex-1">
+                        <h3 class="text-lg font-bold mb-2 text-white">Open brave://flags/#file-system-access-api</h3>
+                        <p class="text-slate-300 leading-relaxed">Paste that address into Brave’s address bar and press Enter.</p>
+                    </div>
+                </li>
+                <li class="flex gap-5 items-start">
+                    <div class="w-10 h-10 rounded-full bg-emerald-500/20 border border-emerald-500/40 flex items-center justify-center flex-shrink-0 text-emerald-300 font-bold" aria-hidden="true">2</div>
+                    <div class="min-w-0 flex-1">
+                        <h3 class="text-lg font-bold mb-2 text-white">Set File System Access API to Enabled</h3>
+                        <p class="text-slate-300 leading-relaxed">Switch the dropdown from Default to Enabled.</p>
+                    </div>
+                </li>
+                <li class="flex gap-5 items-start">
+                    <div class="w-10 h-10 rounded-full bg-emerald-500/20 border border-emerald-500/40 flex items-center justify-center flex-shrink-0 text-emerald-300 font-bold" aria-hidden="true">3</div>
+                    <div class="min-w-0 flex-1">
+                        <h3 class="text-lg font-bold mb-2 text-white">Relaunch Brave and click Select Folder again</h3>
+                        <p class="text-slate-300 leading-relaxed">Restart Brave completely so the flag takes effect, then pick your media folder in Grok Media Manager.</p>
+                    </div>
+                </li>
+            </ol>
+                </section>
+                <section id="chrome-errors" class="scroll-mt-24">
+                    <h2 class="text-xl md:text-2xl font-bold text-white mb-4">2. Fix on Chrome (every v1.0.5+ folder error explained)</h2>
+            <p class="text-slate-300 leading-relaxed mb-4">Choosing a media folder (Save to Local and Backup &amp; Restore) is a <strong class="text-white font-semibold">Pro</strong> feature accessed from the Manager tab (the media folder banner, detail panel, multi-select bar, Save All, or Backup &amp; Restore) or the side panel’s Save All. Update to <strong class="text-white font-semibold">GMM v1.0.5 or newer</strong> (v1.0.3 fixed an older timing issue where the picker could fail right after activating Pro).</p>
+            <div class="overflow-x-auto -mx-4 px-4 mb-6">
+                <table class="w-full border-collapse text-sm">
+                    <thead><tr class="border-b border-slate-700"><th class="py-3 px-4 text-left text-white font-bold">Error message in GMM v1.0.5+</th><th class="py-3 px-4 text-left text-white font-bold">How to fix it</th></tr></thead>
+                    <tbody>
+                        <tr class="border-b border-slate-800"><td class="py-3 px-4 text-slate-300 qa-td"><code class="text-xs font-mono text-amber-300">The browser didn’t allow access to that folder. Choose it again and allow file editing when the browser asks; if it doesn’t ask, check that file editing isn’t blocked in the browser’s site settings.</code></td><td class="py-3 px-4 text-slate-300 qa-td">Click the folder button again and approve the browser’s “view and edit files” prompt. If no prompt appears, check the extension’s site settings in Chrome to make sure file editing isn’t blocked.</td></tr>
+                        <tr class="border-b border-slate-800"><td class="py-3 px-4 text-slate-300 qa-td"><code class="text-xs font-mono text-amber-300">The folder picker didn’t open: the browser opens it only right after a click. Click the button again.</code></td><td class="py-3 px-4 text-slate-300 qa-td">Browsers only allow opening a folder picker directly after a user click. Simply click the button once more.</td></tr>
+                        <tr class="border-b border-slate-800"><td class="py-3 px-4 text-slate-300 qa-td"><code class="text-xs font-mono text-amber-300">The folder couldn’t be opened (…). Try again, or create a new folder (for example in Documents) and choose that one.</code></td><td class="py-3 px-4 text-slate-300 qa-td">Chrome blocks access to certain protected system folders. Create a dedicated new folder (for example <code class="text-xs font-mono">Documents/Grok Media</code>) and pick that folder instead.</td></tr>
+                    </tbody>
+                </table>
+            </div>
+                </section>
+                <section id="folder-structure" class="scroll-mt-24">
+                    <h2 class="text-xl md:text-2xl font-bold text-white mb-4">3. What GMM stores inside your media folder</h2>
+            <p class="text-slate-300 leading-relaxed mb-4">Once connected, Grok Media Manager creates four subfolders inside the folder you chose:</p>
+            <ul class="list-disc pl-5 space-y-2 text-slate-300 leading-relaxed mb-4"><li><code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">images/&lt;mediaID&gt;.&lt;ext&gt;</code> — full-resolution images.</li><li><code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">videos/&lt;mediaID&gt;.mp4</code> — saved videos.</li><li><code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">thumbnails/thumb_&lt;mediaID&gt;.jpg</code> — local gallery thumbnails.</li><li><code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">backups/</code> — daily automatic backups (<code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">auto-YYYY-MM-DD-….json</code>, kept 30 days) and manual backups (<code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">manual-YYYY-MM-DD_HHMMSS-….json</code>, kept permanently).</li></ul>
+                </section>
+                <section id="download-and-gmd" class="scroll-mt-24">
+                    <h2 class="text-xl md:text-2xl font-bold text-white mb-4">4. Normal Download button & files from Grok Media Downloader</h2>
+            <ul class="list-disc pl-5 space-y-2 text-slate-300 leading-relaxed mb-4"><li><strong class="text-white font-semibold">Download works without a media folder (Free &amp; Pro):</strong> the normal <span class="ui">Download</span> button saves straight to your browser’s default download folder—either flat (<code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">&lt;mediaID&gt;.&lt;ext&gt;</code>) or by category (<code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">GrokMedia/&lt;category&gt;/</code>)—even if you never connect a media folder.</li><li><strong class="text-white font-semibold">Files downloaded with Grok Media Downloader won’t auto-link as “Local” in GMM:</strong> GMM builds its gallery from <span class="ui">Sync Full Library</span> (reading your Grok library, not your hard drive) and only recognizes its own filename format. Your works still appear in GMM after syncing; clicking <span class="ui">Save to Local</span> or <span class="ui">Save All</span> saves GMM’s own copy.</li></ul>
+                </section>
+
+                <section id="faq" class="scroll-mt-24">
+                    <h2 class="text-xl md:text-2xl font-bold text-white mb-4">Frequently asked questions</h2>
+                    <div class="space-y-4">
+                    <div class="bg-slate-900 rounded-xl border border-slate-800 p-5">
+                        <h3 class="text-base font-semibold text-white mb-2">Why did GMM show &#x27;(TypeError)&#x27; in Brave?</h3>
+                        <p class="text-slate-400 leading-relaxed text-sm md:text-base">Brave disables the File System Access API by default. GMM v1.0.4 displayed <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">(TypeError)</code>; v1.0.5+ explains how to enable <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">brave://flags/#file-system-access-api</code> and relaunch Brave.</p>
+                    </div>
+                    <div class="bg-slate-900 rounded-xl border border-slate-800 p-5">
+                        <h3 class="text-base font-semibold text-white mb-2">Can I still download files without selecting a media folder?</h3>
+                        <p class="text-slate-400 leading-relaxed text-sm md:text-base">Yes. The regular <span class="ui">Download</span> button works on both Free and Pro without a media folder and saves directly to your browser’s default download directory.</p>
+                    </div>
+                    <div class="bg-slate-900 rounded-xl border border-slate-800 p-5">
+                        <h3 class="text-base font-semibold text-white mb-2">Will pointing GMM at my Grok Media Downloader folder import those files?</h3>
+                        <p class="text-slate-400 leading-relaxed text-sm md:text-base">No. GMM syncs directly from your Grok account via <span class="ui">Sync Full Library</span> and uses its own media-ID filenames inside <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">images/</code> and <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">videos/</code>.</p>
+                    </div>
+                    </div>
+                </section>
+
+                <section class="p-6 rounded-2xl bg-slate-900 border border-slate-800 space-y-4">
+                    <p class="text-slate-300">Save to Local and Backup & Restore are included in Grok Media Manager Pro ($3/month or $40 lifetime, covering one Grok account on unlimited computers and Chrome profiles).</p>
+                    <div class="flex flex-wrap gap-3">
+                        <a href="https://chromewebstore.google.com/detail/grok-media-manager/dkfndiamgeiefohlonpjipakclppgeik?utm_source=grokmedia_guide&amp;utm_medium=website&amp;utm_campaign=manager&amp;utm_content=guide_media_folder&amp;utm_term=en" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl font-semibold btn-accent transition-colors">Get Grok Media Manager on Chrome Web Store</a>
+                        <a href="/support.html?product=gmm" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl font-semibold bg-slate-800 hover:bg-slate-700 text-white transition-colors">Contact Support</a>
+                    </div>
+                </section>
+
+                <aside class="pt-6 border-t border-slate-800">
+                    <h2 class="text-lg font-bold text-white mb-4">Related guides</h2>
+                    <div class="grid sm:grid-cols-2 gap-4">
+                        <a href="/manager/guides/find-grok-imagine-prompt/" class="block bg-slate-900 border border-slate-800 rounded-xl p-4 hover:border-amber-500/50 transition-colors"><span class="block font-semibold text-white mb-1">How to find a Grok Imagine prompt you used before</span><span class="block text-sm text-slate-400">Search prompts by keyword and compare variations in Prompt view.</span></a>
+                        <a href="/manager/guides/organize-grok-imagine-images/" class="block bg-slate-900 border border-slate-800 rounded-xl p-4 hover:border-amber-500/50 transition-colors"><span class="block font-semibold text-white mb-1">How to organize your Grok Imagine images</span><span class="block text-sm text-slate-400">Sync tags, rate keepers, and sort into categories.</span></a>
+                        <a href="/supported-browsers.html" class="block bg-slate-900 border border-slate-800 rounded-xl p-4 hover:border-amber-500/50 transition-colors"><span class="block font-semibold text-white mb-1">Supported browsers for GMD &amp; GMM</span><span class="block text-sm text-slate-400">Desktop Chrome, Brave, Edge, Opera, Firefox, Safari, and mobile.</span></a>
+                        <a href="/activate-pro-license.html" class="block bg-slate-900 border border-slate-800 rounded-xl p-4 hover:border-amber-500/50 transition-colors"><span class="block font-semibold text-white mb-1">How to activate Pro in GMD &amp; GMM</span><span class="block text-sm text-slate-400">One-click activation and sidebar License setup.</span></a>
+                    </div>
+                </aside>
+            </div>
+        </article>
+    </main>
+
+    <footer class="bg-slate-950 border-t border-slate-900 py-10 text-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4 text-slate-500">
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+                <p>© 2026 <a href="https://www.kario-studio.com" target="_blank" rel="noopener noreferrer" class="hover:text-white">Kario LLC</a> · Grok Media Manager is not affiliated with xAI or Grok.</p>
+                <nav class="flex flex-wrap gap-x-5 gap-y-2" aria-label="Footer">
+                    <a href="/manager/" class="hover:text-white">Grok Media Manager</a>
+                    <a href="/manager/privacy.html" class="hover:text-white">Privacy policy</a>
+                    <a href="/manager/#pricing" class="hover:text-white">Pricing</a>
+                    <a href="/support.html?product=gmm" class="hover:text-white">Support</a>
+                    <a href="/" class="hover:text-white">Grok Media Downloader</a>
+                </nav>
+            </div>
+            <nav class="text-xs text-slate-500" aria-label="Languages"><a href="/manager/guides/media-folder-not-opening/" hreflang="en" class="hover:text-white text-slate-300">English</a> · <a href="/manager/zh-TW/guides/media-folder-not-opening/" hreflang="zh-TW" class="hover:text-white">繁體中文</a> · <a href="/manager/zh-CN/guides/media-folder-not-opening/" hreflang="zh-CN" class="hover:text-white">简体中文</a> · <a href="/manager/ja/guides/media-folder-not-opening/" hreflang="ja" class="hover:text-white">日本語</a> · <a href="/manager/ko/guides/media-folder-not-opening/" hreflang="ko" class="hover:text-white">한국어</a> · <a href="/manager/es/guides/media-folder-not-opening/" hreflang="es" class="hover:text-white">Español</a> · <a href="/manager/de/guides/media-folder-not-opening/" hreflang="de" class="hover:text-white">Deutsch</a></nav>
+        </div>
+    </footer>
+
+    <script>if (window.lucide) lucide.createIcons();</script>
+</body>
+
+</html>

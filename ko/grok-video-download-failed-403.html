@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script>
+        // GA4: never load or send from local dev/test/Tailnet hosts. Production only.
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        if (location.hostname === 'localhost' || location.hostname === '127.0.0.1' || location.hostname.indexOf('100.') === 0) {
+            window['ga-disable-G-6YPN8563C6'] = true;
+        } else {
+            var gtagScript = document.createElement('script'); gtagScript.async = true;
+            gtagScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-6YPN8563C6';
+            document.head.appendChild(gtagScript);
+        }
+        gtag('js', new Date());
+        gtag('config', 'G-6YPN8563C6');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grok Media Downloader 동영상 다운로드 403 오류 해결 방법 - GrokMediaDownloader</title>
+    <meta name="description" content="동영상 다운로드 중 Fetch failed (403) 오류가 뜨나요? 403 원인, 250개 자동 대기(Rate Limit Cooldown), 중복 없이 이어받기 방법을 안내합니다.">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Kario Studio">
+
+    <!-- Canonical -->
+    <link rel="canonical" href="https://grokmedia.kario-studio.com/ko/grok-video-download-failed-403.html">
+
+    <!-- Hreflang -->
+    <link rel="alternate" hreflang="zh-TW" href="https://grokmedia.kario-studio.com/zh-TW/grok-video-download-failed-403.html">
+    <link rel="alternate" hreflang="en" href="https://grokmedia.kario-studio.com/grok-video-download-failed-403.html">
+    <link rel="alternate" hreflang="ja" href="https://grokmedia.kario-studio.com/ja/grok-video-download-failed-403.html">
+    <link rel="alternate" hreflang="ko" href="https://grokmedia.kario-studio.com/ko/grok-video-download-failed-403.html">
+    <link rel="alternate" hreflang="es" href="https://grokmedia.kario-studio.com/es/grok-video-download-failed-403.html">
+    <link rel="alternate" hreflang="de" href="https://grokmedia.kario-studio.com/de/grok-video-download-failed-403.html">
+    <link rel="alternate" hreflang="x-default" href="https://grokmedia.kario-studio.com/grok-video-download-failed-403.html">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://grokmedia.kario-studio.com/ko/grok-video-download-failed-403.html">
+    <meta property="og:title" content="Grok Media Downloader에서 일부 동영상 다운로드가 403 오류로 실패하는 이유는 무엇인가요?">
+    <meta property="og:description" content="동영상 다운로드 중 Fetch failed (403) 오류가 뜨나요? 403 원인, 250개 자동 대기(Rate Limit Cooldown), 중복 없이 이어받기 방법을 안내합니다.">
+    <meta property="og:image" content="https://grokmedia.kario-studio.com/assets/og-library-download.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:locale" content="ko_KR">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:locale:alternate" content="zh_TW">
+    <meta property="og:locale:alternate" content="ja_JP">
+    <meta property="og:locale:alternate" content="es_ES">
+    <meta property="og:locale:alternate" content="de_DE">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Grok Media Downloader에서 일부 동영상 다운로드가 403 오류로 실패하는 이유는 무엇인가요?">
+    <meta name="twitter:description" content="동영상 다운로드 중 Fetch failed (403) 오류가 뜨나요? 403 원인, 250개 자동 대기(Rate Limit Cooldown), 중복 없이 이어받기 방법을 안내합니다.">
+    <meta name="twitter:image" content="https://grokmedia.kario-studio.com/assets/og-library-download.jpg">
+
+    <!-- Schema.org - Article -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Grok Media Downloader에서 일부 동영상 다운로드가 403 오류로 실패하는 이유는 무엇인가요?",
+  "description": "동영상 다운로드 중 Fetch failed (403) 오류가 뜨나요? 403 원인, 250개 자동 대기(Rate Limit Cooldown), 중복 없이 이어받기 방법을 안내합니다.",
+  "inLanguage": "ko",
+  "datePublished": "2026-12-13",
+  "dateModified": "2026-12-13",
+  "author": {
+    "@type": "Organization",
+    "name": "Kario Studio",
+    "url": "https://www.kario-studio.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Kario Studio",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://grokmedia.kario-studio.com/assets/icon-512.png"
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://grokmedia.kario-studio.com/ko/grok-video-download-failed-403.html"
+  },
+  "image": "https://grokmedia.kario-studio.com/assets/og-library-download.jpg"
+}
+    </script>
+
+    <!-- Schema.org - BreadcrumbList -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "홈",
+      "item": "https://grokmedia.kario-studio.com/ko/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "동영상 다운로드 403 오류",
+      "item": "https://grokmedia.kario-studio.com/ko/grok-video-download-failed-403.html"
+    }
+  ]
+}
+    </script>
+
+    <!-- Schema.org - FAQPage -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "중간에 Stop Download를 누르면 처음부터 다시 받나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "아니요. 이미 저장된 파일은 건너뛰고 실패·미완료 항목만 이어서 다운로드합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "250개에서 멈춘 것은 오류인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "아니요. Rate Limit Cooldown에 따른 3분 자동 대기이며 시간이 지나면 자동으로 재개됩니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "IDM 확장 프로그램이 영향을 주나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네. 일괄 다운로드 중 IDM Integration Module을 비활성화하면 정상 동작합니다."
+      }
+    }
+  ]
+}
+    </script>
+
+    <!-- PWA -->
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#db2777">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="GrokMedia">
+
+    <!-- Favicon -->
+    <link rel="icon" href="/assets/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+
+    <!-- Preconnect for Performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+
+    <!-- Tailwind CSS -->
+    <link rel="stylesheet" href="/css/styles.css?v=20261119">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&family=Inter:wght@400;600;800&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@1.7.0/dist/umd/lucide.min.js" integrity="sha384-CykfT8/c0napBs4OEPBYSNzMhNhJUvjNEulxWZVAK+p2D3vEfYGg9zyOd8bzqyNO" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    <style>
+        body {
+            font-family: 'Inter', 'Noto Sans TC', 'Noto Sans JP', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .qa-code { white-space: pre-wrap; word-break: break-word; }
+        .qa-td { vertical-align: top; }
+        .hero-glow {
+            background: radial-gradient(circle at center, rgba(16, 185, 129, 0.15) 0%, rgba(0, 0, 0, 0) 70%);
+        }
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #0f172a; }
+        ::-webkit-scrollbar-thumb { background: #334155; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #475569; }
+    </style>
+</head>
+
+<body class="bg-slate-950 text-slate-50 antialiased selection:bg-emerald-500 selection:text-white">
+
+    <!-- Skip Link for Accessibility -->
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:bg-pink-600 focus:text-white focus:px-4 focus:py-2 focus:rounded-lg">본문으로 건너뛰기</a>
+
+    <!-- Header Placeholder -->
+    <div id="header-placeholder"><nav class="fixed w-full z-50 top-0 left-0 border-b border-slate-800/50 bg-slate-950/80 backdrop-blur-md"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><div class="flex justify-between items-center h-16"><a href="/ko/" class="font-bold text-xl text-white">GrokMedia<span class="text-pink-400">Downloader</span></a><div class="hidden md:flex items-center space-x-6"><a href="/ko/" class="text-sm text-slate-300 hover:text-white">홈</a><a href="/ko/library-download.html" class="text-sm text-pink-400 hover:text-pink-300">전체 라이브러리</a><a href="/ko/story-mode.html" class="text-sm text-pink-400 hover:text-pink-300">스토리 모드</a><a href="/ko/video-gen-queue.html" class="text-sm text-pink-400 hover:text-pink-300">동영상 생성 대기열</a><a href="/ko/stream-capture.html" class="text-sm text-pink-400 hover:text-pink-300">스트림 캡처</a><a href="/ko/project-download.html" class="text-sm text-pink-400 hover:text-pink-300">프로젝트 다운로드</a><a href="/ko/pricing.html" class="text-sm text-slate-300 hover:text-white">가격</a><a href="/ko/faq.html" class="text-sm text-slate-300 hover:text-white">FAQ</a></div></div></div></nav></div>
+
+    <main id="main-content">
+    <!-- Hero -->
+    <section class="relative pt-32 pb-12 lg:pt-40 overflow-hidden">
+        <div class="absolute inset-0 hero-glow"></div>
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <nav aria-label="Breadcrumb" class="text-sm text-slate-500 mb-6">
+                <a href="/ko/" class="hover:text-white">홈</a>
+                <span aria-hidden="true" class="px-2">/</span>
+                <span class="text-slate-300">동영상 다운로드 403 오류</span>
+            </nav>
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-300 text-xs font-semibold uppercase tracking-wide mb-6">
+                <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+                <span>도움말 가이드 · 2026년 12월 13일 업데이트</span>
+            </div>
+            <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight mb-6 leading-tight text-white">Grok Media Downloader에서 일부 동영상 다운로드가 403 오류로 실패하는 이유는 무엇인가요?</h1>
+            <p class="text-lg text-slate-300 leading-relaxed mb-8">일괄 다운로드 도중 403 오류가 반복되어도 확장 프로그램에 숨겨진 다운로드 제한이 있는 것은 아닙니다. 오류 의미, 중복 없이 재개하는 2단계 방법 및 외부 충돌 해결법을 안내합니다.</p>
+
+            <!-- Short answer -->
+            <div class="rounded-2xl border border-emerald-500/30 bg-emerald-500/5 p-6 md:p-8 mb-8">
+                <p class="text-emerald-300 text-sm font-semibold uppercase tracking-wide mb-3">핵심 답변</p>
+                <p class="text-slate-200 leading-relaxed mb-3">HTTP <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">403</code>은 현재 브라우저 세션 요청을 Grok 미디어 서버가 거부했다는 뜻이며, 주로 <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">grok.com</code> 로그인 만료나 Grok/Cloudflare 재확인 때문에 발생합니다.</p><p class="text-slate-200 leading-relaxed mb-3"><strong class="text-white font-semibold">⏹ Stop Download</strong>를 누른 뒤 <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">grok.com</code>을 새로고침해 동영상이 재생되는지 확인하고 <strong class="text-white font-semibold">2. Start Download</strong>를 다시 누르세요. 이미 저장된 파일은 자동으로 건너뜁니다.</p>
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-4">
+                <a href="https://chromewebstore.google.com/detail/grok-media-downloader/niebmpjbnghbfnjbbeajlndkjpgpamhi?utm_source=grokmedia_site&amp;utm_medium=website&amp;utm_campaign=grok-video-download-failed-403&amp;utm_content=hero&amp;utm_term=ko" target="_blank" rel="noopener" class="px-8 py-4 bg-emerald-600 hover:bg-emerald-500 text-white rounded-xl font-bold text-lg transition-all flex items-center justify-center gap-2">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><line x1="21.17" y1="8" x2="12" y2="8"/><line x1="3.95" y1="6.06" x2="8.54" y2="14"/><line x1="10.88" y1="21.94" x2="15.46" y2="14"/></svg>
+                    <span>Chrome에 추가</span>
+                </a>
+                <a href="/ko/pricing.html" class="px-8 py-4 bg-slate-800 hover:bg-slate-700 text-white rounded-xl font-bold text-lg transition-all flex items-center justify-center gap-2 border border-slate-700">
+                    <i data-lucide="zap" class="w-5 h-5 text-yellow-400"></i>
+                    <span>PRO 요금 보기</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Guide body -->
+    <div class="pb-8">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <section id="what-403-means" class="mt-16 scroll-mt-24">
+            <h2 class="text-2xl md:text-3xl font-bold text-white mb-5">System Log의 403 오류</h2>
+            <p class="text-slate-300 leading-relaxed mb-4">서버가 요청을 거부하면 해당 동영상을 실패로 기록하고 다음 항목으로 넘어갑니다(전체 작업이 자동 중지되지는 않음):</p>
+            <div class="mt-5 mb-5 rounded-xl border border-slate-800 bg-slate-900 p-4 overflow-x-auto">
+                <pre class="text-xs sm:text-sm font-mono text-slate-200 qa-code leading-relaxed">[FAIL] Video download failed - &lt;videoId&gt; - Fetch failed (403): https://assets.grok.com/...</pre>
+            </div>
+            <p class="text-slate-300 leading-relaxed mb-4">정확한 원인은 Grok 서버 응답에 따라 달라지며, 세션 새로고침이 가장 빠른 해결책입니다.</p>
+        </section>
+        <section id="two-step-fix" class="mt-16 scroll-mt-24">
+            <h2 class="text-2xl md:text-3xl font-bold text-white mb-5">2단계 복구 및 재개</h2>
+            <ol class="space-y-6 mt-6 mb-6">
+                <li class="flex gap-5 items-start">
+                    <div class="w-10 h-10 rounded-full bg-emerald-500/20 border border-emerald-500/40 flex items-center justify-center flex-shrink-0 text-emerald-300 font-bold" aria-hidden="true">1</div>
+                    <div class="min-w-0 flex-1">
+                        <h3 class="text-lg font-bold mb-2 text-white">중지 후 grok.com 새로고침</h3>
+                        <p class="text-slate-300 leading-relaxed"><strong class="text-white font-semibold">⏹ Stop Download</strong>를 누르고 <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">grok.com</code> 탭을 새로고침해 로그인 상태와 동영상 재생을 확인합니다.</p>
+                    </div>
+                </li>
+                <li class="flex gap-5 items-start">
+                    <div class="w-10 h-10 rounded-full bg-emerald-500/20 border border-emerald-500/40 flex items-center justify-center flex-shrink-0 text-emerald-300 font-bold" aria-hidden="true">2</div>
+                    <div class="min-w-0 flex-1">
+                        <h3 class="text-lg font-bold mb-2 text-white">2. Start Download 다시 클릭</h3>
+                        <p class="text-slate-300 leading-relaxed">다운로드 기록이 이미 받은 파일을 건너뛰고 실패한 항목만 다시 시도합니다. <strong class="text-white font-semibold">1. Generate List</strong> 재실행은 선택 사항입니다.</p>
+                    </div>
+                </li>
+            </ol>
+        </section>
+        <section id="cooldown-vs-cap" class="mt-16 scroll-mt-24">
+            <h2 class="text-2xl md:text-3xl font-bold text-white mb-5">다운로드 횟수 제한이 있나요? (250개 자동 대기)</h2>
+            <p class="text-slate-300 leading-relaxed mb-4"><strong class="text-white font-semibold">다운로드 수량 제한은 없습니다.</strong> 유일한 내장 대기 기능은 동영상 <strong class="text-white font-semibold">250개 성공마다</strong> 자동 일시 정지(기본 <strong class="text-white font-semibold">3분</strong>)입니다:</p>
+            <div class="mt-5 mb-5 rounded-xl border border-slate-800 bg-slate-900 p-4 overflow-x-auto">
+                <pre class="text-xs sm:text-sm font-mono text-slate-200 qa-code leading-relaxed">⏸️ Paused after N videos. Auto-resuming in …</pre>
+            </div>
+            <p class="text-slate-300 leading-relaxed mb-4"><strong class="text-white font-semibold">⚙️ Settings → 🌐 Common → ⏱️ Rate Limit Cooldown</strong>에서 1~60분으로 조절할 수 있습니다. 수천 개 라이브러리는 PRO 날짜 필터로 나누어 진행하세요.</p>
+        </section>
+        <section id="other-causes" class="mt-16 scroll-mt-24">
+            <h2 class="text-2xl md:text-3xl font-bold text-white mb-5">기타 실패 원인</h2>
+            <ul class="list-disc pl-5 space-y-2 text-slate-300 leading-relaxed mb-4"><li><strong class="text-white font-semibold">IDM 등 다운로드 매니저 확장:</strong> 일괄 다운로드를 가로챌 수 있습니다. 작업 중 <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">chrome://extensions</code>에서 <strong class="text-white font-semibold">IDM Integration Module</strong>을 잠시 꺼 두세요.</li><li><strong class="text-white font-semibold">구버전 확장 프로그램:</strong> v2.6.3 이상으로 업데이트해 주세요.</li></ul>
+        </section>
+
+        <section id="faq" class="mt-16 scroll-mt-24">
+            <h2 class="text-2xl md:text-3xl font-bold text-white mb-5">자주 묻는 질문</h2>
+            <div class="space-y-4">
+                <div class="bg-slate-900 rounded-xl border border-slate-800 p-6">
+                    <h3 class="text-lg font-semibold text-white mb-2">중간에 Stop Download를 누르면 처음부터 다시 받나요?</h3>
+                    <p class="text-slate-400 leading-relaxed">아니요. 이미 저장된 파일은 건너뛰고 실패·미완료 항목만 이어서 다운로드합니다.</p>
+                </div>
+                <div class="bg-slate-900 rounded-xl border border-slate-800 p-6">
+                    <h3 class="text-lg font-semibold text-white mb-2">250개에서 멈춘 것은 오류인가요?</h3>
+                    <p class="text-slate-400 leading-relaxed">아니요. <strong class="text-white font-semibold">⏱️ Rate Limit Cooldown</strong>에 따른 3분 자동 대기이며 시간이 지나면 자동으로 재개됩니다.</p>
+                </div>
+                <div class="bg-slate-900 rounded-xl border border-slate-800 p-6">
+                    <h3 class="text-lg font-semibold text-white mb-2">IDM 확장 프로그램이 영향을 주나요?</h3>
+                    <p class="text-slate-400 leading-relaxed">네. 일괄 다운로드 중 <strong class="text-white font-semibold">IDM Integration Module</strong>을 비활성화하면 정상 동작합니다.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="related" class="mt-16 scroll-mt-24">
+            <h2 class="text-2xl md:text-3xl font-bold text-white mb-5">관련 가이드</h2>
+            <div class="grid sm:grid-cols-2 gap-4">
+                <a href="/ko/large-grok-library.html" class="block bg-slate-900 border border-slate-800 rounded-xl p-5 hover:border-emerald-500/50 transition-all">
+                    <span class="block font-semibold text-white mb-1">대용량 Grok 라이브러리 처리 팁</span>
+                    <span class="block text-sm text-slate-400">날짜별 분할로 안정적으로 다운로드하기.</span>
+                </a>
+                <a href="/ko/where-are-grok-downloads-saved.html" class="block bg-slate-900 border border-slate-800 rounded-xl p-5 hover:border-emerald-500/50 transition-all">
+                    <span class="block font-semibold text-white mb-1">파일 저장 위치 및 외장 드라이브</span>
+                    <span class="block text-sm text-slate-400">폴더 구조와 자동 기록 정리 설정.</span>
+                </a>
+                <a href="/ko/download-grok-videos-hd.html" class="block bg-slate-900 border border-slate-800 rounded-xl p-5 hover:border-emerald-500/50 transition-all">
+                    <span class="block font-semibold text-white mb-1">HD 동영상 다운로드</span>
+                    <span class="block text-sm text-slate-400">720p/1080p 업그레이드 안내.</span>
+                </a>
+                <a href="/ko/grok-favorites-not-loading.html" class="block bg-slate-900 border border-slate-800 rounded-xl p-5 hover:border-emerald-500/50 transition-all">
+                    <span class="block font-semibold text-white mb-1">즐겨찾기가 로드되지 않을 때</span>
+                    <span class="block text-sm text-slate-400">All Generated Media로 전체 백업하기.</span>
+                </a>
+            </div>
+        </section>
+        </div>
+    </div>
+
+    <!-- CTA Section -->
+    <section class="mt-16 py-24 bg-gradient-to-b from-slate-900 to-slate-950 border-t border-slate-800">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">Grok Media Downloader 사용 중 도움이 필요하신가요?</h2>
+            <p class="text-slate-400 mb-8">Chrome 웹 스토어에서 최신 버전을 확인하거나 지원 양식으로 문의해 주세요.</p>
+            <div class="inline-flex flex-col sm:flex-row gap-4">
+                <a href="https://chromewebstore.google.com/detail/grok-media-downloader/niebmpjbnghbfnjbbeajlndkjpgpamhi?utm_source=grokmedia_site&amp;utm_medium=website&amp;utm_campaign=grok-video-download-failed-403&amp;utm_content=bottom_cta&amp;utm_term=ko" target="_blank" rel="noopener" class="px-8 py-4 bg-slate-800 hover:bg-slate-700 text-white rounded-xl font-bold text-lg transition-all flex items-center justify-center gap-2 border border-slate-700">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><line x1="21.17" y1="8" x2="12" y2="8"/><line x1="3.95" y1="6.06" x2="8.54" y2="14"/><line x1="10.88" y1="21.94" x2="15.46" y2="14"/></svg>
+                    <span>Chrome에 추가</span>
+                </a>
+                <a href="/ko/support.html" class="px-8 py-4 bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 text-white rounded-xl font-bold text-lg transition-all flex items-center justify-center gap-2">
+                    <i data-lucide="life-buoy" class="w-5 h-5"></i>
+                    <span>지원팀에 문의</span>
+                </a>
+            </div>
+            <p class="text-slate-500 text-sm mt-6">일회성 결제입니다. 무료 사용자도 업데이트를 받습니다.</p>
+        </div>
+    </section>
+    </main>
+
+    <!-- Footer Placeholder -->
+    <div id="footer-placeholder"><footer class="bg-slate-950 border-t border-slate-900 py-8 text-sm"><div class="max-w-7xl mx-auto px-4 text-center text-slate-500"><a href="/ko/privacy.html" class="hover:text-white">개인정보 처리방침</a> · <a href="/ko/terms.html" class="hover:text-white">이용약관</a> · <a href="/manager/" class="hover:text-white">Grok Media Manager</a> · © 2026 <a href="https://www.kario-studio.com" target="_blank" rel="noopener noreferrer" class="hover:text-white">Kario LLC</a> &middot; <a href="https://github.com/tomsonlee150/GrokMediaDownloader" target="_blank" rel="noopener noreferrer" class="hover:text-white" aria-label="GitHub"><svg class="w-4 h-4 inline-block align-text-bottom" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a> <nav class="mt-3" aria-label="언어"><a href="/grok-video-download-failed-403.html" hreflang="en" class="hover:text-white">English</a> · <a href="/zh-TW/grok-video-download-failed-403.html" hreflang="zh-TW" class="hover:text-white">繁體中文</a> · <a href="/ja/grok-video-download-failed-403.html" hreflang="ja" class="hover:text-white">日本語</a> · <a href="/ko/grok-video-download-failed-403.html" hreflang="ko" class="hover:text-white text-slate-300">한국어</a> · <a href="/es/grok-video-download-failed-403.html" hreflang="es" class="hover:text-white">Español</a> · <a href="/de/grok-video-download-failed-403.html" hreflang="de" class="hover:text-white">Deutsch</a></nav></div></footer></div>
+
+    <!-- Scripts -->
+    <script src="/js/i18n.js?v=20261119"></script>
+    <script src="/js/components.js?v=20261119"></script>
+</body>
+
+</html>

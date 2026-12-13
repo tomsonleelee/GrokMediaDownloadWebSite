@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script>
+        // GA4: never load or send from local dev/test/Tailnet hosts. Production only.
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        if (location.hostname === 'localhost' || location.hostname === '127.0.0.1' || location.hostname.indexOf('100.') === 0) {
+            window['ga-disable-G-6YPN8563C6'] = true;
+        } else {
+            var gtagScript = document.createElement('script'); gtagScript.async = true;
+            gtagScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-6YPN8563C6';
+            document.head.appendChild(gtagScript);
+        }
+        gtag('js', new Date());
+        gtag('config', 'G-6YPN8563C6');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How to bulk delete Grok Imagine images and videos (Delete Old) - GrokMediaDownloader</title>
+    <meta name="description" content="Learn how to bulk delete Grok Imagine media by date range using Delete Old (PRO), back up first, avoid tab interruptions, and understand what is deleted.">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Kario Studio">
+
+    <!-- Canonical -->
+    <link rel="canonical" href="https://grokmedia.kario-studio.com/bulk-delete-grok-imagine.html">
+
+    <!-- Hreflang -->
+    <link rel="alternate" hreflang="zh-TW" href="https://grokmedia.kario-studio.com/zh-TW/bulk-delete-grok-imagine.html">
+    <link rel="alternate" hreflang="en" href="https://grokmedia.kario-studio.com/bulk-delete-grok-imagine.html">
+    <link rel="alternate" hreflang="ja" href="https://grokmedia.kario-studio.com/ja/bulk-delete-grok-imagine.html">
+    <link rel="alternate" hreflang="ko" href="https://grokmedia.kario-studio.com/ko/bulk-delete-grok-imagine.html">
+    <link rel="alternate" hreflang="es" href="https://grokmedia.kario-studio.com/es/bulk-delete-grok-imagine.html">
+    <link rel="alternate" hreflang="de" href="https://grokmedia.kario-studio.com/de/bulk-delete-grok-imagine.html">
+    <link rel="alternate" hreflang="x-default" href="https://grokmedia.kario-studio.com/bulk-delete-grok-imagine.html">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://grokmedia.kario-studio.com/bulk-delete-grok-imagine.html">
+    <meta property="og:title" content="How do I bulk delete my Grok Imagine images and videos?">
+    <meta property="og:description" content="Learn how to bulk delete Grok Imagine media by date range using Delete Old (PRO), back up first, avoid tab interruptions, and understand what is deleted.">
+    <meta property="og:image" content="https://grokmedia.kario-studio.com/assets/og-library-download.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="zh_TW">
+    <meta property="og:locale:alternate" content="ja_JP">
+    <meta property="og:locale:alternate" content="ko_KR">
+    <meta property="og:locale:alternate" content="es_ES">
+    <meta property="og:locale:alternate" content="de_DE">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="How do I bulk delete my Grok Imagine images and videos?">
+    <meta name="twitter:description" content="Learn how to bulk delete Grok Imagine media by date range using Delete Old (PRO), back up first, avoid tab interruptions, and understand what is deleted.">
+    <meta name="twitter:image" content="https://grokmedia.kario-studio.com/assets/og-library-download.jpg">
+
+    <!-- Schema.org - Article -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How do I bulk delete my Grok Imagine images and videos?",
+  "description": "Learn how to bulk delete Grok Imagine media by date range using Delete Old (PRO), back up first, avoid tab interruptions, and understand what is deleted.",
+  "inLanguage": "en",
+  "datePublished": "2026-12-13",
+  "dateModified": "2026-12-13",
+  "author": {
+    "@type": "Organization",
+    "name": "Kario Studio",
+    "url": "https://www.kario-studio.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Kario Studio",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://grokmedia.kario-studio.com/assets/icon-512.png"
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://grokmedia.kario-studio.com/bulk-delete-grok-imagine.html"
+  },
+  "image": "https://grokmedia.kario-studio.com/assets/og-library-download.jpg"
+}
+    </script>
+
+    <!-- Schema.org - BreadcrumbList -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://grokmedia.kario-studio.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Bulk delete Grok Imagine media",
+      "item": "https://grokmedia.kario-studio.com/bulk-delete-grok-imagine.html"
+    }
+  ]
+}
+    </script>
+
+    <!-- Schema.org - FAQPage -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Why did 'Remove Old' find nothing in my library?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Versions before 2.6.0 used the legacy Favorites endpoint, which stopped receiving new generations in July 2026. Update to v2.6.3 or newer and use Delete Old under Bulk Delete."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I undo Delete Old?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Deletion is permanent and removes the items and their posts from your Grok library. Always back up first with Generate List and Start Download."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Delete Old delete images I uploaded to Grok?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Delete Old only targets Grok-generated media in the chosen date range and leaves user-uploaded files untouched."
+      }
+    }
+  ]
+}
+    </script>
+
+    <!-- PWA -->
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#db2777">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="GrokMedia">
+
+    <!-- Favicon -->
+    <link rel="icon" href="/assets/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+
+    <!-- Preconnect for Performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+
+    <!-- Tailwind CSS -->
+    <link rel="stylesheet" href="/css/styles.css?v=20261119">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&family=Inter:wght@400;600;800&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@1.7.0/dist/umd/lucide.min.js" integrity="sha384-CykfT8/c0napBs4OEPBYSNzMhNhJUvjNEulxWZVAK+p2D3vEfYGg9zyOd8bzqyNO" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    <style>
+        body {
+            font-family: 'Inter', 'Noto Sans TC', 'Noto Sans JP', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .qa-code { white-space: pre-wrap; word-break: break-word; }
+        .qa-td { vertical-align: top; }
+        .hero-glow {
+            background: radial-gradient(circle at center, rgba(16, 185, 129, 0.15) 0%, rgba(0, 0, 0, 0) 70%);
+        }
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #0f172a; }
+        ::-webkit-scrollbar-thumb { background: #334155; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #475569; }
+    </style>
+</head>
+
+<body class="bg-slate-950 text-slate-50 antialiased selection:bg-emerald-500 selection:text-white">
+
+    <!-- Skip Link for Accessibility -->
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:bg-pink-600 focus:text-white focus:px-4 focus:py-2 focus:rounded-lg">Skip to main content</a>
+
+    <!-- Header Placeholder -->
+    <div id="header-placeholder"><nav class="fixed w-full z-50 top-0 left-0 border-b border-slate-800/50 bg-slate-950/80 backdrop-blur-md"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><div class="flex justify-between items-center h-16"><a href="/" class="font-bold text-xl text-white">GrokMedia<span class="text-pink-400">Downloader</span></a><div class="hidden md:flex items-center space-x-6"><a href="/" class="text-sm text-slate-300 hover:text-white">Home</a><a href="/library-download.html" class="text-sm text-pink-400 hover:text-pink-300">Library Download</a><a href="/story-mode.html" class="text-sm text-pink-400 hover:text-pink-300">Story Mode</a><a href="/video-gen-queue.html" class="text-sm text-pink-400 hover:text-pink-300">Video Gen Queue</a><a href="/stream-capture.html" class="text-sm text-pink-400 hover:text-pink-300">Stream Capture</a><a href="/project-download.html" class="text-sm text-pink-400 hover:text-pink-300">Project Download</a><a href="/pricing.html" class="text-sm text-slate-300 hover:text-white">Pricing</a><a href="/faq.html" class="text-sm text-slate-300 hover:text-white">FAQ</a></div></div></div></nav></div>
+
+    <main id="main-content">
+    <!-- Hero -->
+    <section class="relative pt-32 pb-12 lg:pt-40 overflow-hidden">
+        <div class="absolute inset-0 hero-glow"></div>
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <nav aria-label="Breadcrumb" class="text-sm text-slate-500 mb-6">
+                <a href="/" class="hover:text-white">Home</a>
+                <span aria-hidden="true" class="px-2">/</span>
+                <span class="text-slate-300">Bulk delete Grok Imagine media</span>
+            </nav>
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-300 text-xs font-semibold uppercase tracking-wide mb-6">
+                <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+                <span>Help guide · Updated 13 December 2026</span>
+            </div>
+            <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight mb-6 leading-tight text-white">How do I bulk delete my Grok Imagine images and videos?</h1>
+            <p class="text-lg text-slate-300 leading-relaxed mb-8">Need to clear hundreds of older Grok Imagine images and videos without clicking them one by one? Grok Media Downloader PRO includes Delete Old under Bulk Delete—and since v2.6.0 it works directly on Grok’s new asset library.</p>
+
+            <!-- Short answer -->
+            <div class="rounded-2xl border border-emerald-500/30 bg-emerald-500/5 p-6 md:p-8 mb-8">
+                <p class="text-emerald-300 text-sm font-semibold uppercase tracking-wide mb-3">Short answer</p>
+                <p class="text-slate-200 leading-relaxed mb-3">Open any <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">grok.com</code> page (v2.6.3 or newer), click the extension icon, scroll to <strong class="text-white font-semibold">⚠️ Bulk Delete</strong> (PRO), pick a date range, and click <strong class="text-white font-semibold">🗑️ Delete Old</strong>.</p><p class="text-slate-200 leading-relaxed mb-3">It scans first and shows the exact item count before deleting anything. <strong class="text-white font-semibold">Deletion is permanent and cannot be undone</strong>, so always back up with <strong class="text-white font-semibold">1. Generate List → 2. Start Download</strong> first, and keep the <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">grok.com</code> tab open while deletion runs.</p>
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-4">
+                <a href="https://chromewebstore.google.com/detail/grok-media-downloader/niebmpjbnghbfnjbbeajlndkjpgpamhi?utm_source=grokmedia_site&amp;utm_medium=website&amp;utm_campaign=bulk-delete-grok-imagine&amp;utm_content=hero&amp;utm_term=en" target="_blank" rel="noopener" class="px-8 py-4 bg-emerald-600 hover:bg-emerald-500 text-white rounded-xl font-bold text-lg transition-all flex items-center justify-center gap-2">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><line x1="21.17" y1="8" x2="12" y2="8"/><line x1="3.95" y1="6.06" x2="8.54" y2="14"/><line x1="10.88" y1="21.94" x2="15.46" y2="14"/></svg>
+                    <span>Add to Chrome</span>
+                </a>
+                <a href="/pricing.html" class="px-8 py-4 bg-slate-800 hover:bg-slate-700 text-white rounded-xl font-bold text-lg transition-all flex items-center justify-center gap-2 border border-slate-700">
+                    <i data-lucide="zap" class="w-5 h-5 text-yellow-400"></i>
+                    <span>See PRO pricing</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Guide body -->
+    <div class="pb-8">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <section id="how-delete-old-works" class="mt-16 scroll-mt-24">
+            <h2 class="text-2xl md:text-3xl font-bold text-white mb-5">How to use Delete Old step by step (PRO)</h2>
+            <ol class="space-y-6 mt-6 mb-6">
+                <li class="flex gap-5 items-start">
+                    <div class="w-10 h-10 rounded-full bg-emerald-500/20 border border-emerald-500/40 flex items-center justify-center flex-shrink-0 text-emerald-300 font-bold" aria-hidden="true">1</div>
+                    <div class="min-w-0 flex-1">
+                        <h3 class="text-lg font-bold mb-2 text-white">Back up the media you want to keep</h3>
+                        <p class="text-slate-300 leading-relaxed">Run <strong class="text-white font-semibold">1. Generate List → 2. Start Download</strong> first so you have a local copy on disk. Deleted items cannot be recovered.</p>
+                    </div>
+                </li>
+                <li class="flex gap-5 items-start">
+                    <div class="w-10 h-10 rounded-full bg-emerald-500/20 border border-emerald-500/40 flex items-center justify-center flex-shrink-0 text-emerald-300 font-bold" aria-hidden="true">2</div>
+                    <div class="min-w-0 flex-1">
+                        <h3 class="text-lg font-bold mb-2 text-white">Open any grok.com page (v2.6.3 or newer)</h3>
+                        <p class="text-slate-300 leading-relaxed">Since v2.6.3, Delete Old works from any <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">grok.com</code> page (such as <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">grok.com/library</code>) and operates on Grok’s current asset library.</p>
+                    </div>
+                </li>
+                <li class="flex gap-5 items-start">
+                    <div class="w-10 h-10 rounded-full bg-emerald-500/20 border border-emerald-500/40 flex items-center justify-center flex-shrink-0 text-emerald-300 font-bold" aria-hidden="true">3</div>
+                    <div class="min-w-0 flex-1">
+                        <h3 class="text-lg font-bold mb-2 text-white">Choose a date range and click 🗑️ Delete Old</h3>
+                        <p class="text-slate-300 leading-relaxed">Under <strong class="text-white font-semibold">⚠️ Bulk Delete</strong>, set your start and end dates and click <strong class="text-white font-semibold">🗑️ Delete Old</strong>. You can close the popup during the scan without interrupting it—reopening reconnects to the scan, and nothing is deleted until you confirm.</p>
+                    </div>
+                </li>
+                <li class="flex gap-5 items-start">
+                    <div class="w-10 h-10 rounded-full bg-emerald-500/20 border border-emerald-500/40 flex items-center justify-center flex-shrink-0 text-emerald-300 font-bold" aria-hidden="true">4</div>
+                    <div class="min-w-0 flex-1">
+                        <h3 class="text-lg font-bold mb-2 text-white">Review the confirmation dialog and keep the tab open</h3>
+                        <p class="text-slate-300 leading-relaxed">Before deleting anything, Grok Media Downloader asks you to confirm the exact count with this warning:</p>
+                    </div>
+                </li>
+            </ol>
+            <div class="mt-5 mb-5 rounded-xl border border-slate-800 bg-slate-900 p-4 overflow-x-auto">
+                <pre class="text-xs sm:text-sm font-mono text-slate-200 qa-code leading-relaxed">⚠️ Permanently delete N item(s) created in range: Date: FROM ~ TO? They will be removed from your Grok library — posts included. Keep this tab open until it finishes. This cannot be undone!</pre>
+            </div>
+            <aside class="mt-6 mb-6 rounded-2xl border border-amber-500/30 bg-amber-500/5 p-6">
+                <div class="flex gap-4 items-start">
+                    <i data-lucide="alert-triangle" class="w-6 h-6 text-amber-400 flex-shrink-0 mt-0.5"></i>
+                    <div class="min-w-0">
+                        <p class="font-semibold text-white mb-2">Keep the grok.com tab open during deletion</p>
+                        <p class="text-slate-300 leading-relaxed">While the scan phase continues if you close the popup, the deletion phase itself runs inside that active grok.com tab. Closing or reloading that tab interrupts deletion and it does not auto-resume.</p>
+                    </div>
+                </div>
+            </aside>
+        </section>
+        <section id="what-gets-deleted" class="mt-16 scroll-mt-24">
+            <h2 class="text-2xl md:text-3xl font-bold text-white mb-5">What Delete Old removes—and what it does not support</h2>
+            <ul class="list-disc pl-5 space-y-2 text-slate-300 leading-relaxed mb-4"><li><strong class="text-white font-semibold">Grok-generated media only:</strong> Delete Old deletes Grok-generated items (including their posts) created inside your chosen date range. It <strong class="text-white font-semibold">does not touch</strong> files you uploaded yourself.</li><li><strong class="text-white font-semibold">Previously named “Remove Old”:</strong> in versions before v2.6.0, “Remove Old” only scanned Grok’s legacy Favorites list and often found nothing after Grok’s July 2026 backend change. Update to v2.6.3+ if it finds 0 items.</li><li><strong class="text-white font-semibold">Individual items:</strong> the old “Batch Select &amp; Delete” tool was removed in v2.6.0. Delete single items directly inside Grok’s own interface (note: the extension tooltip references Grok’s Saved page Select → Delete, though Grok’s layout varies across accounts).</li><li><strong class="text-white font-semibold">Not supported:</strong> deleting by tag and automatically deleting items right after download are not supported—bulk deletion works by date range only.</li></ul>
+        </section>
+
+        <section id="faq" class="mt-16 scroll-mt-24">
+            <h2 class="text-2xl md:text-3xl font-bold text-white mb-5">Frequently asked questions</h2>
+            <div class="space-y-4">
+                <div class="bg-slate-900 rounded-xl border border-slate-800 p-6">
+                    <h3 class="text-lg font-semibold text-white mb-2">Why did &#x27;Remove Old&#x27; find nothing in my library?</h3>
+                    <p class="text-slate-400 leading-relaxed">Versions before 2.6.0 used the legacy Favorites endpoint, which stopped receiving new generations in July 2026. Update to v2.6.3 or newer and use <strong class="text-white font-semibold">🗑️ Delete Old</strong> under <strong class="text-white font-semibold">⚠️ Bulk Delete</strong>.</p>
+                </div>
+                <div class="bg-slate-900 rounded-xl border border-slate-800 p-6">
+                    <h3 class="text-lg font-semibold text-white mb-2">Can I undo Delete Old?</h3>
+                    <p class="text-slate-400 leading-relaxed">No. Deletion is permanent and removes the items and their posts from your Grok library. Always back up first with <strong class="text-white font-semibold">1. Generate List → 2. Start Download</strong>.</p>
+                </div>
+                <div class="bg-slate-900 rounded-xl border border-slate-800 p-6">
+                    <h3 class="text-lg font-semibold text-white mb-2">Does Delete Old delete images I uploaded to Grok?</h3>
+                    <p class="text-slate-400 leading-relaxed">No. Delete Old only targets Grok-generated media in the chosen date range and leaves user-uploaded files untouched.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="related" class="mt-16 scroll-mt-24">
+            <h2 class="text-2xl md:text-3xl font-bold text-white mb-5">Related guides</h2>
+            <div class="grid sm:grid-cols-2 gap-4">
+                <a href="/library-download.html" class="block bg-slate-900 border border-slate-800 rounded-xl p-5 hover:border-emerald-500/50 transition-all">
+                    <span class="block font-semibold text-white mb-1">Back up your whole Grok library first</span>
+                    <span class="block text-sm text-slate-400">Download every image and video organized by conversation before deleting.</span>
+                </a>
+                <a href="/is-grok-media-downloader-safe.html" class="block bg-slate-900 border border-slate-800 rounded-xl p-5 hover:border-emerald-500/50 transition-all">
+                    <span class="block font-semibold text-white mb-1">Is Grok Media Downloader safe?</span>
+                    <span class="block text-sm text-slate-400">See which features only read your library vs which ones write to Grok.</span>
+                </a>
+                <a href="/large-grok-library.html" class="block bg-slate-900 border border-slate-800 rounded-xl p-5 hover:border-emerald-500/50 transition-all">
+                    <span class="block font-semibold text-white mb-1">Managing very large libraries</span>
+                    <span class="block text-sm text-slate-400">Work in smaller date batches to keep Chrome responsive.</span>
+                </a>
+                <a href="/pricing.html" class="block bg-slate-900 border border-slate-800 rounded-xl p-5 hover:border-emerald-500/50 transition-all">
+                    <span class="block font-semibold text-white mb-1">PRO features &amp; pricing</span>
+                    <span class="block text-sm text-slate-400">Delete Old is included in the $4.99 lifetime PRO license.</span>
+                </a>
+            </div>
+        </section>
+        </div>
+    </div>
+
+    <!-- CTA Section -->
+    <section class="mt-16 py-24 bg-gradient-to-b from-slate-900 to-slate-950 border-t border-slate-800">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">Need a hand with Grok Media Downloader?</h2>
+            <p class="text-slate-400 mb-8">Check the latest version on the Chrome Web Store, or send us a message through our support form.</p>
+            <div class="inline-flex flex-col sm:flex-row gap-4">
+                <a href="https://chromewebstore.google.com/detail/grok-media-downloader/niebmpjbnghbfnjbbeajlndkjpgpamhi?utm_source=grokmedia_site&amp;utm_medium=website&amp;utm_campaign=bulk-delete-grok-imagine&amp;utm_content=bottom_cta&amp;utm_term=en" target="_blank" rel="noopener" class="px-8 py-4 bg-slate-800 hover:bg-slate-700 text-white rounded-xl font-bold text-lg transition-all flex items-center justify-center gap-2 border border-slate-700">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><line x1="21.17" y1="8" x2="12" y2="8"/><line x1="3.95" y1="6.06" x2="8.54" y2="14"/><line x1="10.88" y1="21.94" x2="15.46" y2="14"/></svg>
+                    <span>Add to Chrome</span>
+                </a>
+                <a href="/support.html" class="px-8 py-4 bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 text-white rounded-xl font-bold text-lg transition-all flex items-center justify-center gap-2">
+                    <i data-lucide="life-buoy" class="w-5 h-5"></i>
+                    <span>Contact Support</span>
+                </a>
+            </div>
+            <p class="text-slate-500 text-sm mt-6">One-time payment. Free users get updates too.</p>
+        </div>
+    </section>
+    </main>
+
+    <!-- Footer Placeholder -->
+    <div id="footer-placeholder"><footer class="bg-slate-950 border-t border-slate-900 py-8 text-sm"><div class="max-w-7xl mx-auto px-4 text-center text-slate-500"><a href="/privacy.html" class="hover:text-white">Privacy Policy</a> · <a href="/terms.html" class="hover:text-white">Terms of Service</a> · <a href="/manager/" class="hover:text-white">Grok Media Manager</a> · © 2026 <a href="https://www.kario-studio.com" target="_blank" rel="noopener noreferrer" class="hover:text-white">Kario LLC</a> &middot; <a href="https://github.com/tomsonlee150/GrokMediaDownloader" target="_blank" rel="noopener noreferrer" class="hover:text-white" aria-label="GitHub"><svg class="w-4 h-4 inline-block align-text-bottom" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a> <nav class="mt-3" aria-label="Languages"><a href="/bulk-delete-grok-imagine.html" hreflang="en" class="hover:text-white text-slate-300">English</a> · <a href="/zh-TW/bulk-delete-grok-imagine.html" hreflang="zh-TW" class="hover:text-white">繁體中文</a> · <a href="/ja/bulk-delete-grok-imagine.html" hreflang="ja" class="hover:text-white">日本語</a> · <a href="/ko/bulk-delete-grok-imagine.html" hreflang="ko" class="hover:text-white">한국어</a> · <a href="/es/bulk-delete-grok-imagine.html" hreflang="es" class="hover:text-white">Español</a> · <a href="/de/bulk-delete-grok-imagine.html" hreflang="de" class="hover:text-white">Deutsch</a></nav></div></footer></div>
+
+    <!-- Scripts -->
+    <script src="/js/i18n.js?v=20261119"></script>
+    <script src="/js/components.js?v=20261119"></script>
+</body>
+
+</html>

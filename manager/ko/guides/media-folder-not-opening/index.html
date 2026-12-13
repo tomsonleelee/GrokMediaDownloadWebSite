@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        if (location.hostname === 'localhost' || location.hostname === '127.0.0.1' || location.hostname.indexOf('100.') === 0) {
+            window['ga-disable-G-6YPN8563C6'] = true;
+        } else {
+            var gtagScript = document.createElement('script'); gtagScript.async = true;
+            gtagScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-6YPN8563C6';
+            document.head.appendChild(gtagScript);
+        }
+        gtag('js', new Date());
+        gtag('config', 'G-6YPN8563C6');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grok Media Manager에서 미디어 폴더를 열거나 선택할 수 없을 때 해결 방법 — Grok Media Manager</title>
+    <meta name="description" content="Brave File System Access API 활성화, Chrome 폴더 권한 오류 해결 및 GMM 미디어 폴더 구조를 안내합니다.">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Kario Studio">
+
+    <!-- Canonical -->
+    <link rel="canonical" href="https://grokmedia.kario-studio.com/manager/ko/guides/media-folder-not-opening/">
+
+    <!-- Hreflang -->
+    <link rel="alternate" hreflang="en" href="https://grokmedia.kario-studio.com/manager/guides/media-folder-not-opening/">
+    <link rel="alternate" hreflang="zh-TW" href="https://grokmedia.kario-studio.com/manager/zh-TW/guides/media-folder-not-opening/">
+    <link rel="alternate" hreflang="zh-CN" href="https://grokmedia.kario-studio.com/manager/zh-CN/guides/media-folder-not-opening/">
+    <link rel="alternate" hreflang="ja" href="https://grokmedia.kario-studio.com/manager/ja/guides/media-folder-not-opening/">
+    <link rel="alternate" hreflang="ko" href="https://grokmedia.kario-studio.com/manager/ko/guides/media-folder-not-opening/">
+    <link rel="alternate" hreflang="es" href="https://grokmedia.kario-studio.com/manager/es/guides/media-folder-not-opening/">
+    <link rel="alternate" hreflang="de" href="https://grokmedia.kario-studio.com/manager/de/guides/media-folder-not-opening/">
+    <link rel="alternate" hreflang="x-default" href="https://grokmedia.kario-studio.com/manager/guides/media-folder-not-opening/">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://grokmedia.kario-studio.com/manager/ko/guides/media-folder-not-opening/">
+    <meta property="og:title" content="Grok Media Manager에서 미디어 폴더를 열거나 선택할 수 없을 때 해결 방법 — Grok Media Manager">
+    <meta property="og:description" content="Brave File System Access API 활성화, Chrome 폴더 권한 오류 해결 및 GMM 미디어 폴더 구조를 안내합니다.">
+    <meta property="og:image" content="https://grokmedia.kario-studio.com/assets/og-manager.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:locale" content="ko_KR">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:locale:alternate" content="zh_TW">
+    <meta property="og:locale:alternate" content="zh_CN">
+    <meta property="og:locale:alternate" content="ja_JP">
+    <meta property="og:locale:alternate" content="es_ES">
+    <meta property="og:locale:alternate" content="de_DE">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Grok Media Manager에서 미디어 폴더를 열거나 선택할 수 없을 때 해결 방법 — Grok Media Manager">
+    <meta name="twitter:description" content="Brave File System Access API 활성화, Chrome 폴더 권한 오류 해결 및 GMM 미디어 폴더 구조를 안내합니다.">
+    <meta name="twitter:image" content="https://grokmedia.kario-studio.com/assets/og-manager.jpg">
+
+    <!-- Schema.org -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Grok Media Manager",
+          "item": "https://grokmedia.kario-studio.com/manager/ko/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Grok Media Manager에서 미디어 폴더를 열거나 선택할 수 없습니다. 어떻게 해결하나요?",
+          "item": "https://grokmedia.kario-studio.com/manager/ko/guides/media-folder-not-opening/"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Grok Media Manager에서 미디어 폴더를 열거나 선택할 수 없습니다. 어떻게 해결하나요?",
+      "description": "Brave File System Access API 활성화, Chrome 폴더 권한 오류 해결 및 GMM 미디어 폴더 구조를 안내합니다.",
+      "image": "https://grokmedia.kario-studio.com/assets/og-manager.jpg",
+      "inLanguage": "ko",
+      "datePublished": "2026-12-13",
+      "dateModified": "2026-12-13",
+      "author": {
+        "@type": "Organization",
+        "name": "Kario Studio",
+        "url": "https://www.kario-studio.com"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Kario LLC",
+        "url": "https://www.kario-studio.com"
+      },
+      "mainEntityOfPage": "https://grokmedia.kario-studio.com/manager/ko/guides/media-folder-not-opening/"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Brave에서 (TypeError)가 뜬 이유는?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Brave가 File System Access API를 기본 비활성화했기 때문입니다. brave://flags/#file-system-access-api를 Enabled로 바꾸고 재시작하세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "미디어 폴더를 설정하지 않아도 다운로드할 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네. 일반 Download 버튼은 무료·Pro 모두 미디어 폴더 없이 작동합니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <link rel="icon" href="/assets/manager/gmm-favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/manager/gmm-favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/manager/gmm-favicon-16.png">
+    <link rel="apple-touch-icon" href="/assets/manager/gmm-apple-touch-icon.png">
+    <link rel="stylesheet" href="/css/styles.css?v=20261119">
+    <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+
+    <script src="https://unpkg.com/lucide@1.7.0/dist/umd/lucide.min.js" integrity="sha384-CykfT8/c0napBs4OEPBYSNzMhNhJUvjNEulxWZVAK+p2D3vEfYGg9zyOd8bzqyNO" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    <style>
+        :root {
+            --gmm-accent: #F5C542;
+            --gmm-accent-deep: #E8B92F;
+            --gmm-ink: #0b0f1a;
+        }
+        body { font-family: 'Inter', 'Noto Sans TC', 'Noto Sans SC', 'Noto Sans JP', sans-serif; scroll-behavior: smooth; }
+        .accent { color: var(--gmm-accent); }
+        .btn-accent { background: var(--gmm-accent); color: var(--gmm-ink); }
+        .btn-accent:hover { background: var(--gmm-accent-deep); }
+        .ui { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; padding: 1px 6px; border-radius: 4px; background: #1e293b; color: #e2e8f0; white-space: nowrap; }
+        .qa-code { white-space: pre-wrap; word-break: break-word; }
+        .qa-td { vertical-align: top; }
+        .gmm-lang-select { background: #0f172a; color: #e2e8f0; border: 1px solid #334155; border-radius: 8px; padding: 4px 8px; font-size: 13px; }
+    </style>
+</head>
+
+<body class="bg-slate-950 text-slate-50 antialiased selection:bg-yellow-400 selection:text-slate-950">
+
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:bg-yellow-400 focus:text-slate-950 focus:px-4 focus:py-2 focus:rounded-lg">본문으로 건너뛰기</a>
+
+    <nav class="fixed w-full z-50 top-0 left-0 border-b border-slate-800/50 bg-slate-950/80 backdrop-blur-md" aria-label="Main">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <a href="/manager/ko/" class="flex items-center gap-2">
+                    <span class="w-8 h-8 rounded-lg flex items-center justify-center btn-accent shadow-lg shadow-yellow-500/10"><i data-lucide="layout-grid" class="w-5 h-5"></i></span>
+                    <span class="font-bold text-lg tracking-tight">Grok Media Manager</span>
+                </a>
+                <div class="hidden md:flex items-center gap-5 text-sm font-medium text-slate-300">
+                    <a href="/manager/ko/#features" class="hover:text-white">기능</a>
+                    <a href="/manager/ko/#how" class="hover:text-white">사용 방법</a>
+                    <a href="/manager/privacy.html" class="hover:text-white">개인정보 처리방침</a>
+                    <a href="/manager/ko/#pricing" class="hover:text-white">요금</a>
+                    <a href="/manager/ko/#faq" class="hover:text-white">자주 묻는 질문</a>
+                    <a href="/ko/support.html?product=gmm" class="hover:text-white">지원</a>
+                    <select class="gmm-lang-select" aria-label="언어" onchange="if(this.value)location.href=this.value"><option value="/manager/guides/media-folder-not-opening/">English</option><option value="/manager/zh-TW/guides/media-folder-not-opening/">繁體中文</option><option value="/manager/zh-CN/guides/media-folder-not-opening/">简体中文</option><option value="/manager/ja/guides/media-folder-not-opening/">日本語</option><option value="/manager/ko/guides/media-folder-not-opening/" selected>한국어</option><option value="/manager/es/guides/media-folder-not-opening/">Español</option><option value="/manager/de/guides/media-folder-not-opening/">Deutsch</option></select>
+                    <a href="/ko/" class="text-slate-500 hover:text-slate-300">Grok Media Downloader</a>
+                </div>
+                <div class="md:hidden flex items-center gap-3">
+                    <select class="gmm-lang-select" aria-label="언어" onchange="if(this.value)location.href=this.value"><option value="/manager/guides/media-folder-not-opening/">English</option><option value="/manager/zh-TW/guides/media-folder-not-opening/">繁體中文</option><option value="/manager/zh-CN/guides/media-folder-not-opening/">简体中文</option><option value="/manager/ja/guides/media-folder-not-opening/">日本語</option><option value="/manager/ko/guides/media-folder-not-opening/" selected>한국어</option><option value="/manager/es/guides/media-folder-not-opening/">Español</option><option value="/manager/de/guides/media-folder-not-opening/">Deutsch</option></select>
+                    <a href="/manager/ko/" class="text-sm font-semibold accent">개요</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main id="main-content" class="pt-28 pb-24">
+        <article class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <nav aria-label="Breadcrumb" class="text-sm text-slate-400 mb-6">
+                <a href="/manager/ko/" class="hover:text-white">Grok Media Manager</a>
+                <span class="px-2 text-slate-600">/</span>
+                <span class="text-slate-300">가이드</span>
+            </nav>
+
+            <header class="mb-10">
+                <h1 class="text-3xl md:text-4xl font-extrabold tracking-tight leading-tight text-white mb-5">Grok Media Manager에서 미디어 폴더를 열거나 선택할 수 없습니다. 어떻게 해결하나요?</h1>
+                <p class="text-lg text-slate-300 leading-relaxed mb-6">로컬 미디어 폴더를 연결하면 Grok Media Manager Pro가 이미지·동영상·썸네일·JSON 백업을 디스크에 직접 저장합니다. Brave나 Chrome에서 폴더 선택이 안 될 때 아래 방법으로 해결하세요.</p>
+                <div class="rounded-2xl border border-amber-500/30 bg-amber-500/5 p-6">
+                    <p class="text-amber-300 text-xs font-semibold uppercase tracking-wide mb-3">핵심 답변</p>
+                    <p class="text-slate-200 leading-relaxed mb-3"><strong class="text-white font-semibold">Brave 브라우저:</strong> Brave는 기본적으로 폴더 선택 API를 끕니다. <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">brave://flags/#file-system-access-api</code>에서 <strong class="text-white font-semibold">File System Access API</strong>를 <strong class="text-white font-semibold">Enabled</strong>로 바꾸고 Brave를 재시작하세요.</p><p class="text-slate-200 leading-relaxed mb-3"><strong class="text-white font-semibold">Chrome 브라우저:</strong> <strong class="text-white font-semibold">GMM v1.0.5 이상</strong>으로 업데이트하고, Manager 전체 탭에서 새 폴더(예: 문서 폴더 안)를 만들어 선택한 뒤 브라우저의 파일 편집 권한을 허용하세요.</p>
+                </div>
+            </header>
+
+            <div class="space-y-8 text-slate-300 leading-relaxed">
+                <section id="brave-fix" class="scroll-mt-24">
+                    <h2 class="text-xl md:text-2xl font-bold text-white mb-4">1. Brave 해결 방법</h2>
+            <div class="mt-5 mb-5 rounded-xl border border-slate-800 bg-slate-900 p-4 overflow-x-auto">
+                <pre class="text-xs sm:text-sm font-mono text-slate-200 qa-code leading-relaxed">This browser has turned off choosing a folder, which Save to Local and backups need. In Brave: open brave://flags/#file-system-access-api, set “File System Access API” to Enabled, then relaunch Brave.</pre>
+            </div>
+            <ol class="space-y-6 mt-6 mb-6">
+                <li class="flex gap-5 items-start">
+                    <div class="w-10 h-10 rounded-full bg-emerald-500/20 border border-emerald-500/40 flex items-center justify-center flex-shrink-0 text-emerald-300 font-bold" aria-hidden="true">1</div>
+                    <div class="min-w-0 flex-1">
+                        <h3 class="text-lg font-bold mb-2 text-white">brave://flags/#file-system-access-api 열기</h3>
+                        <p class="text-slate-300 leading-relaxed">주소창에 입력합니다.</p>
+                    </div>
+                </li>
+                <li class="flex gap-5 items-start">
+                    <div class="w-10 h-10 rounded-full bg-emerald-500/20 border border-emerald-500/40 flex items-center justify-center flex-shrink-0 text-emerald-300 font-bold" aria-hidden="true">2</div>
+                    <div class="min-w-0 flex-1">
+                        <h3 class="text-lg font-bold mb-2 text-white">File System Access API → Enabled</h3>
+                        <p class="text-slate-300 leading-relaxed">옵션을 Enabled로 변경합니다.</p>
+                    </div>
+                </li>
+                <li class="flex gap-5 items-start">
+                    <div class="w-10 h-10 rounded-full bg-emerald-500/20 border border-emerald-500/40 flex items-center justify-center flex-shrink-0 text-emerald-300 font-bold" aria-hidden="true">3</div>
+                    <div class="min-w-0 flex-1">
+                        <h3 class="text-lg font-bold mb-2 text-white">Brave 재시작 후 다시 선택</h3>
+                        <p class="text-slate-300 leading-relaxed">완전히 재시작하면 폴더 선택이 작동합니다.</p>
+                    </div>
+                </li>
+            </ol>
+                </section>
+                <section id="chrome-errors" class="scroll-mt-24">
+                    <h2 class="text-xl md:text-2xl font-bold text-white mb-4">2. Chrome 폴더 오류 해결 (v1.0.5+)</h2>
+            <div class="overflow-x-auto -mx-4 px-4 mb-6">
+                <table class="w-full border-collapse text-sm">
+                    <thead><tr class="border-b border-slate-700"><th class="py-3 px-4 text-left text-white font-bold">GMM v1.0.5+ 오류 메시지</th><th class="py-3 px-4 text-left text-white font-bold">해결 방법</th></tr></thead>
+                    <tbody>
+                        <tr class="border-b border-slate-800"><td class="py-3 px-4 text-slate-300 qa-td"><code class="text-xs font-mono text-amber-300">The browser didn’t allow access to that folder…</code></td><td class="py-3 px-4 text-slate-300 qa-td">다시 선택하고 브라우저의 파일 편집 권한 요청을 허용하세요.</td></tr>
+                        <tr class="border-b border-slate-800"><td class="py-3 px-4 text-slate-300 qa-td"><code class="text-xs font-mono text-amber-300">The folder picker didn’t open…</code></td><td class="py-3 px-4 text-slate-300 qa-td">클릭 직후에만 열리는 브라우저 정책 때문입니다. 버튼을 한 번 더 누르세요.</td></tr>
+                        <tr class="border-b border-slate-800"><td class="py-3 px-4 text-slate-300 qa-td"><code class="text-xs font-mono text-amber-300">The folder couldn’t be opened (…)</code></td><td class="py-3 px-4 text-slate-300 qa-td">보호된 시스템 폴더 대신 문서 폴더 등에 새 폴더를 만들어 선택하세요.</td></tr>
+                    </tbody>
+                </table>
+            </div>
+                </section>
+                <section id="folder-structure" class="scroll-mt-24">
+                    <h2 class="text-xl md:text-2xl font-bold text-white mb-4">3. 폴더 구조, Download 버튼 및 GMD 파일 안내</h2>
+            <ul class="list-disc pl-5 space-y-2 text-slate-300 leading-relaxed mb-4"><li><strong class="text-white font-semibold">하위 폴더:</strong> <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">images/</code>, <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">videos/</code>, <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">thumbnails/</code>, <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">backups/</code>.</li><li><strong class="text-white font-semibold">일반 Download 버튼:</strong> 미디어 폴더 없이도 무료·Pro 모두 브라우저 기본 다운로드 폴더로 저장됩니다.</li><li><strong class="text-white font-semibold">GMD 파일:</strong> GMM 갤러리는 <span class="ui">Sync Full Library</span>로 Grok 계정을 동기화하므로 GMD가 받은 파일은 자동으로 Local에 연결되지 않습니다.</li></ul>
+                </section>
+
+                <section id="faq" class="scroll-mt-24">
+                    <h2 class="text-xl md:text-2xl font-bold text-white mb-4">자주 묻는 질문</h2>
+                    <div class="space-y-4">
+                    <div class="bg-slate-900 rounded-xl border border-slate-800 p-5">
+                        <h3 class="text-base font-semibold text-white mb-2">Brave에서 (TypeError)가 뜬 이유는?</h3>
+                        <p class="text-slate-400 leading-relaxed text-sm md:text-base">Brave가 File System Access API를 기본 비활성화했기 때문입니다. <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">brave://flags/#file-system-access-api</code>를 Enabled로 바꾸고 재시작하세요.</p>
+                    </div>
+                    <div class="bg-slate-900 rounded-xl border border-slate-800 p-5">
+                        <h3 class="text-base font-semibold text-white mb-2">미디어 폴더를 설정하지 않아도 다운로드할 수 있나요?</h3>
+                        <p class="text-slate-400 leading-relaxed text-sm md:text-base">네. 일반 <span class="ui">Download</span> 버튼은 무료·Pro 모두 미디어 폴더 없이 작동합니다.</p>
+                    </div>
+                    </div>
+                </section>
+
+                <section class="p-6 rounded-2xl bg-slate-900 border border-slate-800 space-y-4">
+                    <p class="text-slate-300">Save to Local과 백업은 Grok Media Manager Pro(월 $3 또는 평생 $40, Grok 계정 1개당 컴퓨터·Chrome 프로필 수 무제한)에 포함됩니다.</p>
+                    <div class="flex flex-wrap gap-3">
+                        <a href="https://chromewebstore.google.com/detail/grok-media-manager/dkfndiamgeiefohlonpjipakclppgeik?utm_source=grokmedia_guide&amp;utm_medium=website&amp;utm_campaign=manager&amp;utm_content=guide_media_folder&amp;utm_term=ko" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl font-semibold btn-accent transition-colors">Chrome 웹 스토어에서 설치</a>
+                        <a href="/ko/support.html?product=gmm" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl font-semibold bg-slate-800 hover:bg-slate-700 text-white transition-colors">지원팀에 문의</a>
+                    </div>
+                </section>
+
+                <aside class="pt-6 border-t border-slate-800">
+                    <h2 class="text-lg font-bold text-white mb-4">관련 가이드</h2>
+                    <div class="grid sm:grid-cols-2 gap-4">
+                        <a href="/manager/guides/find-grok-imagine-prompt/" class="block bg-slate-900 border border-slate-800 rounded-xl p-4 hover:border-amber-500/50 transition-colors"><span class="block font-semibold text-white mb-1">How to find a Grok Imagine prompt (EN)</span><span class="block text-sm text-slate-400">이전 프롬프트 키워드 검색 가이드.</span></a>
+                        <a href="/manager/guides/organize-grok-imagine-images/" class="block bg-slate-900 border border-slate-800 rounded-xl p-4 hover:border-amber-500/50 transition-colors"><span class="block font-semibold text-white mb-1">How to organize Grok Imagine images (EN)</span><span class="block text-sm text-slate-400">태그 동기화 및 분류 정리.</span></a>
+                        <a href="/ko/supported-browsers.html" class="block bg-slate-900 border border-slate-800 rounded-xl p-4 hover:border-amber-500/50 transition-colors"><span class="block font-semibold text-white mb-1">지원 브라우저</span><span class="block text-sm text-slate-400">Chrome, Brave, Edge 호환성 안내.</span></a>
+                        <a href="/ko/activate-pro-license.html" class="block bg-slate-900 border border-slate-800 rounded-xl p-4 hover:border-amber-500/50 transition-colors"><span class="block font-semibold text-white mb-1">PRO 활성화 방법</span><span class="block text-sm text-slate-400">GMD·GMM 라이선스 활성화.</span></a>
+                    </div>
+                </aside>
+            </div>
+        </article>
+    </main>
+
+    <footer class="bg-slate-950 border-t border-slate-900 py-10 text-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4 text-slate-500">
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+                <p>© 2026 <a href="https://www.kario-studio.com" target="_blank" rel="noopener noreferrer" class="hover:text-white">Kario LLC</a> · Grok Media Manager는 xAI 또는 Grok과 제휴 관계가 아닙니다.</p>
+                <nav class="flex flex-wrap gap-x-5 gap-y-2" aria-label="Footer">
+                    <a href="/manager/ko/" class="hover:text-white">Grok Media Manager</a>
+                    <a href="/manager/privacy.html" class="hover:text-white">개인정보 처리방침</a>
+                    <a href="/manager/ko/#pricing" class="hover:text-white">요금</a>
+                    <a href="/ko/support.html?product=gmm" class="hover:text-white">지원</a>
+                    <a href="/ko/" class="hover:text-white">Grok Media Downloader</a>
+                </nav>
+            </div>
+            <nav class="text-xs text-slate-500" aria-label="Languages"><a href="/manager/guides/media-folder-not-opening/" hreflang="en" class="hover:text-white">English</a> · <a href="/manager/zh-TW/guides/media-folder-not-opening/" hreflang="zh-TW" class="hover:text-white">繁體中文</a> · <a href="/manager/zh-CN/guides/media-folder-not-opening/" hreflang="zh-CN" class="hover:text-white">简体中文</a> · <a href="/manager/ja/guides/media-folder-not-opening/" hreflang="ja" class="hover:text-white">日本語</a> · <a href="/manager/ko/guides/media-folder-not-opening/" hreflang="ko" class="hover:text-white text-slate-300">한국어</a> · <a href="/manager/es/guides/media-folder-not-opening/" hreflang="es" class="hover:text-white">Español</a> · <a href="/manager/de/guides/media-folder-not-opening/" hreflang="de" class="hover:text-white">Deutsch</a></nav>
+        </div>
+    </footer>
+
+    <script>if (window.lucide) lucide.createIcons();</script>
+</body>
+
+</html>

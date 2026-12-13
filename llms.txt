@@ -29,6 +29,16 @@ Each guide is also available in Traditional Chinese, Japanese, Korean, Spanish a
 - Save Grok Imagine videos with their prompts: https://grokmedia.kario-studio.com/save-grok-imagine-prompts.html — put each prompt in the filename or in a .json file next to the file
 - Download Grok videos in HD: https://grokmedia.kario-studio.com/download-grok-videos-hd.html — check which videos are SD, HD/720p or 1080p, upscale them and download the better version
 - Grok download button missing after update: https://grokmedia.kario-studio.com/grok-download-button-missing.html — fix greyed-out Generate List and Start Download buttons after Grok's November 2026 change
+- License key not received or lost: https://grokmedia.kario-studio.com/license-key-not-received.html — find your Stripe key on the confirmation page, search by localized email subject, or have support resend it
+- Device limit reached: https://grokmedia.kario-studio.com/device-limit-reached.html — how the 3 activation slots count across synced Chrome profiles and browsers, automatic release on uninstall (v2.6.0+), and free resets
+- How to activate PRO & fix activation errors: https://grokmedia.kario-studio.com/activate-pro-license.html — step-by-step activation for GMD and GMM plus every Activation Failed error message explained
+- Grok video download failed (403 errors): https://grokmedia.kario-studio.com/grok-video-download-failed-403.html — why 403 happens, the built-in 250-video cooldown, and how to resume without duplicates
+- Where downloads are saved & external drives: https://grokmedia.kario-studio.com/where-are-grok-downloads-saved.html — grok_downloads folder layout, changing Chrome's download folder, Save-As popups, and Auto-clean
+- How to bulk delete Grok Imagine media (Delete Old): https://grokmedia.kario-studio.com/bulk-delete-grok-imagine.html — delete Grok-generated items by date range with PRO after backing up
+- Is Grok Media Downloader safe?: https://grokmedia.kario-studio.com/is-grok-media-downloader-safe.html — local-only data flow, read-only downloading vs write features, full v2.6.7 manifest permissions, and CWS verification
+- Supported browsers & devices: https://grokmedia.kario-studio.com/supported-browsers.html — Chrome, Brave, Edge, Opera, Firefox, Safari, and mobile compatibility for GMD and GMM
+- Large Grok library performance & freezes: https://grokmedia.kario-studio.com/large-grok-library.html — monthly Date Filter batches, partial scan recovery, and planned cooldown pauses
+- Grok Media Manager: Media folder won't open (7 languages): https://grokmedia.kario-studio.com/manager/guides/media-folder-not-opening/ — enable File System Access API in Brave, fix Chrome folder permission errors, and understand GMM's local folder layout
 
 ## Pages
 - Homepage: https://grokmedia.kario-studio.com/

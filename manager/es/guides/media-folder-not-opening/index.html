@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        if (location.hostname === 'localhost' || location.hostname === '127.0.0.1' || location.hostname.indexOf('100.') === 0) {
+            window['ga-disable-G-6YPN8563C6'] = true;
+        } else {
+            var gtagScript = document.createElement('script'); gtagScript.async = true;
+            gtagScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-6YPN8563C6';
+            document.head.appendChild(gtagScript);
+        }
+        gtag('js', new Date());
+        gtag('config', 'G-6YPN8563C6');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grok Media Manager no puede abrir o elegir mi carpeta multimedia — Solución — Grok Media Manager</title>
+    <meta name="description" content="Soluciona errores al elegir carpeta en Grok Media Manager (v1.0.5+): activa File System Access API en Brave y permisos de edición en Chrome.">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Kario Studio">
+
+    <!-- Canonical -->
+    <link rel="canonical" href="https://grokmedia.kario-studio.com/manager/es/guides/media-folder-not-opening/">
+
+    <!-- Hreflang -->
+    <link rel="alternate" hreflang="en" href="https://grokmedia.kario-studio.com/manager/guides/media-folder-not-opening/">
+    <link rel="alternate" hreflang="zh-TW" href="https://grokmedia.kario-studio.com/manager/zh-TW/guides/media-folder-not-opening/">
+    <link rel="alternate" hreflang="zh-CN" href="https://grokmedia.kario-studio.com/manager/zh-CN/guides/media-folder-not-opening/">
+    <link rel="alternate" hreflang="ja" href="https://grokmedia.kario-studio.com/manager/ja/guides/media-folder-not-opening/">
+    <link rel="alternate" hreflang="ko" href="https://grokmedia.kario-studio.com/manager/ko/guides/media-folder-not-opening/">
+    <link rel="alternate" hreflang="es" href="https://grokmedia.kario-studio.com/manager/es/guides/media-folder-not-opening/">
+    <link rel="alternate" hreflang="de" href="https://grokmedia.kario-studio.com/manager/de/guides/media-folder-not-opening/">
+    <link rel="alternate" hreflang="x-default" href="https://grokmedia.kario-studio.com/manager/guides/media-folder-not-opening/">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://grokmedia.kario-studio.com/manager/es/guides/media-folder-not-opening/">
+    <meta property="og:title" content="Grok Media Manager no puede abrir o elegir mi carpeta multimedia — Solución — Grok Media Manager">
+    <meta property="og:description" content="Soluciona errores al elegir carpeta en Grok Media Manager (v1.0.5+): activa File System Access API en Brave y permisos de edición en Chrome.">
+    <meta property="og:image" content="https://grokmedia.kario-studio.com/assets/og-manager.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:locale:alternate" content="zh_TW">
+    <meta property="og:locale:alternate" content="zh_CN">
+    <meta property="og:locale:alternate" content="ja_JP">
+    <meta property="og:locale:alternate" content="ko_KR">
+    <meta property="og:locale:alternate" content="de_DE">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Grok Media Manager no puede abrir o elegir mi carpeta multimedia — Solución — Grok Media Manager">
+    <meta name="twitter:description" content="Soluciona errores al elegir carpeta en Grok Media Manager (v1.0.5+): activa File System Access API en Brave y permisos de edición en Chrome.">
+    <meta name="twitter:image" content="https://grokmedia.kario-studio.com/assets/og-manager.jpg">
+
+    <!-- Schema.org -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Grok Media Manager",
+          "item": "https://grokmedia.kario-studio.com/manager/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Grok Media Manager no puede abrir o seleccionar mi carpeta multimedia. ¿Cómo lo soluciono?",
+          "item": "https://grokmedia.kario-studio.com/manager/es/guides/media-folder-not-opening/"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Grok Media Manager no puede abrir o seleccionar mi carpeta multimedia. ¿Cómo lo soluciono?",
+      "description": "Soluciona errores al elegir carpeta en Grok Media Manager (v1.0.5+): activa File System Access API en Brave y permisos de edición en Chrome.",
+      "image": "https://grokmedia.kario-studio.com/assets/og-manager.jpg",
+      "inLanguage": "es",
+      "datePublished": "2026-12-13",
+      "dateModified": "2026-12-13",
+      "author": {
+        "@type": "Organization",
+        "name": "Kario Studio",
+        "url": "https://www.kario-studio.com"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Kario LLC",
+        "url": "https://www.kario-studio.com"
+      },
+      "mainEntityOfPage": "https://grokmedia.kario-studio.com/manager/es/guides/media-folder-not-opening/"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Por qué aparecía «(TypeError)» en Brave?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Brave desactiva File System Access API por defecto. Activa brave://flags/#file-system-access-api y reinicia Brave."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo descargar sin elegir una carpeta multimedia?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. El botón Download normal guarda en la carpeta de descargas del navegador en Free y Pro."
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <link rel="icon" href="/assets/manager/gmm-favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/manager/gmm-favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/manager/gmm-favicon-16.png">
+    <link rel="apple-touch-icon" href="/assets/manager/gmm-apple-touch-icon.png">
+    <link rel="stylesheet" href="/css/styles.css?v=20261119">
+    <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+
+    <script src="https://unpkg.com/lucide@1.7.0/dist/umd/lucide.min.js" integrity="sha384-CykfT8/c0napBs4OEPBYSNzMhNhJUvjNEulxWZVAK+p2D3vEfYGg9zyOd8bzqyNO" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    <style>
+        :root {
+            --gmm-accent: #F5C542;
+            --gmm-accent-deep: #E8B92F;
+            --gmm-ink: #0b0f1a;
+        }
+        body { font-family: 'Inter', 'Noto Sans TC', 'Noto Sans SC', 'Noto Sans JP', sans-serif; scroll-behavior: smooth; }
+        .accent { color: var(--gmm-accent); }
+        .btn-accent { background: var(--gmm-accent); color: var(--gmm-ink); }
+        .btn-accent:hover { background: var(--gmm-accent-deep); }
+        .ui { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; padding: 1px 6px; border-radius: 4px; background: #1e293b; color: #e2e8f0; white-space: nowrap; }
+        .qa-code { white-space: pre-wrap; word-break: break-word; }
+        .qa-td { vertical-align: top; }
+        .gmm-lang-select { background: #0f172a; color: #e2e8f0; border: 1px solid #334155; border-radius: 8px; padding: 4px 8px; font-size: 13px; }
+    </style>
+</head>
+
+<body class="bg-slate-950 text-slate-50 antialiased selection:bg-yellow-400 selection:text-slate-950">
+
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:bg-yellow-400 focus:text-slate-950 focus:px-4 focus:py-2 focus:rounded-lg">Saltar al contenido principal</a>
+
+    <nav class="fixed w-full z-50 top-0 left-0 border-b border-slate-800/50 bg-slate-950/80 backdrop-blur-md" aria-label="Main">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <a href="/manager/es/" class="flex items-center gap-2">
+                    <span class="w-8 h-8 rounded-lg flex items-center justify-center btn-accent shadow-lg shadow-yellow-500/10"><i data-lucide="layout-grid" class="w-5 h-5"></i></span>
+                    <span class="font-bold text-lg tracking-tight">Grok Media Manager</span>
+                </a>
+                <div class="hidden md:flex items-center gap-5 text-sm font-medium text-slate-300">
+                    <a href="/manager/es/#features" class="hover:text-white">Funciones</a>
+                    <a href="/manager/es/#how" class="hover:text-white">Cómo funciona</a>
+                    <a href="/manager/privacy.html" class="hover:text-white">Privacidad</a>
+                    <a href="/manager/es/#pricing" class="hover:text-white">Precios</a>
+                    <a href="/manager/es/#faq" class="hover:text-white">FAQ</a>
+                    <a href="/es/support.html?product=gmm" class="hover:text-white">Soporte</a>
+                    <select class="gmm-lang-select" aria-label="Idioma" onchange="if(this.value)location.href=this.value"><option value="/manager/guides/media-folder-not-opening/">English</option><option value="/manager/zh-TW/guides/media-folder-not-opening/">繁體中文</option><option value="/manager/zh-CN/guides/media-folder-not-opening/">简体中文</option><option value="/manager/ja/guides/media-folder-not-opening/">日本語</option><option value="/manager/ko/guides/media-folder-not-opening/">한국어</option><option value="/manager/es/guides/media-folder-not-opening/" selected>Español</option><option value="/manager/de/guides/media-folder-not-opening/">Deutsch</option></select>
+                    <a href="/es/" class="text-slate-500 hover:text-slate-300">Grok Media Downloader</a>
+                </div>
+                <div class="md:hidden flex items-center gap-3">
+                    <select class="gmm-lang-select" aria-label="Idioma" onchange="if(this.value)location.href=this.value"><option value="/manager/guides/media-folder-not-opening/">English</option><option value="/manager/zh-TW/guides/media-folder-not-opening/">繁體中文</option><option value="/manager/zh-CN/guides/media-folder-not-opening/">简体中文</option><option value="/manager/ja/guides/media-folder-not-opening/">日本語</option><option value="/manager/ko/guides/media-folder-not-opening/">한국어</option><option value="/manager/es/guides/media-folder-not-opening/" selected>Español</option><option value="/manager/de/guides/media-folder-not-opening/">Deutsch</option></select>
+                    <a href="/manager/es/" class="text-sm font-semibold accent">Resumen</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main id="main-content" class="pt-28 pb-24">
+        <article class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <nav aria-label="Breadcrumb" class="text-sm text-slate-400 mb-6">
+                <a href="/manager/es/" class="hover:text-white">Grok Media Manager</a>
+                <span class="px-2 text-slate-600">/</span>
+                <span class="text-slate-300">Guía</span>
+            </nav>
+
+            <header class="mb-10">
+                <h1 class="text-3xl md:text-4xl font-extrabold tracking-tight leading-tight text-white mb-5">Grok Media Manager no puede abrir o seleccionar mi carpeta multimedia. ¿Cómo lo soluciono?</h1>
+                <p class="text-lg text-slate-300 leading-relaxed mb-6">Conectar una carpeta local permite a Grok Media Manager Pro guardar imágenes, vídeos, miniaturas y copias de seguridad JSON en tu disco. Así se resuelven los errores en Brave y Chrome.</p>
+                <div class="rounded-2xl border border-amber-500/30 bg-amber-500/5 p-6">
+                    <p class="text-amber-300 text-xs font-semibold uppercase tracking-wide mb-3">Respuesta rápida</p>
+                    <p class="text-slate-200 leading-relaxed mb-3"><strong class="text-white font-semibold">En Brave:</strong> abre <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">brave://flags/#file-system-access-api</code>, cambia <strong class="text-white font-semibold">File System Access API</strong> a <strong class="text-white font-semibold">Enabled</strong> y reinicia Brave.</p><p class="text-slate-200 leading-relaxed mb-3"><strong class="text-white font-semibold">En Chrome:</strong> actualiza a <strong class="text-white font-semibold">GMM v1.0.5 o posterior</strong>, elige la carpeta desde la pestaña del Manager, crea una carpeta nueva (por ejemplo en Documentos) y permite la edición de archivos cuando el navegador lo pida.</p>
+                </div>
+            </header>
+
+            <div class="space-y-8 text-slate-300 leading-relaxed">
+                <section id="brave-fix" class="scroll-mt-24">
+                    <h2 class="text-xl md:text-2xl font-bold text-white mb-4">1. Solución en Brave</h2>
+            <div class="mt-5 mb-5 rounded-xl border border-slate-800 bg-slate-900 p-4 overflow-x-auto">
+                <pre class="text-xs sm:text-sm font-mono text-slate-200 qa-code leading-relaxed">This browser has turned off choosing a folder, which Save to Local and backups need. In Brave: open brave://flags/#file-system-access-api, set “File System Access API” to Enabled, then relaunch Brave.</pre>
+            </div>
+            <ol class="space-y-6 mt-6 mb-6">
+                <li class="flex gap-5 items-start">
+                    <div class="w-10 h-10 rounded-full bg-emerald-500/20 border border-emerald-500/40 flex items-center justify-center flex-shrink-0 text-emerald-300 font-bold" aria-hidden="true">1</div>
+                    <div class="min-w-0 flex-1">
+                        <h3 class="text-lg font-bold mb-2 text-white">Abre brave://flags/#file-system-access-api</h3>
+                        <p class="text-slate-300 leading-relaxed">Pégalo en la barra de direcciones de Brave.</p>
+                    </div>
+                </li>
+                <li class="flex gap-5 items-start">
+                    <div class="w-10 h-10 rounded-full bg-emerald-500/20 border border-emerald-500/40 flex items-center justify-center flex-shrink-0 text-emerald-300 font-bold" aria-hidden="true">2</div>
+                    <div class="min-w-0 flex-1">
+                        <h3 class="text-lg font-bold mb-2 text-white">Activa File System Access API (Enabled)</h3>
+                        <p class="text-slate-300 leading-relaxed">Cambia de Default a Enabled.</p>
+                    </div>
+                </li>
+                <li class="flex gap-5 items-start">
+                    <div class="w-10 h-10 rounded-full bg-emerald-500/20 border border-emerald-500/40 flex items-center justify-center flex-shrink-0 text-emerald-300 font-bold" aria-hidden="true">3</div>
+                    <div class="min-w-0 flex-1">
+                        <h3 class="text-lg font-bold mb-2 text-white">Reinicia Brave y vuelve a elegir la carpeta</h3>
+                        <p class="text-slate-300 leading-relaxed">Tras reiniciar, el selector funcionará.</p>
+                    </div>
+                </li>
+            </ol>
+                </section>
+                <section id="chrome-errors" class="scroll-mt-24">
+                    <h2 class="text-xl md:text-2xl font-bold text-white mb-4">2. Errores en Chrome (v1.0.5+)</h2>
+            <div class="overflow-x-auto -mx-4 px-4 mb-6">
+                <table class="w-full border-collapse text-sm">
+                    <thead><tr class="border-b border-slate-700"><th class="py-3 px-4 text-left text-white font-bold">Mensaje en GMM v1.0.5+</th><th class="py-3 px-4 text-left text-white font-bold">Solución</th></tr></thead>
+                    <tbody>
+                        <tr class="border-b border-slate-800"><td class="py-3 px-4 text-slate-300 qa-td"><code class="text-xs font-mono text-amber-300">The browser didn’t allow access to that folder…</code></td><td class="py-3 px-4 text-slate-300 qa-td">Elige de nuevo y permite la edición de archivos cuando el navegador lo solicite.</td></tr>
+                        <tr class="border-b border-slate-800"><td class="py-3 px-4 text-slate-300 qa-td"><code class="text-xs font-mono text-amber-300">The folder picker didn’t open…</code></td><td class="py-3 px-4 text-slate-300 qa-td">El navegador solo abre el selector justo tras un clic; pulsa el botón otra vez.</td></tr>
+                        <tr class="border-b border-slate-800"><td class="py-3 px-4 text-slate-300 qa-td"><code class="text-xs font-mono text-amber-300">The folder couldn’t be opened (…)</code></td><td class="py-3 px-4 text-slate-300 qa-td">Crea una carpeta nueva (por ejemplo en Documentos) y selecciónala en lugar de carpetas protegidas del sistema.</td></tr>
+                    </tbody>
+                </table>
+            </div>
+                </section>
+                <section id="folder-structure" class="scroll-mt-24">
+                    <h2 class="text-xl md:text-2xl font-bold text-white mb-4">3. Estructura de carpetas, botón Download y archivos de GMD</h2>
+            <ul class="list-disc pl-5 space-y-2 text-slate-300 leading-relaxed mb-4"><li><strong class="text-white font-semibold">Subcarpetas creadas:</strong> <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">images/</code>, <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">videos/</code>, <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">thumbnails/</code> y <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">backups/</code>.</li><li><strong class="text-white font-semibold">Botón Download normal:</strong> funciona en Free y Pro sin carpeta multimedia (guarda en Descargas del navegador).</li><li><strong class="text-white font-semibold">Archivos de GMD:</strong> la galería de GMM viene de <span class="ui">Sync Full Library</span> y solo enlaza sus propios nombres de archivo como «Local».</li></ul>
+                </section>
+
+                <section id="faq" class="scroll-mt-24">
+                    <h2 class="text-xl md:text-2xl font-bold text-white mb-4">Preguntas frecuentes</h2>
+                    <div class="space-y-4">
+                    <div class="bg-slate-900 rounded-xl border border-slate-800 p-5">
+                        <h3 class="text-base font-semibold text-white mb-2">¿Por qué aparecía «(TypeError)» en Brave?</h3>
+                        <p class="text-slate-400 leading-relaxed text-sm md:text-base">Brave desactiva File System Access API por defecto. Activa <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">brave://flags/#file-system-access-api</code> y reinicia Brave.</p>
+                    </div>
+                    <div class="bg-slate-900 rounded-xl border border-slate-800 p-5">
+                        <h3 class="text-base font-semibold text-white mb-2">¿Puedo descargar sin elegir una carpeta multimedia?</h3>
+                        <p class="text-slate-400 leading-relaxed text-sm md:text-base">Sí. El botón <span class="ui">Download</span> normal guarda en la carpeta de descargas del navegador en Free y Pro.</p>
+                    </div>
+                    </div>
+                </section>
+
+                <section class="p-6 rounded-2xl bg-slate-900 border border-slate-800 space-y-4">
+                    <p class="text-slate-300">Save to Local y copias de seguridad están incluidos en Grok Media Manager Pro ($3/mes o $40 de por vida, para una cuenta de Grok en ordenadores y perfiles ilimitados).</p>
+                    <div class="flex flex-wrap gap-3">
+                        <a href="https://chromewebstore.google.com/detail/grok-media-manager/dkfndiamgeiefohlonpjipakclppgeik?utm_source=grokmedia_guide&amp;utm_medium=website&amp;utm_campaign=manager&amp;utm_content=guide_media_folder&amp;utm_term=es" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl font-semibold btn-accent transition-colors">Instalar Grok Media Manager en Chrome Web Store</a>
+                        <a href="/es/support.html?product=gmm" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl font-semibold bg-slate-800 hover:bg-slate-700 text-white transition-colors">Contactar con soporte</a>
+                    </div>
+                </section>
+
+                <aside class="pt-6 border-t border-slate-800">
+                    <h2 class="text-lg font-bold text-white mb-4">Guías relacionadas</h2>
+                    <div class="grid sm:grid-cols-2 gap-4">
+                        <a href="/manager/guides/find-grok-imagine-prompt/" class="block bg-slate-900 border border-slate-800 rounded-xl p-4 hover:border-amber-500/50 transition-colors"><span class="block font-semibold text-white mb-1">How to find a Grok Imagine prompt (EN)</span><span class="block text-sm text-slate-400">Busca prompts usados anteriormente.</span></a>
+                        <a href="/manager/guides/organize-grok-imagine-images/" class="block bg-slate-900 border border-slate-800 rounded-xl p-4 hover:border-amber-500/50 transition-colors"><span class="block font-semibold text-white mb-1">How to organize Grok Imagine images (EN)</span><span class="block text-sm text-slate-400">Organiza con etiquetas, notas y categorías.</span></a>
+                        <a href="/es/supported-browsers.html" class="block bg-slate-900 border border-slate-800 rounded-xl p-4 hover:border-amber-500/50 transition-colors"><span class="block font-semibold text-white mb-1">Navegadores compatibles</span><span class="block text-sm text-slate-400">Chrome, Brave, Edge y otros.</span></a>
+                        <a href="/es/activate-pro-license.html" class="block bg-slate-900 border border-slate-800 rounded-xl p-4 hover:border-amber-500/50 transition-colors"><span class="block font-semibold text-white mb-1">Cómo activar Pro</span><span class="block text-sm text-slate-400">Activación en GMD y GMM.</span></a>
+                    </div>
+                </aside>
+            </div>
+        </article>
+    </main>
+
+    <footer class="bg-slate-950 border-t border-slate-900 py-10 text-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4 text-slate-500">
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+                <p>© 2026 <a href="https://www.kario-studio.com" target="_blank" rel="noopener noreferrer" class="hover:text-white">Kario LLC</a> · Grok Media Manager no está afiliado con xAI ni con Grok.</p>
+                <nav class="flex flex-wrap gap-x-5 gap-y-2" aria-label="Footer">
+                    <a href="/manager/es/" class="hover:text-white">Grok Media Manager</a>
+                    <a href="/manager/privacy.html" class="hover:text-white">Privacidad</a>
+                    <a href="/manager/es/#pricing" class="hover:text-white">Precios</a>
+                    <a href="/es/support.html?product=gmm" class="hover:text-white">Soporte</a>
+                    <a href="/es/" class="hover:text-white">Grok Media Downloader</a>
+                </nav>
+            </div>
+            <nav class="text-xs text-slate-500" aria-label="Languages"><a href="/manager/guides/media-folder-not-opening/" hreflang="en" class="hover:text-white">English</a> · <a href="/manager/zh-TW/guides/media-folder-not-opening/" hreflang="zh-TW" class="hover:text-white">繁體中文</a> · <a href="/manager/zh-CN/guides/media-folder-not-opening/" hreflang="zh-CN" class="hover:text-white">简体中文</a> · <a href="/manager/ja/guides/media-folder-not-opening/" hreflang="ja" class="hover:text-white">日本語</a> · <a href="/manager/ko/guides/media-folder-not-opening/" hreflang="ko" class="hover:text-white">한국어</a> · <a href="/manager/es/guides/media-folder-not-opening/" hreflang="es" class="hover:text-white text-slate-300">Español</a> · <a href="/manager/de/guides/media-folder-not-opening/" hreflang="de" class="hover:text-white">Deutsch</a></nav>
+        </div>
+    </footer>
+
+    <script>if (window.lucide) lucide.createIcons();</script>
+</body>
+
+</html>

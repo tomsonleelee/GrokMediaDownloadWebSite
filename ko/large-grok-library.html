@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script>
+        // GA4: never load or send from local dev/test/Tailnet hosts. Production only.
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        if (location.hostname === 'localhost' || location.hostname === '127.0.0.1' || location.hostname.indexOf('100.') === 0) {
+            window['ga-disable-G-6YPN8563C6'] = true;
+        } else {
+            var gtagScript = document.createElement('script'); gtagScript.async = true;
+            gtagScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-6YPN8563C6';
+            document.head.appendChild(gtagScript);
+        }
+        gtag('js', new Date());
+        gtag('config', 'G-6YPN8563C6');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>대용량 Grok 라이브러리에서 Chrome이 멈추거나 충돌할 때 해결 방법 - GrokMediaDownloader</title>
+    <meta name="description" content="수만 개 Grok 미디어 백업 시 Chrome 멈춤·Aw, Snap! 방지 팁: 날짜별 분할, 부분 목록 저장 및 250개 대기 안내.">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Kario Studio">
+
+    <!-- Canonical -->
+    <link rel="canonical" href="https://grokmedia.kario-studio.com/ko/large-grok-library.html">
+
+    <!-- Hreflang -->
+    <link rel="alternate" hreflang="zh-TW" href="https://grokmedia.kario-studio.com/zh-TW/large-grok-library.html">
+    <link rel="alternate" hreflang="en" href="https://grokmedia.kario-studio.com/large-grok-library.html">
+    <link rel="alternate" hreflang="ja" href="https://grokmedia.kario-studio.com/ja/large-grok-library.html">
+    <link rel="alternate" hreflang="ko" href="https://grokmedia.kario-studio.com/ko/large-grok-library.html">
+    <link rel="alternate" hreflang="es" href="https://grokmedia.kario-studio.com/es/large-grok-library.html">
+    <link rel="alternate" hreflang="de" href="https://grokmedia.kario-studio.com/de/large-grok-library.html">
+    <link rel="alternate" hreflang="x-default" href="https://grokmedia.kario-studio.com/large-grok-library.html">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://grokmedia.kario-studio.com/ko/large-grok-library.html">
+    <meta property="og:title" content="대용량 라이브러리에서 Chrome이 멈추거나 충돌합니다. 어떻게 해야 하나요?">
+    <meta property="og:description" content="수만 개 Grok 미디어 백업 시 Chrome 멈춤·Aw, Snap! 방지 팁: 날짜별 분할, 부분 목록 저장 및 250개 대기 안내.">
+    <meta property="og:image" content="https://grokmedia.kario-studio.com/assets/og-library-download.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:locale" content="ko_KR">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:locale:alternate" content="zh_TW">
+    <meta property="og:locale:alternate" content="ja_JP">
+    <meta property="og:locale:alternate" content="es_ES">
+    <meta property="og:locale:alternate" content="de_DE">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="대용량 라이브러리에서 Chrome이 멈추거나 충돌합니다. 어떻게 해야 하나요?">
+    <meta name="twitter:description" content="수만 개 Grok 미디어 백업 시 Chrome 멈춤·Aw, Snap! 방지 팁: 날짜별 분할, 부분 목록 저장 및 250개 대기 안내.">
+    <meta name="twitter:image" content="https://grokmedia.kario-studio.com/assets/og-library-download.jpg">
+
+    <!-- Schema.org - Article -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "대용량 라이브러리에서 Chrome이 멈추거나 충돌합니다. 어떻게 해야 하나요?",
+  "description": "수만 개 Grok 미디어 백업 시 Chrome 멈춤·Aw, Snap! 방지 팁: 날짜별 분할, 부분 목록 저장 및 250개 대기 안내.",
+  "inLanguage": "ko",
+  "datePublished": "2026-12-13",
+  "dateModified": "2026-12-13",
+  "author": {
+    "@type": "Organization",
+    "name": "Kario Studio",
+    "url": "https://www.kario-studio.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Kario Studio",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://grokmedia.kario-studio.com/assets/icon-512.png"
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://grokmedia.kario-studio.com/ko/large-grok-library.html"
+  },
+  "image": "https://grokmedia.kario-studio.com/assets/og-library-download.jpg"
+}
+    </script>
+
+    <!-- Schema.org - BreadcrumbList -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "홈",
+      "item": "https://grokmedia.kario-studio.com/ko/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "대용량 라이브러리 처리",
+      "item": "https://grokmedia.kario-studio.com/ko/large-grok-library.html"
+    }
+  ]
+}
+    </script>
+
+    <!-- Schema.org - FAQPage -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "스캔 중 팝업을 닫으면 취소되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "아니요. grok.com 탭에서 계속 실행되며 v2.6.2 이상에서는 팝업을 다시 열면 진행 개수가 표시됩니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "250개에서 멈춘 것은 오류인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "아니요. Rate Limit Cooldown(기본 3분)이며 자동으로 재개됩니다."
+      }
+    }
+  ]
+}
+    </script>
+
+    <!-- PWA -->
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#db2777">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="GrokMedia">
+
+    <!-- Favicon -->
+    <link rel="icon" href="/assets/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+
+    <!-- Preconnect for Performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+
+    <!-- Tailwind CSS -->
+    <link rel="stylesheet" href="/css/styles.css?v=20261119">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&family=Inter:wght@400;600;800&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@1.7.0/dist/umd/lucide.min.js" integrity="sha384-CykfT8/c0napBs4OEPBYSNzMhNhJUvjNEulxWZVAK+p2D3vEfYGg9zyOd8bzqyNO" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    <style>
+        body {
+            font-family: 'Inter', 'Noto Sans TC', 'Noto Sans JP', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .qa-code { white-space: pre-wrap; word-break: break-word; }
+        .qa-td { vertical-align: top; }
+        .hero-glow {
+            background: radial-gradient(circle at center, rgba(16, 185, 129, 0.15) 0%, rgba(0, 0, 0, 0) 70%);
+        }
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #0f172a; }
+        ::-webkit-scrollbar-thumb { background: #334155; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #475569; }
+    </style>
+</head>
+
+<body class="bg-slate-950 text-slate-50 antialiased selection:bg-emerald-500 selection:text-white">
+
+    <!-- Skip Link for Accessibility -->
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:bg-pink-600 focus:text-white focus:px-4 focus:py-2 focus:rounded-lg">본문으로 건너뛰기</a>
+
+    <!-- Header Placeholder -->
+    <div id="header-placeholder"><nav class="fixed w-full z-50 top-0 left-0 border-b border-slate-800/50 bg-slate-950/80 backdrop-blur-md"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><div class="flex justify-between items-center h-16"><a href="/ko/" class="font-bold text-xl text-white">GrokMedia<span class="text-pink-400">Downloader</span></a><div class="hidden md:flex items-center space-x-6"><a href="/ko/" class="text-sm text-slate-300 hover:text-white">홈</a><a href="/ko/library-download.html" class="text-sm text-pink-400 hover:text-pink-300">전체 라이브러리</a><a href="/ko/story-mode.html" class="text-sm text-pink-400 hover:text-pink-300">스토리 모드</a><a href="/ko/video-gen-queue.html" class="text-sm text-pink-400 hover:text-pink-300">동영상 생성 대기열</a><a href="/ko/stream-capture.html" class="text-sm text-pink-400 hover:text-pink-300">스트림 캡처</a><a href="/ko/project-download.html" class="text-sm text-pink-400 hover:text-pink-300">프로젝트 다운로드</a><a href="/ko/pricing.html" class="text-sm text-slate-300 hover:text-white">가격</a><a href="/ko/faq.html" class="text-sm text-slate-300 hover:text-white">FAQ</a></div></div></div></nav></div>
+
+    <main id="main-content">
+    <!-- Hero -->
+    <section class="relative pt-32 pb-12 lg:pt-40 overflow-hidden">
+        <div class="absolute inset-0 hero-glow"></div>
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <nav aria-label="Breadcrumb" class="text-sm text-slate-500 mb-6">
+                <a href="/ko/" class="hover:text-white">홈</a>
+                <span aria-hidden="true" class="px-2">/</span>
+                <span class="text-slate-300">대용량 라이브러리 처리</span>
+            </nav>
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-300 text-xs font-semibold uppercase tracking-wide mb-6">
+                <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+                <span>도움말 가이드 · 2026년 12월 13일 업데이트</span>
+            </div>
+            <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight mb-6 leading-tight text-white">대용량 라이브러리에서 Chrome이 멈추거나 충돌합니다. 어떻게 해야 하나요?</h1>
+            <p class="text-lg text-slate-300 leading-relaxed mb-8">수천~수만 개 항목을 한 번에 스캔·다운로드하면 브라우저 탭 메모리 한도(‘앗, 이런!’)나 지연이 발생할 수 있습니다. 안정적으로 나누어 처리하는 방법을 안내합니다.</p>
+
+            <!-- Short answer -->
+            <div class="rounded-2xl border border-emerald-500/30 bg-emerald-500/5 p-6 md:p-8 mb-8">
+                <p class="text-emerald-300 text-sm font-semibold uppercase tracking-wide mb-3">핵심 답변</p>
+                <p class="text-slate-200 leading-relaxed mb-3">PRO의 <strong class="text-white font-semibold">Date Range</strong> 필터로 한 달 단위 등 작은 배치로 나누어 진행하고, 불필요한 Chrome 탭을 닫아 주세요.</p><p class="text-slate-200 leading-relaxed mb-3">스캔 중 팝업을 닫아도 멈추지 않으며(v2.6.2+), 속도 제한 시 부분 목록과 프롬프트가 캐시됩니다. 동영상 250개마다 3분 일시 정지는 정상 동작입니다.</p>
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-4">
+                <a href="https://chromewebstore.google.com/detail/grok-media-downloader/niebmpjbnghbfnjbbeajlndkjpgpamhi?utm_source=grokmedia_site&amp;utm_medium=website&amp;utm_campaign=large-grok-library&amp;utm_content=hero&amp;utm_term=ko" target="_blank" rel="noopener" class="px-8 py-4 bg-emerald-600 hover:bg-emerald-500 text-white rounded-xl font-bold text-lg transition-all flex items-center justify-center gap-2">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><line x1="21.17" y1="8" x2="12" y2="8"/><line x1="3.95" y1="6.06" x2="8.54" y2="14"/><line x1="10.88" y1="21.94" x2="15.46" y2="14"/></svg>
+                    <span>Chrome에 추가</span>
+                </a>
+                <a href="/ko/pricing.html" class="px-8 py-4 bg-slate-800 hover:bg-slate-700 text-white rounded-xl font-bold text-lg transition-all flex items-center justify-center gap-2 border border-slate-700">
+                    <i data-lucide="zap" class="w-5 h-5 text-yellow-400"></i>
+                    <span>PRO 요금 보기</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Guide body -->
+    <div class="pb-8">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <section id="why-big-libraries-struggle" class="mt-16 scroll-mt-24">
+            <h2 class="text-2xl md:text-3xl font-bold text-white mb-5">대용량 처리 시 알아둘 점</h2>
+            <ul class="list-disc pl-5 space-y-2 text-slate-300 leading-relaxed mb-4"><li><strong class="text-white font-semibold">탭 메모리 한도(24,000개 이상):</strong> 한 번에 너무 많은 항목을 처리하면 충돌할 수 있으며, RAM이 충분해도 멈출 수 있으므로 날짜 분할이 가장 효과적입니다.</li><li><strong class="text-white font-semibold">부분 목록 저장(v2.6.1+):</strong> <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">Scan interrupted — partial list saved</code> 시 몇 분 후 <strong class="text-white font-semibold">1. Generate List</strong>를 다시 누르면 누락분만 이어서 가져옵니다.</li><li><strong class="text-white font-semibold">250개마다 자동 대기:</strong> 멈춤이 아니라 3분 기본 대기 후 자동 재개됩니다.</li></ul>
+        </section>
+        <section id="batch-workflow" class="mt-16 scroll-mt-24">
+            <h2 class="text-2xl md:text-3xl font-bold text-white mb-5">권장 분할 백업 절차</h2>
+            <ol class="space-y-6 mt-6 mb-6">
+                <li class="flex gap-5 items-start">
+                    <div class="w-10 h-10 rounded-full bg-emerald-500/20 border border-emerald-500/40 flex items-center justify-center flex-shrink-0 text-emerald-300 font-bold" aria-hidden="true">1</div>
+                    <div class="min-w-0 flex-1">
+                        <h3 class="text-lg font-bold mb-2 text-white">v2.6.3 이상 업데이트 및 다른 탭 닫기</h3>
+                        <p class="text-slate-300 leading-relaxed">메모리 여유를 확보합니다.</p>
+                    </div>
+                </li>
+                <li class="flex gap-5 items-start">
+                    <div class="w-10 h-10 rounded-full bg-emerald-500/20 border border-emerald-500/40 flex items-center justify-center flex-shrink-0 text-emerald-300 font-bold" aria-hidden="true">2</div>
+                    <div class="min-w-0 flex-1">
+                        <h3 class="text-lg font-bold mb-2 text-white">Date Range(PRO)로 월별 분할 실행</h3>
+                        <p class="text-slate-300 leading-relaxed">다운로드 기록 덕분에 날짜가 겹쳐도 중복 저장되지 않습니다.</p>
+                    </div>
+                </li>
+                <li class="flex gap-5 items-start">
+                    <div class="w-10 h-10 rounded-full bg-emerald-500/20 border border-emerald-500/40 flex items-center justify-center flex-shrink-0 text-emerald-300 font-bold" aria-hidden="true">3</div>
+                    <div class="min-w-0 flex-1">
+                        <h3 class="text-lg font-bold mb-2 text-white">grok.com 탭 유지(팝업은 닫아도 됨)</h3>
+                        <p class="text-slate-300 leading-relaxed">스캔은 grok.com 탭에서 계속 실행됩니다.</p>
+                    </div>
+                </li>
+            </ol>
+        </section>
+
+        <section id="faq" class="mt-16 scroll-mt-24">
+            <h2 class="text-2xl md:text-3xl font-bold text-white mb-5">자주 묻는 질문</h2>
+            <div class="space-y-4">
+                <div class="bg-slate-900 rounded-xl border border-slate-800 p-6">
+                    <h3 class="text-lg font-semibold text-white mb-2">스캔 중 팝업을 닫으면 취소되나요?</h3>
+                    <p class="text-slate-400 leading-relaxed">아니요. grok.com 탭에서 계속 실행되며 v2.6.2 이상에서는 팝업을 다시 열면 진행 개수가 표시됩니다.</p>
+                </div>
+                <div class="bg-slate-900 rounded-xl border border-slate-800 p-6">
+                    <h3 class="text-lg font-semibold text-white mb-2">250개에서 멈춘 것은 오류인가요?</h3>
+                    <p class="text-slate-400 leading-relaxed">아니요. Rate Limit Cooldown(기본 3분)이며 자동으로 재개됩니다.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="related" class="mt-16 scroll-mt-24">
+            <h2 class="text-2xl md:text-3xl font-bold text-white mb-5">관련 가이드</h2>
+            <div class="grid sm:grid-cols-2 gap-4">
+                <a href="/ko/grok-video-download-failed-403.html" class="block bg-slate-900 border border-slate-800 rounded-xl p-5 hover:border-emerald-500/50 transition-all">
+                    <span class="block font-semibold text-white mb-1">동영상 403 오류 해결</span>
+                    <span class="block text-sm text-slate-400">새로고침 후 실패분 이어받기.</span>
+                </a>
+                <a href="/ko/library-download.html" class="block bg-slate-900 border border-slate-800 rounded-xl p-5 hover:border-emerald-500/50 transition-all">
+                    <span class="block font-semibold text-white mb-1">전체 라이브러리 다운로드</span>
+                    <span class="block text-sm text-slate-400">대화별 백업 가이드.</span>
+                </a>
+                <a href="/ko/where-are-grok-downloads-saved.html" class="block bg-slate-900 border border-slate-800 rounded-xl p-5 hover:border-emerald-500/50 transition-all">
+                    <span class="block font-semibold text-white mb-1">외장 드라이브에 저장</span>
+                    <span class="block text-sm text-slate-400">대용량 디스크로 저장 경로 변경.</span>
+                </a>
+                <a href="/ko/bulk-delete-grok-imagine.html" class="block bg-slate-900 border border-slate-800 rounded-xl p-5 hover:border-emerald-500/50 transition-all">
+                    <span class="block font-semibold text-white mb-1">오래된 미디어 일괄 삭제</span>
+                    <span class="block text-sm text-slate-400">백업 후 날짜별 정리.</span>
+                </a>
+            </div>
+        </section>
+        </div>
+    </div>
+
+    <!-- CTA Section -->
+    <section class="mt-16 py-24 bg-gradient-to-b from-slate-900 to-slate-950 border-t border-slate-800">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">Grok Media Downloader 사용 중 도움이 필요하신가요?</h2>
+            <p class="text-slate-400 mb-8">Chrome 웹 스토어에서 최신 버전을 확인하거나 지원 양식으로 문의해 주세요.</p>
+            <div class="inline-flex flex-col sm:flex-row gap-4">
+                <a href="https://chromewebstore.google.com/detail/grok-media-downloader/niebmpjbnghbfnjbbeajlndkjpgpamhi?utm_source=grokmedia_site&amp;utm_medium=website&amp;utm_campaign=large-grok-library&amp;utm_content=bottom_cta&amp;utm_term=ko" target="_blank" rel="noopener" class="px-8 py-4 bg-slate-800 hover:bg-slate-700 text-white rounded-xl font-bold text-lg transition-all flex items-center justify-center gap-2 border border-slate-700">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><line x1="21.17" y1="8" x2="12" y2="8"/><line x1="3.95" y1="6.06" x2="8.54" y2="14"/><line x1="10.88" y1="21.94" x2="15.46" y2="14"/></svg>
+                    <span>Chrome에 추가</span>
+                </a>
+                <a href="/ko/support.html" class="px-8 py-4 bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 text-white rounded-xl font-bold text-lg transition-all flex items-center justify-center gap-2">
+                    <i data-lucide="life-buoy" class="w-5 h-5"></i>
+                    <span>지원팀에 문의</span>
+                </a>
+            </div>
+            <p class="text-slate-500 text-sm mt-6">일회성 결제입니다. 무료 사용자도 업데이트를 받습니다.</p>
+        </div>
+    </section>
+    </main>
+
+    <!-- Footer Placeholder -->
+    <div id="footer-placeholder"><footer class="bg-slate-950 border-t border-slate-900 py-8 text-sm"><div class="max-w-7xl mx-auto px-4 text-center text-slate-500"><a href="/ko/privacy.html" class="hover:text-white">개인정보 처리방침</a> · <a href="/ko/terms.html" class="hover:text-white">이용약관</a> · <a href="/manager/" class="hover:text-white">Grok Media Manager</a> · © 2026 <a href="https://www.kario-studio.com" target="_blank" rel="noopener noreferrer" class="hover:text-white">Kario LLC</a> &middot; <a href="https://github.com/tomsonlee150/GrokMediaDownloader" target="_blank" rel="noopener noreferrer" class="hover:text-white" aria-label="GitHub"><svg class="w-4 h-4 inline-block align-text-bottom" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a> <nav class="mt-3" aria-label="언어"><a href="/large-grok-library.html" hreflang="en" class="hover:text-white">English</a> · <a href="/zh-TW/large-grok-library.html" hreflang="zh-TW" class="hover:text-white">繁體中文</a> · <a href="/ja/large-grok-library.html" hreflang="ja" class="hover:text-white">日本語</a> · <a href="/ko/large-grok-library.html" hreflang="ko" class="hover:text-white text-slate-300">한국어</a> · <a href="/es/large-grok-library.html" hreflang="es" class="hover:text-white">Español</a> · <a href="/de/large-grok-library.html" hreflang="de" class="hover:text-white">Deutsch</a></nav></div></footer></div>
+
+    <!-- Scripts -->
+    <script src="/js/i18n.js?v=20261119"></script>
+    <script src="/js/components.js?v=20261119"></script>
+</body>
+
+</html>

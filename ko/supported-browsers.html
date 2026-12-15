@@ -67,7 +67,7 @@
   "description": "Grok Media Downloader와 Grok Media Manager의 데스크톱 브라우저 및 모바일 호환성 안내.",
   "inLanguage": "ko",
   "datePublished": "2026-12-13",
-  "dateModified": "2026-12-13",
+  "dateModified": "2026-12-15",
   "author": {
     "@type": "Organization",
     "name": "Kario Studio",
@@ -201,15 +201,15 @@
             </nav>
             <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-300 text-xs font-semibold uppercase tracking-wide mb-6">
                 <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
-                <span>도움말 가이드 · 2026년 12월 13일 업데이트</span>
+                <span>도움말 가이드 · 2026년 12월 15일 업데이트</span>
             </div>
             <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight mb-6 leading-tight text-white">Grok Media Downloader는 Brave, Edge, Firefox, Safari 또는 휴대폰에서 작동하나요?</h1>
-            <p class="text-lg text-slate-300 leading-relaxed mb-8">GMD와 GMM은 모두 Chrome 웹 스토어에만 배포되는 데스크톱 Manifest V3 확장 프로그램입니다. 브라우저별 호환성을 정리했습니다.</p>
+            <p class="text-lg text-slate-300 leading-relaxed mb-8">GMD는 Chrome 웹 스토어에서, GMM은 Chrome 웹 스토어와 Microsoft Edge 추가 기능 스토어에서 모두 배포되는 데스크톱 Manifest V3 확장 프로그램입니다. 브라우저별 호환성을 정리했습니다.</p>
 
             <!-- Short answer -->
             <div class="rounded-2xl border border-emerald-500/30 bg-emerald-500/5 p-6 md:p-8 mb-8">
                 <p class="text-emerald-300 text-sm font-semibold uppercase tracking-wide mb-3">핵심 답변</p>
-                <p class="text-slate-200 leading-relaxed mb-3"><strong class="text-white font-semibold">데스크톱 전용(Windows, macOS, Linux).</strong> GMD와 GMM 모두 <strong class="text-white font-semibold">Google Chrome용으로 설계</strong>되었으며, 기타 Chromium 데스크톱 브라우저(<strong class="text-white font-semibold">Edge, Brave, Opera</strong> 등)에서도 보통 작동하지만 전체 테스트를 거치지는 않았습니다.</p><p class="text-slate-200 leading-relaxed mb-3"><strong class="text-white font-semibold">Firefox, Safari 및 스마트폰/태블릿</strong>은 <strong class="text-white font-semibold">지원하지 않습니다</strong>. Brave에서 GMM의 로컬 저장/백업을 쓰려면 <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">brave://flags/#file-system-access-api</code>를 활성화해야 합니다.</p>
+                <p class="text-slate-200 leading-relaxed mb-3"><strong class="text-white font-semibold">데스크톱 전용(Windows, macOS, Linux).</strong> <strong class="text-white font-semibold">GMD</strong>는 Google Chrome용으로 설계되었으며 기타 Chromium 데스크톱 브라우저(Edge, Brave, Opera 등)에서도 보통 작동하지만 전체 테스트를 거치지는 않았습니다.</p><p class="text-slate-200 leading-relaxed mb-3"><strong class="text-white font-semibold">GMM</strong>은 <strong class="text-white font-semibold">Chrome과 Microsoft Edge를 지원</strong>합니다(Edge에서는 Edge 추가 기능 스토어 또는 Chrome 웹 스토어에서 설치 가능). <strong class="text-white font-semibold">Brave</strong>에서도 사용할 수 있지만 폴더를 선택하려면 먼저 <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">brave://flags/#file-system-access-api</code>를 활성화해야 합니다. <strong class="text-white font-semibold">Opera</strong>는 미테스트로 불확실하며, <strong class="text-white font-semibold">Firefox, Safari 및 스마트폰/태블릿</strong>은 <strong class="text-white font-semibold">지원하지 않습니다</strong>.</p>
             </div>
 
             <div class="flex flex-col sm:flex-row gap-4">
@@ -235,9 +235,9 @@
                     <thead><tr class="border-b border-slate-700"><th class="py-3 px-4 text-left text-white font-bold">브라우저 / 기기</th><th class="py-3 px-4 text-left text-white font-bold">Grok Media Downloader (GMD)</th><th class="py-3 px-4 text-left text-white font-bold">Grok Media Manager (GMM)</th></tr></thead>
                     <tbody>
                         <tr class="border-b border-slate-800"><td class="py-3 px-4 text-slate-300 qa-td"><strong class="text-white">Google Chrome (데스크톱)</strong></td><td class="py-3 px-4 text-slate-300 qa-td">✅ 공식 설계 및 테스트</td><td class="py-3 px-4 text-slate-300 qa-td">✅ 공식 설계 및 테스트</td></tr>
-                        <tr class="border-b border-slate-800"><td class="py-3 px-4 text-slate-300 qa-td"><strong class="text-white">Brave (데스크톱)</strong></td><td class="py-3 px-4 text-slate-300 qa-td">⚠️ 보통 작동 (전체 테스트 미완료)</td><td class="py-3 px-4 text-slate-300 qa-td">⚠️ 보통 작동 (로컬 저장·백업은 flag 활성화 필요)</td></tr>
-                        <tr class="border-b border-slate-800"><td class="py-3 px-4 text-slate-300 qa-td"><strong class="text-white">Microsoft Edge (데스크톱)</strong></td><td class="py-3 px-4 text-slate-300 qa-td">⚠️ 보통 작동 (전체 테스트 미완료)</td><td class="py-3 px-4 text-slate-300 qa-td">⚠️ 보통 작동 (전체 테스트 미완료)</td></tr>
-                        <tr class="border-b border-slate-800"><td class="py-3 px-4 text-slate-300 qa-td"><strong class="text-white">Opera 등 기타 Chromium</strong></td><td class="py-3 px-4 text-slate-300 qa-td">⚠️ 보통 작동 (전체 테스트 미완료)</td><td class="py-3 px-4 text-slate-300 qa-td">⚠️ 보통 작동 (전체 테스트 미완료)</td></tr>
+                        <tr class="border-b border-slate-800"><td class="py-3 px-4 text-slate-300 qa-td"><strong class="text-white">Brave (데스크톱)</strong></td><td class="py-3 px-4 text-slate-300 qa-td">⚠️ 보통 작동 (전체 테스트 미완료)</td><td class="py-3 px-4 text-slate-300 qa-td">⚠️ 사용 가능 (폴더 선택을 위해 <code class="px-1 py-0.5 rounded bg-slate-800 text-slate-200 text-xs font-mono">brave://flags</code>에서 File System Access API 활성화 필요)</td></tr>
+                        <tr class="border-b border-slate-800"><td class="py-3 px-4 text-slate-300 qa-td"><strong class="text-white">Microsoft Edge (데스크톱)</strong></td><td class="py-3 px-4 text-slate-300 qa-td">⚠️ 보통 작동 (전체 테스트 미완료)</td><td class="py-3 px-4 text-slate-300 qa-td">✅ 지원 (Edge 추가 기능 스토어 또는 Chrome 웹 스토어에서 설치 가능)</td></tr>
+                        <tr class="border-b border-slate-800"><td class="py-3 px-4 text-slate-300 qa-td"><strong class="text-white">Opera 등 기타 Chromium</strong></td><td class="py-3 px-4 text-slate-300 qa-td">⚠️ 보통 작동 (전체 테스트 미완료)</td><td class="py-3 px-4 text-slate-300 qa-td">❓ 불확실 (미테스트)</td></tr>
                         <tr class="border-b border-slate-800"><td class="py-3 px-4 text-slate-300 qa-td"><strong class="text-white">Firefox / Safari</strong></td><td class="py-3 px-4 text-slate-300 qa-td">❌ 미지원</td><td class="py-3 px-4 text-slate-300 qa-td">❌ 미지원</td></tr>
                         <tr class="border-b border-slate-800"><td class="py-3 px-4 text-slate-300 qa-td"><strong class="text-white">iPhone, iPad, Android</strong></td><td class="py-3 px-4 text-slate-300 qa-td">❌ 미지원</td><td class="py-3 px-4 text-slate-300 qa-td">❌ 미지원</td></tr>
                     </tbody>

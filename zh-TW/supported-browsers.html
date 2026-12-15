@@ -67,7 +67,7 @@
   "description": "一次確認 Grok Media Downloader 與 Grok Media Manager 在 Chrome、Brave、Edge、Opera、Firefox、Safari 與行動裝置的支援情況。",
   "inLanguage": "zh-TW",
   "datePublished": "2026-12-13",
-  "dateModified": "2026-12-13",
+  "dateModified": "2026-12-15",
   "author": {
     "@type": "Organization",
     "name": "Kario Studio",
@@ -209,15 +209,15 @@
             </nav>
             <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-300 text-xs font-semibold uppercase tracking-wide mb-6">
                 <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
-                <span>說明指南 · 更新於 2026 年 12 月 13 日</span>
+                <span>說明指南 · 更新於 2026 年 12 月 15 日</span>
             </div>
             <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight mb-6 leading-tight text-white">Grok Media Downloader 支援 Brave、Edge、Firefox、Safari 或手機平板嗎？</h1>
-            <p class="text-lg text-slate-300 leading-relaxed mb-8">Grok Media Downloader（GMD）與 Grok Media Manager（GMM）皆為上架於 Chrome 線上應用程式商店的桌機版 Manifest V3 擴充功能。以下整理各瀏覽器與裝置的支援狀態。</p>
+            <p class="text-lg text-slate-300 leading-relaxed mb-8">Grok Media Downloader（GMD）上架於 Chrome 線上應用程式商店；Grok Media Manager（GMM）則同時上架於 Chrome 線上應用程式商店與 Microsoft Edge 附加元件商店，兩者皆為桌機版 Manifest V3 擴充功能。以下整理各瀏覽器與裝置的支援狀態。</p>
 
             <!-- Short answer -->
             <div class="rounded-2xl border border-emerald-500/30 bg-emerald-500/5 p-6 md:p-8 mb-8">
                 <p class="text-emerald-300 text-sm font-semibold uppercase tracking-wide mb-3">快速解答</p>
-                <p class="text-slate-200 leading-relaxed mb-3"><strong class="text-white font-semibold">僅支援桌機（Windows、macOS、Linux）。</strong>GMD 與 GMM 皆<strong class="text-white font-semibold">專為 Google Chrome 設計</strong>；其他 Chromium 桌機瀏覽器（<strong class="text-white font-semibold">Edge、Brave、Opera</strong> 等）通常可用，但未經完整測試。</p><p class="text-slate-200 leading-relaxed mb-3"><strong class="text-white font-semibold">不支援 Firefox、Safari 及手機／平板</strong>（iPhone、iPad、Android）。使用 Brave 操作 GMM 的「儲存到本機」與備份功能前，需開啟 <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">brave://flags/#file-system-access-api</code>。</p>
+                <p class="text-slate-200 leading-relaxed mb-3"><strong class="text-white font-semibold">僅支援桌機（Windows、macOS、Linux）。</strong><strong class="text-white font-semibold">Grok Media Downloader（GMD）</strong>專為 Google Chrome 設計；其他 Chromium 桌機瀏覽器（Edge、Brave、Opera 等）通常可用，但未經完整測試。</p><p class="text-slate-200 leading-relaxed mb-3"><strong class="text-white font-semibold">Grok Media Manager（GMM）</strong>支援 <strong class="text-white font-semibold">Chrome 與 Microsoft Edge</strong>（Edge 可從 Edge Add-ons 或 Chrome 線上應用程式商店安裝）。<strong class="text-white font-semibold">Brave</strong> 可用，但須先在 <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">brave://flags/#file-system-access-api</code> 開啟 File System Access API 才能選擇資料夾。<strong class="text-white font-semibold">Opera</strong> 不確定（未測）；<strong class="text-white font-semibold">不支援 Firefox、Safari 及手機／平板</strong>（iPhone、iPad、Android）。</p>
             </div>
 
             <div class="flex flex-col sm:flex-row gap-4">
@@ -243,10 +243,10 @@
                     <thead><tr class="border-b border-slate-700"><th class="py-3 px-4 text-left text-white font-bold">瀏覽器／裝置</th><th class="py-3 px-4 text-left text-white font-bold">Grok Media Downloader（GMD）</th><th class="py-3 px-4 text-left text-white font-bold">Grok Media Manager（GMM）</th></tr></thead>
                     <tbody>
                         <tr class="border-b border-slate-800"><td class="py-3 px-4 text-slate-300 qa-td"><strong class="text-white">Google Chrome（桌機）</strong></td><td class="py-3 px-4 text-slate-300 qa-td">✅ 官方主要設計與測試環境（Win / Mac / Linux）</td><td class="py-3 px-4 text-slate-300 qa-td">✅ 官方主要設計與測試環境（Win / Mac / Linux）</td></tr>
-                        <tr class="border-b border-slate-800"><td class="py-3 px-4 text-slate-300 qa-td"><strong class="text-white">Brave（桌機）</strong></td><td class="py-3 px-4 text-slate-300 qa-td">⚠️ 通常可用（Chromium，未經完整測試）</td><td class="py-3 px-4 text-slate-300 qa-td">⚠️ 通常可用（桌機實測可用；儲存到本機與備份需開 File System Access API flag）</td></tr>
-                        <tr class="border-b border-slate-800"><td class="py-3 px-4 text-slate-300 qa-td"><strong class="text-white">Microsoft Edge（桌機）</strong></td><td class="py-3 px-4 text-slate-300 qa-td">⚠️ 通常可用（Chromium，未經完整測試）</td><td class="py-3 px-4 text-slate-300 qa-td">⚠️ 通常可用（Chromium，未經完整測試）</td></tr>
-                        <tr class="border-b border-slate-800"><td class="py-3 px-4 text-slate-300 qa-td"><strong class="text-white">Opera 等其他 Chromium</strong></td><td class="py-3 px-4 text-slate-300 qa-td">⚠️ 通常可用（Chromium，未經完整測試）</td><td class="py-3 px-4 text-slate-300 qa-td">⚠️ 通常可用（Chromium，未經完整測試）</td></tr>
-                        <tr class="border-b border-slate-800"><td class="py-3 px-4 text-slate-300 qa-td"><strong class="text-white">Mozilla Firefox</strong></td><td class="py-3 px-4 text-slate-300 qa-td">❌ 不支援（僅上架 Chrome 商店）</td><td class="py-3 px-4 text-slate-300 qa-td">❌ 不支援（僅上架 Chrome 商店）</td></tr>
+                        <tr class="border-b border-slate-800"><td class="py-3 px-4 text-slate-300 qa-td"><strong class="text-white">Brave（桌機）</strong></td><td class="py-3 px-4 text-slate-300 qa-td">⚠️ 通常可用（Chromium，未經完整測試）</td><td class="py-3 px-4 text-slate-300 qa-td">⚠️ 可用（須先在 <code class="px-1 py-0.5 rounded bg-slate-800 text-slate-200 text-xs font-mono">brave://flags</code> 開啟 File System Access API 才能選資料夾）</td></tr>
+                        <tr class="border-b border-slate-800"><td class="py-3 px-4 text-slate-300 qa-td"><strong class="text-white">Microsoft Edge（桌機）</strong></td><td class="py-3 px-4 text-slate-300 qa-td">⚠️ 通常可用（Chromium，未經完整測試）</td><td class="py-3 px-4 text-slate-300 qa-td">✅ 支援（可從 Edge Add-ons 或 Chrome 線上應用程式商店安裝）</td></tr>
+                        <tr class="border-b border-slate-800"><td class="py-3 px-4 text-slate-300 qa-td"><strong class="text-white">Opera 等其他 Chromium</strong></td><td class="py-3 px-4 text-slate-300 qa-td">⚠️ 通常可用（Chromium，未經完整測試）</td><td class="py-3 px-4 text-slate-300 qa-td">❓ 不確定（未測）</td></tr>
+                        <tr class="border-b border-slate-800"><td class="py-3 px-4 text-slate-300 qa-td"><strong class="text-white">Mozilla Firefox</strong></td><td class="py-3 px-4 text-slate-300 qa-td">❌ 不支援（僅上架 Chrome 商店）</td><td class="py-3 px-4 text-slate-300 qa-td">❌ 不支援</td></tr>
                         <tr class="border-b border-slate-800"><td class="py-3 px-4 text-slate-300 qa-td"><strong class="text-white">Apple Safari</strong></td><td class="py-3 px-4 text-slate-300 qa-td">❌ 不支援</td><td class="py-3 px-4 text-slate-300 qa-td">❌ 不支援</td></tr>
                         <tr class="border-b border-slate-800"><td class="py-3 px-4 text-slate-300 qa-td"><strong class="text-white">iPhone、iPad、Android</strong></td><td class="py-3 px-4 text-slate-300 qa-td">❌ 不支援（行動版 Chrome 不支援桌機擴充功能）</td><td class="py-3 px-4 text-slate-300 qa-td">❌ 不支援</td></tr>
                     </tbody>

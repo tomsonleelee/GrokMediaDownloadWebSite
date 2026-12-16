@@ -13,7 +13,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://grokmedia.kario-studio.com/es/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://grokmedia.kario-studio.com/de/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://grokmedia.kario-studio.com/"/>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <video:video>
@@ -213,7 +213,7 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://grokmedia.kario-studio.com/de/support.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://grokmedia.kario-studio.com/es/support.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://grokmedia.kario-studio.com/support.html"/>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
@@ -227,7 +227,7 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://grokmedia.kario-studio.com/de/support.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://grokmedia.kario-studio.com/es/support.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://grokmedia.kario-studio.com/support.html"/>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
@@ -241,7 +241,7 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://grokmedia.kario-studio.com/de/support.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://grokmedia.kario-studio.com/es/support.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://grokmedia.kario-studio.com/support.html"/>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
@@ -255,7 +255,7 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://grokmedia.kario-studio.com/de/support.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://grokmedia.kario-studio.com/es/support.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://grokmedia.kario-studio.com/support.html"/>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
@@ -269,7 +269,7 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://grokmedia.kario-studio.com/de/support.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://grokmedia.kario-studio.com/es/support.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://grokmedia.kario-studio.com/support.html"/>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
@@ -283,7 +283,7 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://grokmedia.kario-studio.com/de/support.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://grokmedia.kario-studio.com/es/support.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://grokmedia.kario-studio.com/support.html"/>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
@@ -297,7 +297,7 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://grokmedia.kario-studio.com/de/support.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://grokmedia.kario-studio.com/es/support.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://grokmedia.kario-studio.com/support.html"/>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
@@ -368,20 +368,6 @@
   </url>
 
   <url>
-    <loc>https://grokmedia.kario-studio.com/story-mode.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://grokmedia.kario-studio.com/story-mode.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://grokmedia.kario-studio.com/zh-TW/story-mode.html"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://grokmedia.kario-studio.com/ja/story-mode.html"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://grokmedia.kario-studio.com/ko/story-mode.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://grokmedia.kario-studio.com/es/story-mode.html"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://grokmedia.kario-studio.com/de/story-mode.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://grokmedia.kario-studio.com/story-mode.html"/>
-    <lastmod>2026-11-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-
-  <url>
     <loc>https://grokmedia.kario-studio.com/video-gen-queue.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://grokmedia.kario-studio.com/video-gen-queue.html"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://grokmedia.kario-studio.com/zh-TW/video-gen-queue.html"/>
@@ -432,7 +418,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://grokmedia.kario-studio.com/es/pricing.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://grokmedia.kario-studio.com/de/pricing.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://grokmedia.kario-studio.com/pricing.html"/>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -473,7 +459,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://grokmedia.kario-studio.com/es/changelog.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://grokmedia.kario-studio.com/de/changelog.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://grokmedia.kario-studio.com/changelog.html"/>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -502,7 +488,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://grokmedia.kario-studio.com/es/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://grokmedia.kario-studio.com/de/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://grokmedia.kario-studio.com/"/>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <video:video>
@@ -582,20 +568,6 @@
   </url>
 
   <url>
-    <loc>https://grokmedia.kario-studio.com/zh-TW/story-mode.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://grokmedia.kario-studio.com/story-mode.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://grokmedia.kario-studio.com/zh-TW/story-mode.html"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://grokmedia.kario-studio.com/ja/story-mode.html"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://grokmedia.kario-studio.com/ko/story-mode.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://grokmedia.kario-studio.com/es/story-mode.html"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://grokmedia.kario-studio.com/de/story-mode.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://grokmedia.kario-studio.com/story-mode.html"/>
-    <lastmod>2026-11-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
     <loc>https://grokmedia.kario-studio.com/zh-TW/video-gen-queue.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://grokmedia.kario-studio.com/video-gen-queue.html"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://grokmedia.kario-studio.com/zh-TW/video-gen-queue.html"/>
@@ -646,7 +618,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://grokmedia.kario-studio.com/es/pricing.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://grokmedia.kario-studio.com/de/pricing.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://grokmedia.kario-studio.com/pricing.html"/>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -687,7 +659,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://grokmedia.kario-studio.com/es/changelog.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://grokmedia.kario-studio.com/de/changelog.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://grokmedia.kario-studio.com/changelog.html"/>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -716,7 +688,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://grokmedia.kario-studio.com/es/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://grokmedia.kario-studio.com/de/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://grokmedia.kario-studio.com/"/>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <video:video>
@@ -796,20 +768,6 @@
   </url>
 
   <url>
-    <loc>https://grokmedia.kario-studio.com/ja/story-mode.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://grokmedia.kario-studio.com/story-mode.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://grokmedia.kario-studio.com/zh-TW/story-mode.html"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://grokmedia.kario-studio.com/ja/story-mode.html"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://grokmedia.kario-studio.com/ko/story-mode.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://grokmedia.kario-studio.com/es/story-mode.html"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://grokmedia.kario-studio.com/de/story-mode.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://grokmedia.kario-studio.com/story-mode.html"/>
-    <lastmod>2026-11-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
     <loc>https://grokmedia.kario-studio.com/ja/video-gen-queue.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://grokmedia.kario-studio.com/video-gen-queue.html"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://grokmedia.kario-studio.com/zh-TW/video-gen-queue.html"/>
@@ -860,7 +818,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://grokmedia.kario-studio.com/es/pricing.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://grokmedia.kario-studio.com/de/pricing.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://grokmedia.kario-studio.com/pricing.html"/>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -901,7 +859,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://grokmedia.kario-studio.com/es/changelog.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://grokmedia.kario-studio.com/de/changelog.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://grokmedia.kario-studio.com/changelog.html"/>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -930,7 +888,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://grokmedia.kario-studio.com/es/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://grokmedia.kario-studio.com/de/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://grokmedia.kario-studio.com/"/>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <video:video>
@@ -1010,20 +968,6 @@
   </url>
 
   <url>
-    <loc>https://grokmedia.kario-studio.com/ko/story-mode.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://grokmedia.kario-studio.com/story-mode.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://grokmedia.kario-studio.com/zh-TW/story-mode.html"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://grokmedia.kario-studio.com/ja/story-mode.html"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://grokmedia.kario-studio.com/ko/story-mode.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://grokmedia.kario-studio.com/es/story-mode.html"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://grokmedia.kario-studio.com/de/story-mode.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://grokmedia.kario-studio.com/story-mode.html"/>
-    <lastmod>2026-11-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
     <loc>https://grokmedia.kario-studio.com/ko/video-gen-queue.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://grokmedia.kario-studio.com/video-gen-queue.html"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://grokmedia.kario-studio.com/zh-TW/video-gen-queue.html"/>
@@ -1074,7 +1018,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://grokmedia.kario-studio.com/es/pricing.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://grokmedia.kario-studio.com/de/pricing.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://grokmedia.kario-studio.com/pricing.html"/>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1115,7 +1059,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://grokmedia.kario-studio.com/es/changelog.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://grokmedia.kario-studio.com/de/changelog.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://grokmedia.kario-studio.com/changelog.html"/>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1128,7 +1072,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://grokmedia.kario-studio.com/es/changelog.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://grokmedia.kario-studio.com/de/changelog.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://grokmedia.kario-studio.com/changelog.html"/>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1141,7 +1085,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://grokmedia.kario-studio.com/es/changelog.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://grokmedia.kario-studio.com/de/changelog.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://grokmedia.kario-studio.com/changelog.html"/>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1170,7 +1114,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://grokmedia.kario-studio.com/es/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://grokmedia.kario-studio.com/de/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://grokmedia.kario-studio.com/"/>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -1240,19 +1184,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://grokmedia.kario-studio.com/es/story-mode.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://grokmedia.kario-studio.com/story-mode.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://grokmedia.kario-studio.com/zh-TW/story-mode.html"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://grokmedia.kario-studio.com/ja/story-mode.html"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://grokmedia.kario-studio.com/ko/story-mode.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://grokmedia.kario-studio.com/es/story-mode.html"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://grokmedia.kario-studio.com/de/story-mode.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://grokmedia.kario-studio.com/story-mode.html"/>
-    <lastmod>2026-11-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://grokmedia.kario-studio.com/es/video-gen-queue.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://grokmedia.kario-studio.com/video-gen-queue.html"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://grokmedia.kario-studio.com/zh-TW/video-gen-queue.html"/>
@@ -1300,7 +1231,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://grokmedia.kario-studio.com/es/pricing.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://grokmedia.kario-studio.com/de/pricing.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://grokmedia.kario-studio.com/pricing.html"/>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1354,7 +1285,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://grokmedia.kario-studio.com/es/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://grokmedia.kario-studio.com/de/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://grokmedia.kario-studio.com/"/>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -1424,19 +1355,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://grokmedia.kario-studio.com/de/story-mode.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://grokmedia.kario-studio.com/story-mode.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://grokmedia.kario-studio.com/zh-TW/story-mode.html"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://grokmedia.kario-studio.com/ja/story-mode.html"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://grokmedia.kario-studio.com/ko/story-mode.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://grokmedia.kario-studio.com/es/story-mode.html"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://grokmedia.kario-studio.com/de/story-mode.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://grokmedia.kario-studio.com/story-mode.html"/>
-    <lastmod>2026-11-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://grokmedia.kario-studio.com/de/video-gen-queue.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://grokmedia.kario-studio.com/video-gen-queue.html"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://grokmedia.kario-studio.com/zh-TW/video-gen-queue.html"/>
@@ -1484,7 +1402,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://grokmedia.kario-studio.com/es/pricing.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://grokmedia.kario-studio.com/de/pricing.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://grokmedia.kario-studio.com/pricing.html"/>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

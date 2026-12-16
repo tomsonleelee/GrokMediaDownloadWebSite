@@ -119,7 +119,7 @@
     </a>
 
     <!-- Header Placeholder -->
-    <div id="header-placeholder"><nav class="fixed w-full z-50 top-0 left-0 border-b border-slate-800/50 bg-slate-950/80 backdrop-blur-md"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><div class="flex justify-between items-center h-16"><a href="/ko/" class="font-bold text-xl text-white">GrokMedia<span class="text-pink-400">Downloader</span></a><div class="hidden md:flex items-center space-x-6"><a href="/ko/" class="text-sm text-slate-300 hover:text-white">홈</a><a href="/ko/library-download.html" class="text-sm text-pink-400 hover:text-pink-300">전체 라이브러리</a><a href="/ko/story-mode.html" class="text-sm text-pink-400 hover:text-pink-300">스토리 모드</a><a href="/ko/video-gen-queue.html" class="text-sm text-pink-400 hover:text-pink-300">비디오 생성 큐</a><a href="/ko/stream-capture.html" class="text-sm text-pink-400 hover:text-pink-300">스트림 캡처</a><a href="/ko/project-download.html" class="text-sm text-pink-400 hover:text-pink-300">프로젝트 다운로드</a><a href="/ko/pricing.html" class="text-sm text-slate-300 hover:text-white">가격</a><a href="/ko/faq.html" class="text-sm text-slate-300 hover:text-white">FAQ</a></div></div></div></nav></div>
+    <div id="header-placeholder"><nav class="fixed w-full z-50 top-0 left-0 border-b border-slate-800/50 bg-slate-950/80 backdrop-blur-md"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><div class="flex justify-between items-center h-16"><a href="/ko/" class="font-bold text-xl text-white">GrokMedia<span class="text-pink-400">Downloader</span></a><div class="hidden md:flex items-center space-x-6"><a href="/ko/" class="text-sm text-slate-300 hover:text-white">홈</a><a href="/ko/library-download.html" class="text-sm text-pink-400 hover:text-pink-300">전체 라이브러리</a><a href="/ko/video-gen-queue.html" class="text-sm text-pink-400 hover:text-pink-300">비디오 생성 큐</a><a href="/ko/stream-capture.html" class="text-sm text-pink-400 hover:text-pink-300">스트림 캡처</a><a href="/ko/project-download.html" class="text-sm text-pink-400 hover:text-pink-300">프로젝트 다운로드</a><a href="/ko/pricing.html" class="text-sm text-slate-300 hover:text-white">가격</a><a href="/ko/faq.html" class="text-sm text-slate-300 hover:text-white">FAQ</a></div></div></div></nav></div>
 
     <main id="main-content">
     <!-- Hero -->
@@ -141,6 +141,23 @@
     <section class="pb-20">
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
             <p class="text-slate-400 text-sm">이슈 번호는 공개 GitHub 저장소에 등록된 신고를 가리킵니다.</p>
+            <article id="v2-6-9" class="bg-slate-900 border border-slate-800 rounded-2xl p-6 md:p-8">
+                <div class="flex flex-wrap items-baseline gap-x-4 gap-y-1 mb-3">
+                    <h2 class="text-2xl font-bold text-white">v2.6.9</h2>
+                    <time datetime="2026-12-15" class="text-slate-500 text-sm">2026-12-15</time>
+                    <span class="text-xs font-semibold px-2 py-0.5 rounded-full bg-amber-500/15 text-amber-300">수정</span>
+                </div>
+                <h3 class="text-lg font-semibold text-pink-300 mb-3">Grok 동시 생성 대기 대응, Video Gen Queue 에디터 수정 및 Story Mode 진입점 숨김</h3>
+                <p class="text-slate-400 mb-4">2026년 12월 Grok 변경 사항에 맞춘 호환성 및 안정성 업데이트입니다. 새 권한이나 가격·라이선스 변경은 없습니다.</p>
+                <ul class="list-disc pl-5 space-y-2 text-slate-300">
+                    <li>Video Gen Queue와 HD Upgrade가 차례를 기다립니다. 이제 Grok은 계정당 한 번에 하나의 생성만 실행하며 동영상 생성과 업스케일링이 이를 공유합니다. Grok이 아직 작업 중일 때 대기열과 HD Upgrade는 실패 처리하지 않고 기다렸다가 같은 항목을 다시 보냅니다.</li>
+                    <li>Grok의 새 게시물 페이지 에디터에서 Video Gen Queue가 다시 정상 작동하며, 동영상 길이·해상도·모드 설정도 Grok에 다시 전달됩니다.</li>
+                    <li>동영상 250개마다 실행되는 계획된 일시 정지가 화면이 잠겨 있거나 탭이 백그라운드에 있어도 제시간에 종료됩니다.</li>
+                    <li>더 이전 날짜 범위를 선택하면 목록 생성에서 최신 항목을 몇 개 확인했는지 표시됩니다.</li>
+                    <li>Story Mode의 팝업 진입점이 숨겨졌습니다. Grok의 새 게시물 페이지 에디터에서는 해당 전송이 이미지 편집으로 처리됩니다.</li>
+                </ul>
+                <p class="text-slate-500 text-sm mt-4">업데이트 후: Chrome이 업데이트를 자동으로 적용합니다. 열려 있는 Grok 탭을 새로고침하세요. 다시 활성화할 필요는 없습니다.</p>
+            </article>
             <article id="v2-6-8" class="bg-slate-900 border border-slate-800 rounded-2xl p-6 md:p-8">
                 <div class="flex flex-wrap items-baseline gap-x-4 gap-y-1 mb-3">
                     <h2 class="text-2xl font-bold text-white">v2.6.8</h2>

@@ -119,7 +119,7 @@
     </a>
 
     <!-- Header Placeholder -->
-    <div id="header-placeholder"><nav class="fixed w-full z-50 top-0 left-0 border-b border-slate-800/50 bg-slate-950/80 backdrop-blur-md"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><div class="flex justify-between items-center h-16"><a href="/" class="font-bold text-xl text-white">GrokMedia<span class="text-pink-400">Downloader</span></a><div class="hidden md:flex items-center space-x-6"><a href="/" class="text-sm text-slate-300 hover:text-white">Home</a><a href="/library-download.html" class="text-sm text-pink-400 hover:text-pink-300">Library Download</a><a href="/story-mode.html" class="text-sm text-pink-400 hover:text-pink-300">Story Mode</a><a href="/video-gen-queue.html" class="text-sm text-pink-400 hover:text-pink-300">Video Gen Queue</a><a href="/stream-capture.html" class="text-sm text-pink-400 hover:text-pink-300">Stream Capture</a><a href="/project-download.html" class="text-sm text-pink-400 hover:text-pink-300">Project Download</a><a href="/pricing.html" class="text-sm text-slate-300 hover:text-white">Pricing</a><a href="/faq.html" class="text-sm text-slate-300 hover:text-white">FAQ</a></div></div></div></nav></div>
+    <div id="header-placeholder"><nav class="fixed w-full z-50 top-0 left-0 border-b border-slate-800/50 bg-slate-950/80 backdrop-blur-md"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><div class="flex justify-between items-center h-16"><a href="/" class="font-bold text-xl text-white">GrokMedia<span class="text-pink-400">Downloader</span></a><div class="hidden md:flex items-center space-x-6"><a href="/" class="text-sm text-slate-300 hover:text-white">Home</a><a href="/library-download.html" class="text-sm text-pink-400 hover:text-pink-300">Library Download</a><a href="/video-gen-queue.html" class="text-sm text-pink-400 hover:text-pink-300">Video Gen Queue</a><a href="/stream-capture.html" class="text-sm text-pink-400 hover:text-pink-300">Stream Capture</a><a href="/project-download.html" class="text-sm text-pink-400 hover:text-pink-300">Project Download</a><a href="/pricing.html" class="text-sm text-slate-300 hover:text-white">Pricing</a><a href="/faq.html" class="text-sm text-slate-300 hover:text-white">FAQ</a></div></div></div></nav></div>
 
     <main id="main-content">
     <!-- Hero -->
@@ -141,6 +141,23 @@
     <section class="pb-20">
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
             <p class="text-slate-400 text-sm">Issue numbers refer to reports on the public GitHub repository.</p>
+            <article id="v2-6-9" class="bg-slate-900 border border-slate-800 rounded-2xl p-6 md:p-8">
+                <div class="flex flex-wrap items-baseline gap-x-4 gap-y-1 mb-3">
+                    <h2 class="text-2xl font-bold text-white">v2.6.9</h2>
+                    <time datetime="2026-12-15" class="text-slate-500 text-sm">2026-12-15</time>
+                    <span class="text-xs font-semibold px-2 py-0.5 rounded-full bg-amber-500/15 text-amber-300">Fix</span>
+                </div>
+                <h3 class="text-lg font-semibold text-pink-300 mb-3">Grok concurrency waiting, Video Gen Queue editor fix &amp; Story Mode hidden</h3>
+                <p class="text-slate-400 mb-4">Compatibility and stability update for Grok&rsquo;s December 2026 changes: no new permissions and no pricing or licensing change.</p>
+                <ul class="list-disc pl-5 space-y-2 text-slate-300">
+                    <li>Video Gen Queue and HD Upgrade wait their turn. Grok now runs one generation at a time per account, and video generation and upscaling share it. When Grok is still busy, the queue and HD Upgrade wait and send the same item again instead of failing.</li>
+                    <li>Video Gen Queue works again on Grok&rsquo;s new post-page editor, and video length, resolution and mode settings reach Grok again.</li>
+                    <li>The planned pause every 250 videos ends on time, even with the screen locked or the tab in the background.</li>
+                    <li>When you pick an older date range, Generate List shows how many newer items it has checked.</li>
+                    <li>Story Mode&rsquo;s popup entry is hidden. On Grok&rsquo;s new post-page editor, its submit turns into an image edit.</li>
+                </ul>
+                <p class="text-slate-500 text-sm mt-4">After updating: Chrome applies the update automatically; refresh any open Grok tab. No re-activation is needed.</p>
+            </article>
             <article id="v2-6-8" class="bg-slate-900 border border-slate-800 rounded-2xl p-6 md:p-8">
                 <div class="flex flex-wrap items-baseline gap-x-4 gap-y-1 mb-3">
                     <h2 class="text-2xl font-bold text-white">v2.6.8</h2>

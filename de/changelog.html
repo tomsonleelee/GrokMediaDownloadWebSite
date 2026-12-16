@@ -119,7 +119,7 @@
     </a>
 
     <!-- Header Placeholder -->
-    <div id="header-placeholder"><nav class="fixed w-full z-50 top-0 left-0 border-b border-slate-800/50 bg-slate-950/80 backdrop-blur-md"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><div class="flex justify-between items-center h-16"><a href="/de/" class="font-bold text-xl text-white">GrokMedia<span class="text-pink-400">Downloader</span></a><div class="hidden md:flex items-center space-x-6"><a href="/de/" class="text-sm text-slate-300 hover:text-white">Startseite</a><a href="/de/library-download.html" class="text-sm text-pink-400 hover:text-pink-300">Library Download</a><a href="/de/story-mode.html" class="text-sm text-pink-400 hover:text-pink-300">Story Mode</a><a href="/de/video-gen-queue.html" class="text-sm text-pink-400 hover:text-pink-300">Video Gen Queue</a><a href="/de/stream-capture.html" class="text-sm text-pink-400 hover:text-pink-300">Stream Capture</a><a href="/de/project-download.html" class="text-sm text-pink-400 hover:text-pink-300">Project Download</a><a href="/de/pricing.html" class="text-sm text-slate-300 hover:text-white">Preise</a><a href="/de/faq.html" class="text-sm text-slate-300 hover:text-white">FAQ</a></div></div></div></nav></div>
+    <div id="header-placeholder"><nav class="fixed w-full z-50 top-0 left-0 border-b border-slate-800/50 bg-slate-950/80 backdrop-blur-md"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><div class="flex justify-between items-center h-16"><a href="/de/" class="font-bold text-xl text-white">GrokMedia<span class="text-pink-400">Downloader</span></a><div class="hidden md:flex items-center space-x-6"><a href="/de/" class="text-sm text-slate-300 hover:text-white">Startseite</a><a href="/de/library-download.html" class="text-sm text-pink-400 hover:text-pink-300">Library Download</a><a href="/de/video-gen-queue.html" class="text-sm text-pink-400 hover:text-pink-300">Video Gen Queue</a><a href="/de/stream-capture.html" class="text-sm text-pink-400 hover:text-pink-300">Stream Capture</a><a href="/de/project-download.html" class="text-sm text-pink-400 hover:text-pink-300">Project Download</a><a href="/de/pricing.html" class="text-sm text-slate-300 hover:text-white">Preise</a><a href="/de/faq.html" class="text-sm text-slate-300 hover:text-white">FAQ</a></div></div></div></nav></div>
 
     <main id="main-content">
     <!-- Hero -->
@@ -141,6 +141,23 @@
     <section class="pb-20">
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
             <p class="text-slate-400 text-sm">Issue-Nummern beziehen sich auf Meldungen im öffentlichen GitHub-Repository.</p>
+            <article id="v2-6-9" class="bg-slate-900 border border-slate-800 rounded-2xl p-6 md:p-8">
+                <div class="flex flex-wrap items-baseline gap-x-4 gap-y-1 mb-3">
+                    <h2 class="text-2xl font-bold text-white">v2.6.9</h2>
+                    <time datetime="2026-12-15" class="text-slate-500 text-sm">2026-12-15</time>
+                    <span class="text-xs font-semibold px-2 py-0.5 rounded-full bg-amber-500/15 text-amber-300">Fehlerbehebung</span>
+                </div>
+                <h3 class="text-lg font-semibold text-pink-300 mb-3">Warteschlangen-Logik für Groks Limit, Editor-Fix für Video Gen Queue &amp; Story Mode ausgeblendet</h3>
+                <p class="text-slate-400 mb-4">Kompatibilitäts- und Stabilitätsupdate für Groks Änderungen vom Dezember 2026: keine neuen Berechtigungen und keine Änderung an Preisen oder Lizenzen.</p>
+                <ul class="list-disc pl-5 space-y-2 text-slate-300">
+                    <li>Video Gen Queue und HD Upgrade warten, bis sie an der Reihe sind. Grok führt pro Konto jetzt nur noch eine Generierung gleichzeitig aus, und Videogenerierung sowie Upscaling teilen sich diesen Platz. Wenn Grok noch beschäftigt ist, warten Warteschlange und HD Upgrade und senden denselben Eintrag erneut statt abzubrechen.</li>
+                    <li>Video Gen Queue funktioniert im neuen Grok-Beitrags-Editor wieder, und Einstellungen für Videolänge, Auflösung und Modus kommen wieder bei Grok an.</li>
+                    <li>Die geplante Pause nach jeweils 250 Videos endet rechtzeitig, auch bei gesperrtem Bildschirm oder im Hintergrund-Tab.</li>
+                    <li>Bei Auswahl eines älteren Datumsbereichs zeigt „Liste erstellen“ an, wie viele neuere Einträge bereits geprüft wurden.</li>
+                    <li>Der Popup-Eintrag für den Story Mode ist ausgeblendet. Im neuen Grok-Beitrags-Editor wird das Absenden dort zu einer Bildbearbeitung.</li>
+                </ul>
+                <p class="text-slate-500 text-sm mt-4">Nach dem Update: Chrome übernimmt das Update automatisch; aktualisiere alle offenen Grok-Tabs. Eine erneute Aktivierung ist nicht nötig.</p>
+            </article>
             <article id="v2-6-8" class="bg-slate-900 border border-slate-800 rounded-2xl p-6 md:p-8">
                 <div class="flex flex-wrap items-baseline gap-x-4 gap-y-1 mb-3">
                     <h2 class="text-2xl font-bold text-white">v2.6.8</h2>

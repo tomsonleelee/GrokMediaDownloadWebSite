@@ -119,7 +119,7 @@
     </a>
 
     <!-- Header Placeholder -->
-    <div id="header-placeholder"><nav class="fixed w-full z-50 top-0 left-0 border-b border-slate-800/50 bg-slate-950/80 backdrop-blur-md"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><div class="flex justify-between items-center h-16"><a href="/zh-TW/" class="font-bold text-xl text-white">GrokMedia<span class="text-pink-400">Downloader</span></a><div class="hidden md:flex items-center space-x-6"><a href="/zh-TW/" class="text-sm text-slate-300 hover:text-white">首頁</a><a href="/zh-TW/library-download.html" class="text-sm text-pink-400 hover:text-pink-300">整庫下載</a><a href="/zh-TW/story-mode.html" class="text-sm text-pink-400 hover:text-pink-300">故事模式</a><a href="/zh-TW/video-gen-queue.html" class="text-sm text-pink-400 hover:text-pink-300">影片生成排程</a><a href="/zh-TW/stream-capture.html" class="text-sm text-pink-400 hover:text-pink-300">串流擷取</a><a href="/zh-TW/project-download.html" class="text-sm text-pink-400 hover:text-pink-300">專案下載</a><a href="/zh-TW/pricing.html" class="text-sm text-slate-300 hover:text-white">方案價格</a><a href="/zh-TW/faq.html" class="text-sm text-slate-300 hover:text-white">常見問題</a></div></div></div></nav></div>
+    <div id="header-placeholder"><nav class="fixed w-full z-50 top-0 left-0 border-b border-slate-800/50 bg-slate-950/80 backdrop-blur-md"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><div class="flex justify-between items-center h-16"><a href="/zh-TW/" class="font-bold text-xl text-white">GrokMedia<span class="text-pink-400">Downloader</span></a><div class="hidden md:flex items-center space-x-6"><a href="/zh-TW/" class="text-sm text-slate-300 hover:text-white">首頁</a><a href="/zh-TW/library-download.html" class="text-sm text-pink-400 hover:text-pink-300">整庫下載</a><a href="/zh-TW/video-gen-queue.html" class="text-sm text-pink-400 hover:text-pink-300">影片生成排程</a><a href="/zh-TW/stream-capture.html" class="text-sm text-pink-400 hover:text-pink-300">串流擷取</a><a href="/zh-TW/project-download.html" class="text-sm text-pink-400 hover:text-pink-300">專案下載</a><a href="/zh-TW/pricing.html" class="text-sm text-slate-300 hover:text-white">方案價格</a><a href="/zh-TW/faq.html" class="text-sm text-slate-300 hover:text-white">常見問題</a></div></div></div></nav></div>
 
     <main id="main-content">
     <!-- Hero -->
@@ -141,6 +141,23 @@
     <section class="pb-20">
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
             <p class="text-slate-400 text-sm">Issue 編號指的是公開 GitHub 儲存庫上的回報。</p>
+            <article id="v2-6-9" class="bg-slate-900 border border-slate-800 rounded-2xl p-6 md:p-8">
+                <div class="flex flex-wrap items-baseline gap-x-4 gap-y-1 mb-3">
+                    <h2 class="text-2xl font-bold text-white">v2.6.9</h2>
+                    <time datetime="2026-12-15" class="text-slate-500 text-sm">2026-12-15</time>
+                    <span class="text-xs font-semibold px-2 py-0.5 rounded-full bg-amber-500/15 text-amber-300">修正</span>
+                </div>
+                <h3 class="text-lg font-semibold text-pink-300 mb-3">Grok 佇列排隊等待、Video Gen Queue 編輯器相容修正與隱藏 Story Mode 入口</h3>
+                <p class="text-slate-400 mb-4">因應 Grok 2026 年 12 月改版的相容性與穩定度更新：沒有新權限，定價與授權也沒有變動。</p>
+                <ul class="list-disc pl-5 space-y-2 text-slate-300">
+                    <li>Video Gen Queue 與 HD Upgrade 會排隊等待。Grok 現在每個帳號同時只能執行一項生成任務，且影片生成與畫質升級共用該名額。當 Grok 仍在忙碌時，佇列與 HD Upgrade 會等待並重新送出同一個項目，而不會直接失敗。</li>
+                    <li>Video Gen Queue 已恢復相容於 Grok 新的貼文頁編輯器，影片長度、解析度與模式設定可正常傳送到 Grok。</li>
+                    <li>每下載 250 部影片的計畫暫停現在會準時結束，即使螢幕鎖定或分頁在背景執行也一樣。</li>
+                    <li>選擇較早的日期區間時，「產生清單」會顯示已檢查多少較新的項目。</li>
+                    <li>Story Mode 的彈出視窗入口已隱藏。在 Grok 新的貼文頁編輯器上，其送出動作會變成圖片編輯。</li>
+                </ul>
+                <p class="text-slate-500 text-sm mt-4">更新後：Chrome 會自動套用更新，請重新整理已開啟的 Grok 分頁。不需重新啟用。</p>
+            </article>
             <article id="v2-6-8" class="bg-slate-900 border border-slate-800 rounded-2xl p-6 md:p-8">
                 <div class="flex flex-wrap items-baseline gap-x-4 gap-y-1 mb-3">
                     <h2 class="text-2xl font-bold text-white">v2.6.8</h2>

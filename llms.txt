@@ -1,10 +1,10 @@
 # GrokMediaDownloader
 
-> GrokMediaDownloader is a Chrome extension for downloading and managing Grok Imagine media. Batch download images and videos, back up your whole Grok library organized by conversation, upscale videos to HD, automate video generation with Video Gen Queue, merge clips with Story Mode, and capture images as Grok generates them with Stream Capture. Everything runs locally in your browser: media goes straight from Grok to your disk, and the only call to a non-Grok server is the license check. Published by Kario Studio. PRO is a one-time $4.99 lifetime license. Current version: 2.6.8.
+> GrokMediaDownloader is a Chrome extension for downloading and managing Grok Imagine media. Batch download images and videos, back up your whole Grok library organized by conversation, upscale videos to HD, automate video generation with Video Gen Queue, and capture images as Grok generates them with Stream Capture. Everything runs locally in your browser: media goes straight from Grok to your disk, and the only call to a non-Grok server is the license check. Published by Kario Studio. PRO is a one-time $4.99 lifetime license. Current version: 2.6.9.
 
 ## Free vs PRO
 - **Free**: Generate List, all three download sources (Favorites, Tag, All Generated Media), image downloads, the whole-library source for the last 7 days, filename templates, prompt-based filenames, .json sidecar files, download history (no duplicates), updates, and 50 Video Gen Queue uses.
-- **PRO** ($4.99 one-time, lifetime, 7-day money-back): video downloads, the full library with no time cap, date filters (date range / last N hours), HD Upgrade (720p; optional 1080p needs a SuperGrok Heavy Grok subscription), Delete Old, import/export of download history, Stream Capture, Story Mode export, and unlimited Video Gen Queue.
+- **PRO** ($4.99 one-time, lifetime, 7-day money-back): video downloads, the full library with no time cap, date filters (date range / last N hours), HD Upgrade (720p; optional 1080p needs a SuperGrok Heavy Grok subscription), Delete Old, import/export of download history, Stream Capture, and unlimited Video Gen Queue.
 
 ## Key Features
 - **Whole Library Download** (since v2.5): Download every generated image and video in your Grok Imagine library, not just favorites. Files are grouped into one folder per conversation (named `yyyymmdd_prompt_shortID`) with filenames taken from the real generation prompt, and the source keeps its own download history. Free: images from the last 7 days. PRO: videos, the full library and date filters
@@ -13,14 +13,13 @@
 - **Filenames and metadata**: Grok Native, Prompt Based or Custom Template (`{date} {time} {datetime} {id} {shortid} {prompt} {quality}`), plus an optional .json sidecar with the prompt, resolution and more next to each file
 - **HD Upgrade** (PRO): Scans favorites or the whole library, previews how many videos are SD, HD/720p and 1080p, and asks Grok to upscale them to HD (720p), about 8 seconds per video. 1080p is an opt-in tier that also requires a SuperGrok Heavy Grok subscription. Downloads always take the highest available quality
 - **Project Download**: With the Favorites source, groups a source image and the videos generated from it into one folder with a `metadata.json`. Most useful with video downloads (PRO)
-- **Video Gen Queue**: Queue image posts and let the extension generate their videos in the background. 50 free uses, unlimited with PRO
-- **Story Mode**: Arrange clips in the side panel and merge them into one MP4 with in-browser WebAssembly FFmpeg. Exporting the merged video requires PRO
+- **Video Gen Queue**: Queue image posts and let the extension generate their videos in the background. 50 free uses, unlimited with PRO. When Grok is still busy with another generation, the queue waits and resends the same item (2.6.9+).
 - **Stream Capture** (PRO): Captures images as Grok generates them while you browse
 - **Delete Old** (PRO): Permanently deletes library items created in a chosen date range
 - **Licensing** (v2.6.0+): PRO lifetime licenses are sold through Stripe Checkout; keys start with GMD- and are accepted by extension 2.6.0 or newer. Each key covers three devices, and a reinstall on the same computer does not use an extra slot. Uninstalling frees the slot for activations made with 2.6.0 or newer; a slot held by an older activation is reset by support on request. Keys bought through Lemon Squeezy before the switch keep working with the device limit they were sold with
 
 ## Compatibility Note
-In July 2026 Grok moved to a new media backend. Versions before 2.5.0 cannot detect media generated after that change, and the Favorites (Saved) list stopped receiving new generations for many accounts, so a Favorites scan can come back empty; the All Generated Media source reads the whole library instead. Since September 2026 Grok no longer returns prompts with the media list; 2.5.6 and newer recover each prompt from its conversation. On 12–13 November 2026 Grok folded Imagine into the main Grok app, and versions before 2.6.3 grey out Generate List and Start Download as a result. Use 2.6.3 or newer on any grok.com page (recommended: grok.com/library). Chrome updates extensions automatically; to force it, open chrome://extensions, turn on Developer mode and click Update.
+In July 2026 Grok moved to a new media backend. Versions before 2.5.0 cannot detect media generated after that change, and the Favorites (Saved) list stopped receiving new generations for many accounts, so a Favorites scan can come back empty; the All Generated Media source reads the whole library instead. Since September 2026 Grok no longer returns prompts with the media list; 2.5.6 and newer recover each prompt from its conversation. On 12–13 November 2026 Grok folded Imagine into the main Grok app, and versions before 2.6.3 grey out Generate List and Start Download as a result. Use 2.6.3 or newer on any grok.com page (recommended: grok.com/library). Chrome updates extensions automatically; to force it, open chrome://extensions, turn on Developer mode and click Update. In December 2026 Grok limited each account to one generation at a time and changed the post-page editor; use 2.6.9 or newer for Video Gen Queue and HD Upgrade.
 
 ## Guides
 Each guide is also available in Traditional Chinese, Japanese, Korean, Spanish and German under /zh-TW/, /ja/, /ko/, /es/ and /de/.
@@ -45,7 +44,6 @@ Each guide is also available in Traditional Chinese, Japanese, Korean, Spanish a
 - How to Download All Your Grok Imagine Favorites at Once (Whole Library Download): https://grokmedia.kario-studio.com/library-download.html
 - FAQ: https://grokmedia.kario-studio.com/faq.html
 - Stream Capture: https://grokmedia.kario-studio.com/stream-capture.html
-- Story Mode: https://grokmedia.kario-studio.com/story-mode.html
 - Video Gen Queue: https://grokmedia.kario-studio.com/video-gen-queue.html
 - Project Download: https://grokmedia.kario-studio.com/project-download.html
 - Pricing: https://grokmedia.kario-studio.com/pricing.html

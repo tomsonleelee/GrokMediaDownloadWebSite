@@ -816,6 +816,13 @@ document.addEventListener('click', function(e) {
     });
 });
 
+// Kario Image Library footer cross-link
+document.addEventListener('click', function(e) {
+    const link = e.target.closest('a[data-track="kil_footer"]');
+    if (!link) return;
+    Analytics.trackCTA('kil_footer', link.href);
+});
+
 // --- Cross-Domain Linker ---
 // Enables session continuity between grokmedia.kario-studio.com and www.kario-studio.com
 if (typeof gtag === 'function') {

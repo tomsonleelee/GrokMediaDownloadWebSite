@@ -7,17 +7,19 @@
     {
       "source": "/:lang(zh-TW|ja|ko|es|de)/success/",
       "destination": "/:lang/success.html"
-    },
-    {
-      "source": "/pricing/",
-      "destination": "/pricing.html"
-    },
-    {
-      "source": "/:lang(zh-TW|ja|ko|es|de)/pricing/",
-      "destination": "/:lang/pricing.html"
     }
   ],
   "redirects": [
+    {
+      "source": "/pricing/",
+      "destination": "/pricing.html",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(zh-TW|ja|ko|es|de)/pricing/",
+      "destination": "/:lang/pricing.html",
+      "permanent": true
+    },
     {
       "source": "/en",
       "destination": "/",

@@ -1,7 +1,7 @@
 {
   "name": "GrokMediaDownloader - Grok AI Media Management",
   "short_name": "GrokMedia",
-  "description": "The best Chrome extension for Grok AI media management. Features Story Mode Helper, batch downloading, Stream Capture, and HD upgrade.",
+  "description": "The best Chrome extension for Grok AI media management. Features Whole Library Download, batch downloading, Stream Capture, Video Gen Queue, and HD upgrade.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0f172a",
@@ -29,7 +29,7 @@
       "src": "/assets/og-image.jpg",
       "sizes": "1200x630",
       "type": "image/jpeg",
-      "label": "GrokMediaDownloader v2.0 with Story Mode Helper"
+      "label": "GrokMediaDownloader for Grok AI media management"
     }
   ],
   "related_applications": [

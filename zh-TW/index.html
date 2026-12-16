@@ -20,8 +20,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Grok Media Downloader — 批次下載管理 Grok AI 圖片影片 | Chrome 擴充功能</title>
-    <meta name="description" content="批次下載管理 Grok AI 圖片和影片：整庫下載（依對話）、HD（720p）/ 1080p 影片升級、Video Gen Queue 與 Story Mode。免費 Chrome 擴充功能，PRO 只要 $4.99。">
-    <meta name="keywords" content="Grok downloader, 整庫下載, 下載所有 Grok 媒體, 1080p Grok 影片, 對話資料夾, Video Gen Queue, Project Download, Story Mode Helper, Grok 下載器, Chrome extension, batch download, Stream Capture, HD Upgrade">
+    <meta name="description" content="批次下載管理 Grok AI 圖片和影片：整庫下載（依對話）、HD（720p）/ 1080p 影片升級、Video Gen Queue 與 Stream Capture。免費 Chrome 擴充功能，PRO 只要 $4.99。">
+    <meta name="keywords" content="Grok downloader, 整庫下載, 下載所有 Grok 媒體, 1080p Grok 影片, 對話資料夾, Video Gen Queue, Project Download, Grok 下載器, Chrome extension, batch download, Stream Capture, HD Upgrade">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta name="author" content="Kario Studio">
     <meta name="googlebot" content="index, follow">
@@ -42,7 +42,7 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://grokmedia.kario-studio.com/zh-TW/">
     <meta property="og:title" content="Grok Media Downloader — 批次下載管理 Grok AI 圖片影片 | Chrome 擴充功能">
-    <meta property="og:description" content="整庫下載、HD / 1080p 升級、Video Gen Queue 自動影片生成、Project-Based Download 專案管理、Story Mode。管理 Grok AI 媒體的 Chrome 擴充功能。">
+    <meta property="og:description" content="整庫下載、HD / 1080p 升級、Video Gen Queue 自動影片生成、Project-Based Download 專案管理、Stream Capture。管理 Grok AI 媒體的 Chrome 擴充功能。">
     <meta property="og:image" content="https://grokmedia.kario-studio.com/assets/og-image.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -58,7 +58,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://grokmedia.kario-studio.com/">
     <meta name="twitter:title" content="Grok Media Downloader — 批次下載管理 Grok AI 圖片影片 | Chrome 擴充功能">
-    <meta name="twitter:description" content="整庫下載、HD / 1080p 升級、Video Gen Queue、Project Download、Story Mode Helper。">
+    <meta name="twitter:description" content="整庫下載、HD / 1080p 升級、Video Gen Queue、Project Download、Stream Capture。">
     <meta name="twitter:image" content="https://grokmedia.kario-studio.com/assets/og-image.jpg">
 
     <!-- Schema.org - SoftwareApplication -->
@@ -69,10 +69,9 @@
       "name": "GrokMediaDownloader",
       "alternateName": [
         "Grok Media Downloader",
-        "Grok 圖片下載器",
-        "Story Mode Helper"
+        "Grok 圖片下載器"
       ],
-      "description": "Chrome extension for Grok AI media management: Whole Library Download by conversation, batch downloading, HD (720p) / 1080p video upgrade, Story Mode Helper video studio and Stream Capture.",
+      "description": "Chrome extension for Grok AI media management: Whole Library Download by conversation, batch downloading, HD (720p) / 1080p video upgrade, Video Gen Queue and Stream Capture.",
       "operatingSystem": "Chrome",
       "applicationCategory": "UtilitiesApplication",
       "applicationSubCategory": "Browser Extension",
@@ -90,17 +89,10 @@
         "Download Source Selector",
         "Tag-Based Download",
         "Custom Filename Templates",
-        "Frame Lock & Trim",
         "Video Gen Queue",
         "Project-Based Download",
         "Video Generation Modes",
         "System Logging",
-        "Story Mode Helper",
-        "Video Studio",
-        "Storyboard Manager",
-        "Frame Extraction",
-        "Send Frame to Grok",
-        "FFmpeg Merge",
         "Batch Download",
         "Date Filter",
         "Stream Capture",
@@ -128,7 +120,7 @@
       "@type": "WebSite",
       "name": "GrokMediaDownloader",
       "url": "https://grokmedia.kario-studio.com",
-      "description": "Official website for GrokMediaDownloader, a Chrome extension for Grok AI media management with the Story Mode Helper video studio.",
+      "description": "Official website for GrokMediaDownloader, a Chrome extension for Grok AI media management, batch downloads, and automated video generation.",
       "inLanguage": ["en", "zh-TW", "ja", "ko", "es", "de"],
       "publisher": {
         "@type": "Organization",
@@ -408,8 +400,7 @@
                         </div>
                         <div class="p-3 space-y-2 bg-[#F9FAFB]">
                             <div class="flex gap-1.5">
-                                <div class="flex-1 py-1.5 rounded text-center text-xs font-bold text-white" style="background: linear-gradient(135deg, #667eea, #764ba2);">🛠️ Story Mode</div>
-                                <div class="flex-1 py-1.5 rounded text-center text-xs font-bold text-gray-800" style="background: linear-gradient(135deg, #f2994a, #f2c94c);">🎯 Queue</div>
+                                <div class="flex-1 py-1.5 rounded text-center text-xs font-bold text-gray-800" style="background: linear-gradient(135deg, #f2994a, #f2c94c);">🎯 Video Gen Queue</div>
                             </div>
                             <div class="bg-gray-50 rounded-lg p-2.5 text-xs space-y-1">
                                 <div class="flex justify-between text-gray-600"><span>🖼️ Images</span><span class="font-bold text-gray-900">342 / 342 / 0</span></div>
@@ -511,7 +502,7 @@
                         <tr><td class="py-4 px-4 md:px-6">依對話或標籤分資料夾，檔名可含日期、提示詞、ID 與畫質</td><td class="py-4 px-4 md:px-6 text-center text-slate-500">每個檔案都要自己改名</td><td class="py-4 px-4 md:px-6 text-center text-slate-500">檔名隨機</td><td class="py-4 px-4 md:px-6 text-center text-green-400">✓ 命名範本</td></tr>
                         <tr><td class="py-4 px-4 md:px-6">自動略過已下載項目，重新整理後可接續</td><td class="py-4 px-4 md:px-6 text-center text-slate-500">—</td><td class="py-4 px-4 md:px-6 text-center text-slate-500">—</td><td class="py-4 px-4 md:px-6 text-center text-green-400">✓ 依來源記錄下載歷史</td></tr>
                         <tr><td class="py-4 px-4 md:px-6">取得影片的 HD 版本（720p；有 SuperGrok Heavy 可到 1080p），而非預覽畫質</td><td class="py-4 px-4 md:px-6 text-center text-slate-500">手動一個個來</td><td class="py-4 px-4 md:px-6 text-center text-slate-500">預覽畫質</td><td class="py-4 px-4 md:px-6 text-center text-green-400">✓ 批次 HD / 1080p 升級 <span class="ml-1 inline-block align-middle text-[10px] font-bold px-1.5 py-0.5 rounded bg-pink-500/20 text-pink-300">PRO</span></td></tr>
-                        <tr><td class="py-4 px-4 md:px-6">排程生成影片，並將片段合併成故事</td><td class="py-4 px-4 md:px-6 text-center text-slate-500">—</td><td class="py-4 px-4 md:px-6 text-center text-slate-500">—</td><td class="py-4 px-4 md:px-6 text-center text-green-400">✓ Video Gen Queue（免費 50 次）、Story Mode（匯出需 PRO）</td></tr>
+                        <tr><td class="py-4 px-4 md:px-6">背景自動排程生成影片</td><td class="py-4 px-4 md:px-6 text-center text-slate-500">—</td><td class="py-4 px-4 md:px-6 text-center text-slate-500">—</td><td class="py-4 px-4 md:px-6 text-center text-green-400">✓ Video Gen Queue（免費 50 次、PRO 不限次數）</td></tr>
                         <tr><td class="py-4 px-4 md:px-6">媒體保持私密</td><td class="py-4 px-4 md:px-6 text-center text-slate-400">是</td><td class="py-4 px-4 md:px-6 text-center text-slate-500">視擴充功能而定</td><td class="py-4 px-4 md:px-6 text-center text-green-400">✓ 下載在瀏覽器中執行，檔案從 Grok 直接存到你的硬碟；除了 Grok 之外，唯一的伺服器連線是授權檢查（媒體與瀏覽資料都不會離開你的裝置）</td></tr>
                     </tbody>
                 </table>
@@ -971,8 +962,8 @@
                     <div class="w-12 h-12 bg-yellow-500/10 rounded-lg flex items-center justify-center mb-4">
                         <i data-lucide="film" class="text-yellow-400 w-6 h-6"></i>
                     </div>
-                    <h3 class="text-lg font-bold mb-2 text-white" data-i18n="pain_3_title">影片故事創作繁瑣</h3>
-                    <p class="text-slate-400 text-sm" data-i18n="pain_3_desc">想把多個 Grok 生成的影片串成故事？沒有專業工具幾乎無法完成。</p>
+                    <h3 class="text-lg font-bold mb-2 text-white" data-i18n="pain_3_title">逐一生成影片費時費力</h3>
+                    <p class="text-slate-400 text-sm" data-i18n="pain_3_desc">一篇篇手動點選生成並枯等完成，處理大量貼文既耗時又容易中斷。</p>
                 </div>
             </div>
 
@@ -1007,8 +998,8 @@
                     <div class="w-12 h-12 bg-purple-500/20 rounded-lg flex items-center justify-center mb-4">
                         <i data-lucide="clapperboard" class="text-purple-400 w-6 h-6"></i>
                     </div>
-                    <h3 class="text-lg font-bold mb-2 text-white" data-i18n="solution_3_title">Story Mode 影片工作室</h3>
-                    <p class="text-slate-300 text-sm" data-i18n="solution_3_desc">Story Mode Helper 讓您輕鬆編排影片、擷取畫格、生成續集、合併輸出。</p>
+                    <h3 class="text-lg font-bold mb-2 text-white" data-i18n="solution_3_title">完整影片自動化</h3>
+                    <p class="text-slate-300 text-sm" data-i18n="solution_3_desc">Video Gen Queue 自動排程生成、Project Download 依專案整理歸檔，一站搞定。</p>
                 </div>
             </div>
 
@@ -1018,7 +1009,7 @@
                     <i data-lucide="zap" class="text-yellow-400 w-5 h-5"></i>
                     <p class="text-slate-300 text-sm">
                         <span class="font-bold text-white" data-i18n="perf_note_title">內建自動化：</span>
-                        <span data-i18n="perf_note_desc">Story Mode Helper 影片工作室、本地 FFmpeg 合併、畫格擷取續集生成。</span>
+                        <span data-i18n="perf_note_desc">Video Gen Queue 自動排程、Project-Based Download、4 種生成模式、系統日誌。</span>
                     </p>
                 </div>
             </div>

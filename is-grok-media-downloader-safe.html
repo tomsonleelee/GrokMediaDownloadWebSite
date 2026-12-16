@@ -122,7 +122,7 @@
       "name": "Does Grok Media Downloader upload my images or prompts to Kario's servers?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. All scanning, downloading, and Story Mode video merging run locally in your browser. Media goes directly from Grok to your disk."
+        "text": "No. All scanning, downloading, and media processing run locally in your browser. Media goes directly from Grok to your disk."
       }
     },
     {
@@ -217,7 +217,7 @@
             <!-- Short answer -->
             <div class="rounded-2xl border border-emerald-500/30 bg-emerald-500/5 p-6 md:p-8 mb-8">
                 <p class="text-emerald-300 text-sm font-semibold uppercase tracking-wide mb-3">Short answer</p>
-                <p class="text-slate-200 leading-relaxed mb-3"><strong class="text-white font-semibold">Everything runs locally in your browser.</strong> Downloaded images and videos go straight from Grok to your disk, with no analytics or telemetry. Scanning and downloading only send read-only requests to Grok and never delete, unlike, or modify your media.</p><p class="text-slate-200 leading-relaxed mb-3">Only four explicit tools act on your Grok account—and only when you start them yourself: <strong class="text-white font-semibold">Delete Old (PRO)</strong>, <strong class="text-white font-semibold">HD Upgrade (PRO)</strong>, <strong class="text-white font-semibold">Video Gen Queue</strong>, and <strong class="text-white font-semibold">Story Mode’s “Send Frame &amp; Generate Video”</strong>. The extension never modifies Grok tags.</p>
+                <p class="text-slate-200 leading-relaxed mb-3"><strong class="text-white font-semibold">Everything runs locally in your browser.</strong> Downloaded images and videos go straight from Grok to your disk, with no analytics or telemetry. Scanning and downloading only send read-only requests to Grok and never delete, unlike, or modify your media.</p><p class="text-slate-200 leading-relaxed mb-3">Only three explicit tools act on your Grok account—and only when you start them yourself: <strong class="text-white font-semibold">Delete Old (PRO)</strong>, <strong class="text-white font-semibold">HD Upgrade (PRO)</strong>, and <strong class="text-white font-semibold">Video Gen Queue</strong>. The extension never modifies Grok tags.</p>
             </div>
 
             <div class="flex flex-col sm:flex-row gap-4">
@@ -269,8 +269,7 @@
                         <tr class="border-b border-slate-800"><td class="py-3 px-4 text-slate-300 qa-td">🗑️ Delete Old (PRO)</td><td class="py-3 px-4 text-slate-300 qa-td">Permanently deletes Grok-generated items in your chosen date range, only after showing the exact count and asking you to confirm.</td></tr>
                         <tr class="border-b border-slate-800"><td class="py-3 px-4 text-slate-300 qa-td">✨ HD Upgrade (PRO)</td><td class="py-3 px-4 text-slate-300 qa-td">Requests Grok to upscale selected SD videos to HD (720p, or optional 1080p with SuperGrok Heavy).</td></tr>
                         <tr class="border-b border-slate-800"><td class="py-3 px-4 text-slate-300 qa-td">🎬 Video Gen Queue</td><td class="py-3 px-4 text-slate-300 qa-td">Submits video generation requests through Grok’s page (uses your Grok generation quota; if overrides are configured, applies your chosen length, resolution, and prompt).</td></tr>
-                        <tr class="border-b border-slate-800"><td class="py-3 px-4 text-slate-300 qa-td">🎞️ Story Mode (“Send Frame & Generate Video”)</td><td class="py-3 px-4 text-slate-300 qa-td">Uploads the chosen frame image, creates a new post on Grok, and automatically likes that new post.</td></tr>
-                    </tbody>
+                                            </tbody>
                 </table>
             </div>
             <p class="text-slate-300 leading-relaxed mb-4">The extension <strong class="text-white font-semibold">never modifies Grok tags</strong>.</p>
@@ -281,7 +280,7 @@
                 <table class="w-full border-collapse text-sm">
                     <thead><tr class="border-b border-slate-700"><th class="py-3 px-4 text-left text-white font-bold">Manifest field</th><th class="py-3 px-4 text-left text-white font-bold">Declared values & purpose</th></tr></thead>
                     <tbody>
-                        <tr class="border-b border-slate-800"><td class="py-3 px-4 text-slate-300 qa-td"><code class="text-xs font-mono text-emerald-300">permissions</code></td><td class="py-3 px-4 text-slate-300 qa-td"><code class="text-xs font-mono text-slate-200">storage, unlimitedStorage, activeTab, tabs, scripting, downloads, sidePanel, offscreen</code> — save settings &amp; large download history locally, read the active Grok tab, trigger Chrome downloads, run Story Mode’s side panel and in-browser WebAssembly FFmpeg.</td></tr>
+                        <tr class="border-b border-slate-800"><td class="py-3 px-4 text-slate-300 qa-td"><code class="text-xs font-mono text-emerald-300">permissions</code></td><td class="py-3 px-4 text-slate-300 qa-td"><code class="text-xs font-mono text-slate-200">storage, unlimitedStorage, activeTab, tabs, scripting, downloads, sidePanel, offscreen</code> — save settings &amp; large download history locally, read the active Grok tab, trigger Chrome downloads, run the extension’s side panel and in-browser WebAssembly FFmpeg (for legacy Video Studio).</td></tr>
                         <tr class="border-b border-slate-800"><td class="py-3 px-4 text-slate-300 qa-td"><code class="text-xs font-mono text-emerald-300">host_permissions</code></td><td class="py-3 px-4 text-slate-300 qa-td"><code class="text-xs font-mono text-slate-200">https://grok.com/*, https://*.grok.com/*, https://*.x.ai/*, https://api.lemonsqueezy.com/*</code> — access Grok media endpoints and legacy Lemon Squeezy license fallback. (<code class="text-xs font-mono">api.kario-studio.com</code> uses CORS and does not need a host permission.)</td></tr>
                         <tr class="border-b border-slate-800"><td class="py-3 px-4 text-slate-300 qa-td"><code class="text-xs font-mono text-emerald-300">content_scripts</code></td><td class="py-3 px-4 text-slate-300 qa-td">Matches <code class="text-xs font-mono text-slate-200">https://grok.com/*</code> only. No optional permissions and no <code class="text-xs font-mono text-slate-200">externally_connectable</code>.</td></tr>
                     </tbody>
@@ -298,7 +297,7 @@
             <div class="space-y-4">
                 <div class="bg-slate-900 rounded-xl border border-slate-800 p-6">
                     <h3 class="text-lg font-semibold text-white mb-2">Does Grok Media Downloader upload my images or prompts to Kario&#x27;s servers?</h3>
-                    <p class="text-slate-400 leading-relaxed">No. All scanning, downloading, and Story Mode video merging run locally in your browser. Media goes directly from Grok to your disk.</p>
+                    <p class="text-slate-400 leading-relaxed">No. All scanning, downloading, and media processing run locally in your browser. Media goes directly from Grok to your disk.</p>
                 </div>
                 <div class="bg-slate-900 rounded-xl border border-slate-800 p-6">
                     <h3 class="text-lg font-semibold text-white mb-2">Can downloading accidentally delete items from my Grok account?</h3>

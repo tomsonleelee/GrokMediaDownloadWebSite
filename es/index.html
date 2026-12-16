@@ -20,8 +20,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Grok Media Downloader — Descarga y gestiona imágenes y videos de Grok AI en lote | Extensión de Chrome</title>
-    <meta name="description" content="Descarga y gestiona imágenes y videos de Grok AI en lote: Whole Library Download por conversación, mejora de video a HD (720p) / 1080p, Video Gen Queue y Story Mode. Extensión de Chrome gratuita con opción PRO de $4.99.">
-    <meta name="keywords" content="descargador de Grok, descargar toda la biblioteca, descargar todos los medios de Grok, video Grok 1080p, carpetas por conversación, Story Mode Helper, Video Studio, Storyboard, extracción de fotogramas, FFmpeg, extensión de Chrome, descarga en lote, Stream Capture, HD Upgrade, video Grok AI">
+    <meta name="description" content="Descarga y gestiona imágenes y videos de Grok AI en lote: Whole Library Download por conversación, mejora de video a HD (720p) / 1080p, Video Gen Queue y Stream Capture. Extensión de Chrome gratuita con opción PRO de $4.99.">
+    <meta name="keywords" content="descargador de Grok, descargar toda la biblioteca, descargar todos los medios de Grok, video Grok 1080p, carpetas por conversación, Video Gen Queue, Project Download, extensión de Chrome, descarga en lote, Stream Capture, HD Upgrade, video Grok AI">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta name="author" content="Kario Studio">
     <meta name="googlebot" content="index, follow">
@@ -42,7 +42,7 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://grokmedia.kario-studio.com/es/">
     <meta property="og:title" content="Grok Media Downloader — Descarga y gestiona medios de Grok AI en lote | Extensión de Chrome">
-    <meta property="og:description" content="Whole Library Download, mejora a HD / 1080p, generación automática de videos con Video Gen Queue, Project-Based Download y Story Mode. Una extensión de Chrome para gestionar tus medios de Grok AI.">
+    <meta property="og:description" content="Whole Library Download, mejora a HD / 1080p, generación automática de videos con Video Gen Queue, Project-Based Download y Stream Capture. Una extensión de Chrome para gestionar tus medios de Grok AI.">
     <meta property="og:image" content="https://grokmedia.kario-studio.com/assets/og-image.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -58,7 +58,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://grokmedia.kario-studio.com/es/">
     <meta name="twitter:title" content="Grok Media Downloader — Descarga y gestiona medios de Grok AI en lote | Extensión de Chrome">
-    <meta name="twitter:description" content="Whole Library Download, mejora a HD / 1080p, Video Gen Queue, Project Download y Story Mode Helper.">
+    <meta name="twitter:description" content="Whole Library Download, mejora a HD / 1080p, Video Gen Queue, Project Download y Stream Capture.">
     <meta name="twitter:image" content="https://grokmedia.kario-studio.com/assets/og-image.jpg">
 
     <!-- Schema.org - SoftwareApplication -->
@@ -67,8 +67,8 @@
       "@context": "https://schema.org",
       "@type": "SoftwareApplication",
       "name": "GrokMediaDownloader",
-      "alternateName": ["Grok Media Downloader", "Grok 圖片下載器", "Story Mode Helper"],
-      "description": "Extensión de Chrome para gestionar medios de Grok AI: Whole Library Download por conversación, descarga en lote, mejora de video a HD (720p) / 1080p, el estudio de video Story Mode Helper y Stream Capture.",
+      "alternateName": ["Grok Media Downloader", "Grok 圖片下載器"],
+      "description": "Extensión de Chrome para gestionar medios de Grok AI: Whole Library Download por conversación, descarga en lote, mejora de video a HD (720p) / 1080p, Video Gen Queue y Stream Capture.",
       "operatingSystem": "Chrome",
       "applicationCategory": "UtilitiesApplication",
       "applicationSubCategory": "Browser Extension",
@@ -79,7 +79,7 @@
       "sameAs": "https://chromewebstore.google.com/detail/grok-media-downloader/niebmpjbnghbfnjbbeajlndkjpgpamhi",
       "downloadUrl": "https://chromewebstore.google.com/detail/grok-media-downloader/niebmpjbnghbfnjbbeajlndkjpgpamhi",
       "screenshot": "https://grokmedia.kario-studio.com/assets/og-image.jpg",
-      "featureList": ["Whole Library Download", "Carpetas por conversación", "Mejora de video a 1080p", "Selector de origen de descarga", "Descarga por etiquetas", "Plantillas de nombre de archivo personalizadas", "Bloqueo de fotograma y recorte", "Video Gen Queue", "Project-Based Download", "Modos de generación de video", "Registro del sistema", "Story Mode Helper", "Video Studio", "Gestor de storyboard", "Extracción de fotogramas", "Enviar fotograma a Grok", "Unión con FFmpeg", "Descarga en lote", "Filtro por fecha", "Stream Capture", "HD Upgrade"],
+      "featureList": ["Whole Library Download", "Carpetas por conversación", "Mejora de video a 1080p", "Selector de origen de descarga", "Descarga por etiquetas", "Plantillas de nombre de archivo personalizadas", "Video Gen Queue", "Project-Based Download", "Modos de generación de video", "Registro del sistema", "Descarga en lote", "Filtro por fecha", "Stream Capture", "HD Upgrade"],
       "offers": {
         "@type": "Offer",
         "price": "4.99",
@@ -102,7 +102,7 @@
       "@type": "WebSite",
       "name": "GrokMediaDownloader",
       "url": "https://grokmedia.kario-studio.com",
-      "description": "Sitio oficial de GrokMediaDownloader, una extensión de Chrome para gestionar medios de Grok AI, con el estudio de video Story Mode Helper.",
+      "description": "Sitio oficial de GrokMediaDownloader, una extensión de Chrome para gestionar medios de Grok AI, descargas en lote y generación automática de videos.",
       "inLanguage": ["en", "zh-TW", "ja", "ko", "es", "de"],
       "publisher": {
         "@type": "Organization",
@@ -380,8 +380,7 @@
                         </div>
                         <div class="p-3 space-y-2 bg-[#F9FAFB]">
                             <div class="flex gap-1.5">
-                                <div class="flex-1 py-1.5 rounded text-center text-xs font-bold text-white" style="background: linear-gradient(135deg, #667eea, #764ba2);">🛠️ Story Mode</div>
-                                <div class="flex-1 py-1.5 rounded text-center text-xs font-bold text-gray-800" style="background: linear-gradient(135deg, #f2994a, #f2c94c);">🎯 Cola</div>
+                                <div class="flex-1 py-1.5 rounded text-center text-xs font-bold text-gray-800" style="background: linear-gradient(135deg, #f2994a, #f2c94c);">🎯 Video Gen Queue</div>
                             </div>
                             <div class="bg-gray-50 rounded-lg p-2.5 text-xs space-y-1">
                                 <div class="flex justify-between text-gray-600"><span>🖼️ Imágenes</span><span class="font-bold text-gray-900">342 / 342 / 0</span></div>
@@ -483,7 +482,7 @@
                         <tr><td class="py-4 px-4 md:px-6">Carpetas por conversación o etiqueta, nombres de archivo con fecha, prompt, ID y calidad</td><td class="py-4 px-4 md:px-6 text-center text-slate-500">Renombras cada archivo</td><td class="py-4 px-4 md:px-6 text-center text-slate-500">Nombres de archivo aleatorios</td><td class="py-4 px-4 md:px-6 text-center text-green-400">✓ Plantillas</td></tr>
                         <tr><td class="py-4 px-4 md:px-6">Omite lo que ya descargaste y continúa tras recargar la página</td><td class="py-4 px-4 md:px-6 text-center text-slate-500">—</td><td class="py-4 px-4 md:px-6 text-center text-slate-500">—</td><td class="py-4 px-4 md:px-6 text-center text-green-400">✓ Historial por fuente</td></tr>
                         <tr><td class="py-4 px-4 md:px-6">Obtiene la versión HD de los videos (720p, o 1080p con SuperGrok Heavy), no la vista previa</td><td class="py-4 px-4 md:px-6 text-center text-slate-500">Manual, de uno en uno</td><td class="py-4 px-4 md:px-6 text-center text-slate-500">Calidad de vista previa</td><td class="py-4 px-4 md:px-6 text-center text-green-400">✓ Mejora por lotes a HD / 1080p <span class="ml-1 inline-block align-middle text-[10px] font-bold px-1.5 py-0.5 rounded bg-pink-500/20 text-pink-300">PRO</span></td></tr>
-                        <tr><td class="py-4 px-4 md:px-6">Pone en cola la generación de videos y une clips en una historia</td><td class="py-4 px-4 md:px-6 text-center text-slate-500">—</td><td class="py-4 px-4 md:px-6 text-center text-slate-500">—</td><td class="py-4 px-4 md:px-6 text-center text-green-400">✓ Video Gen Queue (gratis: 50 usos), Story Mode (exportar requiere PRO)</td></tr>
+                        <tr><td class="py-4 px-4 md:px-6">Automatiza la generación de videos en segundo plano</td><td class="py-4 px-4 md:px-6 text-center text-slate-500">—</td><td class="py-4 px-4 md:px-6 text-center text-slate-500">—</td><td class="py-4 px-4 md:px-6 text-center text-green-400">✓ Video Gen Queue (gratis: 50 usos; PRO: ilimitado)</td></tr>
                         <tr><td class="py-4 px-4 md:px-6">Mantiene tus medios en privado</td><td class="py-4 px-4 md:px-6 text-center text-slate-400">Sí</td><td class="py-4 px-4 md:px-6 text-center text-slate-500">Depende de la extensión</td><td class="py-4 px-4 md:px-6 text-center text-green-400">✓ Las descargas se hacen en tu navegador y van directo de Grok a tu disco; aparte de Grok, la única llamada a un servidor es la comprobación de licencia (ningún medio ni dato de navegación sale de tu dispositivo)</td></tr>
                     </tbody>
                 </table>
@@ -937,8 +936,8 @@
                     <div class="w-12 h-12 bg-yellow-500/10 rounded-lg flex items-center justify-center mb-4">
                         <i data-lucide="film" class="text-yellow-400 w-6 h-6"></i>
                     </div>
-                    <h3 class="text-lg font-bold mb-2 text-white" data-i18n="pain_3_title">Crear historias en video es complicado</h3>
-                    <p class="text-slate-400 text-sm" data-i18n="pain_3_desc">¿Quieres encadenar varios videos de Grok en una historia? Casi imposible sin herramientas profesionales.</p>
+                    <h3 class="text-lg font-bold mb-2 text-white" data-i18n="pain_3_title">Generar videos manualmente es tedioso</h3>
+                    <p class="text-slate-400 text-sm" data-i18n="pain_3_desc">Generar videos publicación por publicación y esperar a que termine cada uno consume horas.</p>
                 </div>
             </div>
 
@@ -974,7 +973,7 @@
                         <i data-lucide="clapperboard" class="text-purple-400 w-6 h-6"></i>
                     </div>
                     <h3 class="text-lg font-bold mb-2 text-white" data-i18n="solution_3_title">Automatización total del video</h3>
-                    <p class="text-slate-300 text-sm" data-i18n="solution_3_desc">Video Gen Queue para programar automáticamente, Story Mode para editar y unir, Project Download para una gestión organizada: todo en uno.</p>
+                    <p class="text-slate-300 text-sm" data-i18n="solution_3_desc">Video Gen Queue para programar automáticamente y Project Download para una gestión organizada: todo en uno.</p>
                 </div>
             </div>
 

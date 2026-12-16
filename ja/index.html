@@ -20,8 +20,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Grok 画像・動画 一括ダウンロード | GrokMediaDownloader - Chrome拡張機能</title>
-    <meta name="description" content="Grok AIの画像と動画を一括ダウンロード・管理。ライブラリ全体ダウンロード（会話別）、HD（720p）/ 1080pアップグレード、Video Gen Queue、Story Modeに対応。無料Chrome拡張機能、PRO $4.99。">
-    <meta name="keywords" content="Grok downloader, ライブラリ全体ダウンロード, Grokメディア一括保存, 1080p Grok動画, 会話別フォルダ, Story Mode Helper, Video Studio, Grok ダウンローダー, Chrome 拡張機能, 一括ダウンロード, Stream Capture, HD Upgrade">
+    <meta name="description" content="Grok AIの画像と動画を一括ダウンロード・管理。ライブラリ全体ダウンロード（会話別）、HD（720p）/ 1080pアップグレード、Video Gen Queue、Stream Captureに対応。無料Chrome拡張機能、PRO $4.99。">
+    <meta name="keywords" content="Grok downloader, ライブラリ全体ダウンロード, Grokメディア一括保存, 1080p Grok動画, 会話別フォルダ, Video Gen Queue, Project Download, Grok ダウンローダー, Chrome 拡張機能, 一括ダウンロード, Stream Capture, HD Upgrade">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta name="author" content="Kario Studio">
     <meta name="googlebot" content="index, follow">
@@ -42,7 +42,7 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://grokmedia.kario-studio.com/ja/">
     <meta property="og:title" content="Grok 画像・動画 一括ダウンロード | GrokMediaDownloader">
-    <meta property="og:description" content="Grok AIで生成した画像・動画を一括ダウンロード。自動生成キュー、動画編集、HDアップグレード対応のChrome拡張機能。">
+    <meta property="og:description" content="Grok AIで生成した画像・動画を一括ダウンロード。自動生成キュー、Stream Capture、HDアップグレード対応のChrome拡張機能。">
     <meta property="og:image" content="https://grokmedia.kario-studio.com/assets/og-image.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -58,7 +58,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://grokmedia.kario-studio.com/ja/">
     <meta name="twitter:title" content="Grok 画像・動画 一括ダウンロード | GrokMediaDownloader">
-    <meta name="twitter:description" content="Grok AIで生成した画像・動画を一括ダウンロード。自動生成キュー、動画編集、HDアップグレード対応のChrome拡張機能。">
+    <meta name="twitter:description" content="Grok AIで生成した画像・動画を一括ダウンロード。自動生成キュー、Stream Capture、HDアップグレード対応のChrome拡張機能。">
     <meta name="twitter:image" content="https://grokmedia.kario-studio.com/assets/og-image.jpg">
 
     <!-- Schema.org - SoftwareApplication -->
@@ -69,10 +69,9 @@
       "name": "GrokMediaDownloader",
       "alternateName": [
         "Grok Media Downloader",
-        "Grok 圖片下載器",
-        "Story Mode Helper"
+        "Grok 圖片下載器"
       ],
-      "description": "Chrome extension for Grok AI media management: Whole Library Download by conversation, batch downloading, HD (720p) / 1080p video upgrade, Story Mode Helper video studio and Stream Capture.",
+      "description": "Chrome extension for Grok AI media management: Whole Library Download by conversation, batch downloading, HD (720p) / 1080p video upgrade, Video Gen Queue and Stream Capture.",
       "operatingSystem": "Chrome",
       "applicationCategory": "UtilitiesApplication",
       "applicationSubCategory": "Browser Extension",
@@ -90,17 +89,10 @@
         "Download Source Selector",
         "Tag-Based Download",
         "Custom Filename Templates",
-        "Frame Lock & Trim",
         "Video Gen Queue",
         "Project-Based Download",
         "Video Generation Modes",
         "System Logging",
-        "Story Mode Helper",
-        "Video Studio",
-        "Storyboard Manager",
-        "Frame Extraction",
-        "Send Frame to Grok",
-        "FFmpeg Merge",
         "Batch Download",
         "Date Filter",
         "Stream Capture",
@@ -128,7 +120,7 @@
       "@type": "WebSite",
       "name": "GrokMediaDownloader",
       "url": "https://grokmedia.kario-studio.com",
-      "description": "Official website for GrokMediaDownloader, a Chrome extension for Grok AI media management with the Story Mode Helper video studio.",
+      "description": "Official website for GrokMediaDownloader, a Chrome extension for Grok AI media management, batch downloads, and automated video generation.",
       "inLanguage": ["en", "zh-TW", "ja", "ko", "es", "de"],
       "publisher": {
         "@type": "Organization",
@@ -406,8 +398,7 @@
                         </div>
                         <div class="p-3 space-y-2 bg-[#F9FAFB]">
                             <div class="flex gap-1.5">
-                                <div class="flex-1 py-1.5 rounded text-center text-xs font-bold text-white" style="background: linear-gradient(135deg, #667eea, #764ba2);">🛠️ Story Mode</div>
-                                <div class="flex-1 py-1.5 rounded text-center text-xs font-bold text-gray-800" style="background: linear-gradient(135deg, #f2994a, #f2c94c);">🎯 Queue</div>
+                                <div class="flex-1 py-1.5 rounded text-center text-xs font-bold text-gray-800" style="background: linear-gradient(135deg, #f2994a, #f2c94c);">🎯 Video Gen Queue</div>
                             </div>
                             <div class="bg-gray-50 rounded-lg p-2.5 text-xs space-y-1">
                                 <div class="flex justify-between text-gray-600"><span>🖼️ Images</span><span class="font-bold text-gray-900">342 / 342 / 0</span></div>
@@ -509,7 +500,7 @@
                         <tr><td class="py-4 px-4 md:px-6">会話・タグ別フォルダ、日付・プロンプト・ID・画質からファイル名を生成</td><td class="py-4 px-4 md:px-6 text-center text-slate-500">すべて手動でリネーム</td><td class="py-4 px-4 md:px-6 text-center text-slate-500">ランダムなファイル名</td><td class="py-4 px-4 md:px-6 text-center text-green-400">✓ テンプレート</td></tr>
                         <tr><td class="py-4 px-4 md:px-6">ダウンロード済みはスキップ、再読み込み後も再開</td><td class="py-4 px-4 md:px-6 text-center text-slate-500">—</td><td class="py-4 px-4 md:px-6 text-center text-slate-500">—</td><td class="py-4 px-4 md:px-6 text-center text-green-400">✓ ソースごとの履歴</td></tr>
                         <tr><td class="py-4 px-4 md:px-6">プレビューではなくHD版（720p、SuperGrok Heavyなら1080p）の動画を取得</td><td class="py-4 px-4 md:px-6 text-center text-slate-500">1件ずつ手作業</td><td class="py-4 px-4 md:px-6 text-center text-slate-500">プレビュー画質</td><td class="py-4 px-4 md:px-6 text-center text-green-400">✓ HD / 1080p一括アップグレード <span class="ml-1 inline-block align-middle text-[10px] font-bold px-1.5 py-0.5 rounded bg-pink-500/20 text-pink-300">PRO</span></td></tr>
-                        <tr><td class="py-4 px-4 md:px-6">動画生成をキューに入れ、クリップを1本のストーリーに結合</td><td class="py-4 px-4 md:px-6 text-center text-slate-500">—</td><td class="py-4 px-4 md:px-6 text-center text-slate-500">—</td><td class="py-4 px-4 md:px-6 text-center text-green-400">✓ Video Gen Queue（無料は50回）、Story Mode（書き出しはPRO）</td></tr>
+                        <tr><td class="py-4 px-4 md:px-6">バックグラウンドで動画生成を自動スケジュール</td><td class="py-4 px-4 md:px-6 text-center text-slate-500">—</td><td class="py-4 px-4 md:px-6 text-center text-slate-500">—</td><td class="py-4 px-4 md:px-6 text-center text-green-400">✓ Video Gen Queue（無料は50回、PROは無制限）</td></tr>
                         <tr><td class="py-4 px-4 md:px-6">メディアをプライベートに保つ</td><td class="py-4 px-4 md:px-6 text-center text-slate-400">はい</td><td class="py-4 px-4 md:px-6 text-center text-slate-500">拡張機能による</td><td class="py-4 px-4 md:px-6 text-center text-green-400">✓ ダウンロードはブラウザ内で行われ、ファイルは Grok から直接ディスクへ保存。Grok 以外のサーバー通信はライセンス確認のみ（メディアや閲覧データは端末の外に出ません）</td></tr>
                     </tbody>
                 </table>
@@ -963,8 +954,8 @@
                     <div class="w-12 h-12 bg-yellow-500/10 rounded-lg flex items-center justify-center mb-4">
                         <i data-lucide="film" class="text-yellow-400 w-6 h-6"></i>
                     </div>
-                    <h3 class="text-lg font-bold mb-2 text-white" data-i18n="pain_3_title">動画ストーリー制作が複雑</h3>
-                    <p class="text-slate-400 text-sm" data-i18n="pain_3_desc">複数のGrok動画をストーリーにしたい？専門ツールなしではほぼ不可能です。</p>
+                    <h3 class="text-lg font-bold mb-2 text-white" data-i18n="pain_3_title">手動での動画生成は手間がかかる</h3>
+                    <p class="text-slate-400 text-sm" data-i18n="pain_3_desc">1件ずつ手動で動画生成を実行して待ち続けるのは、件数が増えるほど大変です。</p>
                 </div>
             </div>
 
@@ -1000,7 +991,7 @@
                         <i data-lucide="clapperboard" class="text-purple-400 w-6 h-6"></i>
                     </div>
                     <h3 class="text-lg font-bold mb-2 text-white" data-i18n="solution_3_title">動画制作の完全自動化</h3>
-                    <p class="text-slate-300 text-sm" data-i18n="solution_3_desc">Video Gen Queueで自動スケジュール、Story Modeで編集・マージ、Project Downloadで整理整頓—オールインワン。</p>
+                    <p class="text-slate-300 text-sm" data-i18n="solution_3_desc">Video Gen Queueで自動スケジュール、Project Downloadで整理整頓—オールインワン。</p>
                 </div>
             </div>
 

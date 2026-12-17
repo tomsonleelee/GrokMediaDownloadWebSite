@@ -61,69 +61,75 @@
 
     <!-- Schema.org -->
     <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
     {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
+      "@context": "https://schema.org",
+      "@graph": [
         {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Grok Media Manager",
-          "item": "https://grokmedia.kario-studio.com/manager/ja/"
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Grok Media Manager",
+              "item": "https://grokmedia.kario-studio.com/manager/ja/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "ガイド",
+              "item": "https://grokmedia.kario-studio.com/manager/ja/guides/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Grok Media Manager でメディアフォルダが開けない・選択できない時の対処法",
+              "item": "https://grokmedia.kario-studio.com/manager/ja/guides/media-folder-not-opening/"
+            }
+          ]
         },
         {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Grok Media Manager でメディアフォルダが開けない・選択できない時の対処法",
-          "item": "https://grokmedia.kario-studio.com/manager/ja/guides/media-folder-not-opening/"
-        }
-      ]
-    },
-    {
-      "@type": "Article",
-      "headline": "Grok Media Manager でメディアフォルダが開けない・選択できない時の対処法",
-      "description": "Brave の File System Access API 有効化、Chrome でのフォルダ権限エラー解消、保存フォルダ構成を解説します。",
-      "image": "https://grokmedia.kario-studio.com/assets/og-manager.jpg",
-      "inLanguage": "ja",
-      "datePublished": "2026-12-13",
-      "dateModified": "2026-12-13",
-      "author": {
-        "@type": "Organization",
-        "name": "Kario Studio",
-        "url": "https://www.kario-studio.com"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "Kario LLC",
-        "url": "https://www.kario-studio.com"
-      },
-      "mainEntityOfPage": "https://grokmedia.kario-studio.com/manager/ja/guides/media-folder-not-opening/"
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Brave で (TypeError) と出た理由は？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Brave は既定で File System Access API がオフのためです。brave://flags/#file-system-access-api を有効にして再起動してください。"
-          }
+          "@type": "Article",
+          "headline": "Grok Media Manager でメディアフォルダが開けない・選択できない時の対処法",
+          "description": "Brave の File System Access API 有効化、Chrome でのフォルダ権限エラー解消、保存フォルダ構成を解説します。",
+          "image": "https://grokmedia.kario-studio.com/assets/og-manager.jpg",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-13",
+          "dateModified": "2026-12-13",
+          "author": {
+            "@type": "Organization",
+            "name": "Kario Studio",
+            "url": "https://www.kario-studio.com"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Kario LLC",
+            "url": "https://www.kario-studio.com"
+          },
+          "mainEntityOfPage": "https://grokmedia.kario-studio.com/manager/ja/guides/media-folder-not-opening/"
         },
         {
-          "@type": "Question",
-          "name": "メディアフォルダなしでもダウンロードできますか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "はい。通常の Download ボタンはメディアフォルダ不要で無料版でも使えます。"
-          }
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Brave で (TypeError) と出た理由は？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Brave は既定で File System Access API がオフのためです。brave://flags/#file-system-access-api を有効にして再起動してください。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "メディアフォルダなしでもダウンロードできますか？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "はい。通常の Download ボタンはメディアフォルダ不要で無料版でも使えます。"
+              }
+            }
+          ]
         }
       ]
     }
-  ]
-}
     </script>
 
     <!-- Fonts -->
@@ -171,6 +177,7 @@
                 <div class="hidden md:flex items-center gap-5 text-sm font-medium text-slate-300">
                     <a href="/manager/ja/#features" class="hover:text-white">機能</a>
                     <a href="/manager/ja/#how" class="hover:text-white">使い方</a>
+                    <a href="/manager/ja/guides/" class="accent font-semibold">ガイド</a>
                     <a href="/manager/privacy.html" class="hover:text-white">プライバシーポリシー</a>
                     <a href="/manager/ja/#pricing" class="hover:text-white">料金</a>
                     <a href="/manager/ja/#faq" class="hover:text-white">よくある質問</a>
@@ -191,7 +198,7 @@
             <nav aria-label="Breadcrumb" class="text-sm text-slate-400 mb-6">
                 <a href="/manager/ja/" class="hover:text-white">Grok Media Manager</a>
                 <span class="px-2 text-slate-600">/</span>
-                <span class="text-slate-300">ガイド</span>
+                <a href="/manager/ja/guides/" class="hover:text-white">ガイド</a>
             </nav>
 
             <header class="mb-10">
@@ -293,6 +300,7 @@
                 <p>© 2026 <a href="https://www.kario-studio.com" target="_blank" rel="noopener noreferrer" class="hover:text-white">Kario LLC</a> · Grok Media Manager は xAI または Grok と提携していません。</p>
                 <nav class="flex flex-wrap gap-x-5 gap-y-2" aria-label="Footer">
                     <a href="/manager/ja/" class="hover:text-white">Grok Media Manager</a>
+                    <a href="/manager/ja/guides/" class="hover:text-white">ガイド</a>
                     <a href="/manager/privacy.html" class="hover:text-white">プライバシーポリシー</a>
                     <a href="/manager/ja/#pricing" class="hover:text-white">料金</a>
                     <a href="/ja/support.html?product=gmm" class="hover:text-white">サポート</a>

@@ -26,6 +26,16 @@
     <!-- Canonical -->
     <link rel="canonical" href="https://grokmedia.kario-studio.com/manager/guides/organize-grok-imagine-images/">
 
+    <!-- Hreflang -->
+    <link rel="alternate" hreflang="en" href="https://grokmedia.kario-studio.com/manager/guides/organize-grok-imagine-images/">
+    <link rel="alternate" hreflang="zh-TW" href="https://grokmedia.kario-studio.com/manager/zh-TW/guides/organize-grok-imagine-images/">
+    <link rel="alternate" hreflang="zh-CN" href="https://grokmedia.kario-studio.com/manager/zh-CN/guides/organize-grok-imagine-images/">
+    <link rel="alternate" hreflang="ja" href="https://grokmedia.kario-studio.com/manager/ja/guides/organize-grok-imagine-images/">
+    <link rel="alternate" hreflang="ko" href="https://grokmedia.kario-studio.com/manager/ko/guides/organize-grok-imagine-images/">
+    <link rel="alternate" hreflang="es" href="https://grokmedia.kario-studio.com/manager/es/guides/organize-grok-imagine-images/">
+    <link rel="alternate" hreflang="de" href="https://grokmedia.kario-studio.com/manager/de/guides/organize-grok-imagine-images/">
+    <link rel="alternate" hreflang="x-default" href="https://grokmedia.kario-studio.com/manager/guides/organize-grok-imagine-images/">
+
     <!-- Open Graph -->
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://grokmedia.kario-studio.com/manager/guides/organize-grok-imagine-images/">
@@ -36,14 +46,20 @@
     <meta property="og:image:height" content="630">
     <meta property="og:image:type" content="image/jpeg">
     <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="zh_TW">
+    <meta property="og:locale:alternate" content="zh_CN">
+    <meta property="og:locale:alternate" content="ja_JP">
+    <meta property="og:locale:alternate" content="ko_KR">
+    <meta property="og:locale:alternate" content="es_ES">
+    <meta property="og:locale:alternate" content="de_DE">
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="How to organize your Grok Imagine images — Grok Media Manager">
-    <meta name="twitter:description" content="Sync, tag, categorize, rate, and organize your Grok Imagine images in about five minutes with Grok Media Manager.">
+    <meta name="twitter:description" content="A five-minute setup guide to organize your Grok Imagine images and videos with Grok Media Manager: sync, tag, categorize, rate, and view your library.">
     <meta name="twitter:image" content="https://grokmedia.kario-studio.com/assets/og-manager.jpg">
 
-    <!-- Schema.org - BreadcrumbList & Article -->
+    <!-- Schema.org -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -51,8 +67,24 @@
         {
           "@type": "BreadcrumbList",
           "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "Grok Media Manager", "item": "https://grokmedia.kario-studio.com/manager/" },
-            { "@type": "ListItem", "position": 2, "name": "How to organize your Grok Imagine images", "item": "https://grokmedia.kario-studio.com/manager/guides/organize-grok-imagine-images/" }
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Grok Media Manager",
+              "item": "https://grokmedia.kario-studio.com/manager/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Guides",
+              "item": "https://grokmedia.kario-studio.com/manager/guides/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "How to organize your Grok Imagine images",
+              "item": "https://grokmedia.kario-studio.com/manager/guides/organize-grok-imagine-images/"
+            }
           ]
         },
         {
@@ -62,9 +94,20 @@
           "image": "https://grokmedia.kario-studio.com/assets/og-manager.jpg",
           "inLanguage": "en",
           "datePublished": "2026-12-05",
-          "dateModified": "2026-12-05",
-          "author": { "@type": "Organization", "name": "Kario Studio", "url": "https://www.kario-studio.com" },
-          "publisher": { "@type": "Organization", "name": "Kario LLC", "url": "https://www.kario-studio.com" },
+          "dateModified": "2026-12-17",
+          "author": {
+            "@type": "Organization",
+            "name": "Kario Studio",
+            "url": "https://www.kario-studio.com"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Kario LLC",
+            "url": "https://www.kario-studio.com",
+            "sameAs": [
+              "https://www.youtube.com/channel/UC6NGygwkySafZL4hc-MRU-Q"
+            ]
+          },
           "mainEntityOfPage": "https://grokmedia.kario-studio.com/manager/guides/organize-grok-imagine-images/"
         }
       ]
@@ -74,7 +117,7 @@
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
 
     <link rel="icon" href="/assets/manager/gmm-favicon.ico" sizes="any">
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/manager/gmm-favicon-32.png">
@@ -91,11 +134,16 @@
             --gmm-accent-deep: #E8B92F;
             --gmm-ink: #0b0f1a;
         }
-        body { font-family: 'Inter', 'Noto Sans TC', 'Noto Sans JP', sans-serif; scroll-behavior: smooth; }
+        body { font-family: 'Inter', 'Noto Sans TC', 'Noto Sans SC', 'Noto Sans JP', sans-serif; scroll-behavior: smooth; }
         .accent { color: var(--gmm-accent); }
         .btn-accent { background: var(--gmm-accent); color: var(--gmm-ink); }
         .btn-accent:hover { background: var(--gmm-accent-deep); }
         .ui { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; padding: 1px 6px; border-radius: 4px; background: #1e293b; color: #e2e8f0; white-space: nowrap; }
+        .gmm-lang-select { background: #0f172a; color: #e2e8f0; border: 1px solid #334155; border-radius: 8px; padding: 4px 8px; font-size: 13px; }
+        .guide-card { transition: border-color .15s ease; }
+        .guide-card:hover { border-color: rgba(245, 197, 66, 0.55); }
+        .guide-card:hover .guide-title { color: #fde047; }
+        .video-pill { position: absolute; bottom: 0.75rem; right: 0.75rem; }
     </style>
 </head>
 
@@ -110,16 +158,19 @@
                     <span class="w-8 h-8 rounded-lg flex items-center justify-center btn-accent shadow-lg shadow-yellow-500/10"><i data-lucide="layout-grid" class="w-5 h-5"></i></span>
                     <span class="font-bold text-lg tracking-tight">Grok Media Manager</span>
                 </a>
-                <div class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-300">
+                <div class="hidden md:flex items-center gap-5 text-sm font-medium text-slate-300">
                     <a href="/manager/#features" class="hover:text-white">Features</a>
                     <a href="/manager/#how" class="hover:text-white">How it works</a>
+                    <a href="/manager/guides/" class="accent font-semibold">Guides</a>
                     <a href="/manager/privacy.html" class="hover:text-white">Privacy policy</a>
                     <a href="/manager/#pricing" class="hover:text-white">Pricing</a>
                     <a href="/manager/#faq" class="hover:text-white">FAQ</a>
                     <a href="/support.html?product=gmm" class="hover:text-white">Support</a>
+                    <select class="gmm-lang-select" aria-label="Language" onchange="if(this.value)location.href=this.value"><option value="/manager/guides/organize-grok-imagine-images/" selected>English</option><option value="/manager/zh-TW/guides/organize-grok-imagine-images/">繁體中文</option><option value="/manager/zh-CN/guides/organize-grok-imagine-images/">简体中文</option><option value="/manager/ja/guides/organize-grok-imagine-images/">日本語</option><option value="/manager/ko/guides/organize-grok-imagine-images/">한국어</option><option value="/manager/es/guides/organize-grok-imagine-images/">Español</option><option value="/manager/de/guides/organize-grok-imagine-images/">Deutsch</option></select>
                     <a href="/" class="text-slate-500 hover:text-slate-300" title="The sister extension: a downloader">Grok Media Downloader</a>
                 </div>
-                <div class="md:hidden flex items-center gap-4">
+                <div class="md:hidden flex items-center gap-3">
+                    <select class="gmm-lang-select" aria-label="Language" onchange="if(this.value)location.href=this.value"><option value="/manager/guides/organize-grok-imagine-images/" selected>English</option><option value="/manager/zh-TW/guides/organize-grok-imagine-images/">繁體中文</option><option value="/manager/zh-CN/guides/organize-grok-imagine-images/">简体中文</option><option value="/manager/ja/guides/organize-grok-imagine-images/">日本語</option><option value="/manager/ko/guides/organize-grok-imagine-images/">한국어</option><option value="/manager/es/guides/organize-grok-imagine-images/">Español</option><option value="/manager/de/guides/organize-grok-imagine-images/">Deutsch</option></select>
                     <a href="/manager/" class="text-sm font-semibold accent">Overview</a>
                 </div>
             </div>
@@ -130,8 +181,8 @@
         <article class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
             <nav aria-label="Breadcrumb" class="text-sm text-slate-400 mb-6">
                 <a href="/manager/" class="hover:text-white">Grok Media Manager</a>
-                <span class="mx-2 text-slate-600">/</span>
-                <span class="text-slate-300">Guide</span>
+                <span class="px-2 text-slate-600">/</span>
+                <a href="/manager/guides/" class="hover:text-white">Guides</a>
             </nav>
 
             <header class="mb-10">
@@ -139,7 +190,7 @@
                 <p class="text-lg text-slate-300 leading-relaxed">If you have been making images and videos in Grok Imagine for a while, your library has probably outgrown scrolling. Grok Media Manager turns it into a library you can organize — here is how, in about five minutes of setup.</p>
             </header>
 
-            <div class="space-y-10 text-slate-300 leading-relaxed">
+            <div class="space-y-8 text-slate-300 leading-relaxed">
                 <section>
                     <h2 class="text-xl md:text-2xl font-bold text-white mb-3">1. Sync your library</h2>
                     <p>Sign in to grok.com and keep the tab open, then click <span class="ui">Sync Full Library</span> in the extension. The first sync takes a few minutes; later syncs only add what is new. Turn on <span class="ui">Only model-generated</span> to leave your uploads out of the way.</p>
@@ -157,17 +208,17 @@
 
                 <section>
                     <h2 class="text-xl md:text-2xl font-bold text-white mb-3">4. Rate and annotate</h2>
-                    <p>Give anything one to five stars and add a free-text note. In Prompt view you can rate a whole group at once and pick the keeper.</p>
+                    <p>Give anything one to five stars and add a free-text note. In <span class="ui">Prompt</span> view you can rate a whole group at once and pick the keeper.</p>
                 </section>
 
                 <section>
                     <h2 class="text-xl md:text-2xl font-bold text-white mb-3">5. Use the views</h2>
-                    <p>Grid and List are for browsing. Nest keeps a source image together with the videos made from it. Prompt groups every variation made from one prompt. Group the library by day, week, month, prompt, rating, or Grok conversation — whichever matches how you think about it.</p>
+                    <p><span class="ui">Grid</span> and <span class="ui">List</span> are for browsing. <span class="ui">Nest</span> keeps a source image together with the videos made from it. <span class="ui">Prompt</span> groups every variation made from one prompt. Group the library by day, week, month, prompt, rating, or <span class="ui">Conversation</span> — whichever matches how you think about it.</p>
                 </section>
 
                 <section>
                     <h2 class="text-xl md:text-2xl font-bold text-white mb-3">6. Keep it organized</h2>
-                    <p>Sync regularly. The extension also checks for deleted items, running the check by itself when the last one is more than 7 days old. Your library, tags, categories, ratings, and notes live in your browser — no sign-up, no uploads, no analytics.</p>
+                    <p>Sync regularly. A sync also checks for deleted items by itself when the last check is more than 7 days old. Your library, tags, categories, ratings, and notes live in your browser — no sign-up, nothing uploaded to our servers, no analytics.</p>
                 </section>
 
                 <section class="p-6 rounded-2xl bg-slate-900 border border-slate-800 space-y-4">
@@ -186,17 +237,20 @@
     </main>
 
     <footer class="bg-slate-950 border-t border-slate-900 py-10 text-sm">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row md:items-center md:justify-between gap-4 text-slate-500">
-            <p>© 2026 <a href="https://www.kario-studio.com" target="_blank" rel="noopener noreferrer" class="hover:text-white">Kario LLC</a> · Grok Media Manager is not affiliated with xAI or Grok.</p>
-            <nav class="flex flex-wrap gap-x-5 gap-y-2" aria-label="Footer">
-                <a href="/manager/" class="hover:text-white">Grok Media Manager</a>
-                <a href="/manager/privacy.html" class="hover:text-white">Privacy policy</a>
-                <a href="/manager/#pricing" class="hover:text-white">Pricing</a>
-                <a href="/support.html?product=gmm" class="hover:text-white">Support</a>
-                <a href="/" class="hover:text-white">Grok Media Downloader</a>
-            </nav>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4 text-slate-500">
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+                <p>© 2026 <a href="https://www.kario-studio.com" target="_blank" rel="noopener noreferrer" class="hover:text-white">Kario LLC</a> · Grok Media Manager is not affiliated with xAI or Grok.</p>
+                <nav class="flex flex-wrap gap-x-5 gap-y-2" aria-label="Footer">
+                    <a href="/manager/" class="hover:text-white">Grok Media Manager</a>
+                    <a href="/manager/guides/" class="hover:text-white">Guides</a>
+                    <a href="/manager/privacy.html" class="hover:text-white">Privacy policy</a>
+                    <a href="/manager/#pricing" class="hover:text-white">Pricing</a>
+                    <a href="/support.html?product=gmm" class="hover:text-white">Support</a>
+                    <a href="/" class="hover:text-white">Grok Media Downloader</a>
+                </nav>
+            </div>
+            <p class="text-xs text-slate-500">More from Kario LLC: <a href="https://imglib.kario-studio.com/?utm_source=grokmedia&amp;utm_medium=footer&amp;utm_campaign=crosslink" target="_blank" rel="noopener noreferrer" data-track="kil_footer" onclick="if(typeof gtag==='function')gtag('event','cta_click',{cta_name:'kil_footer',cta_destination:this.href})" class="text-slate-400 hover:text-white underline decoration-slate-600 underline-offset-4 transition-colors">Kario Image Library</a> — Organize, tag and search your ChatGPT image library</p>
         </div>
-        <p class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-4 text-xs text-slate-500">More from Kario LLC: <a href="https://imglib.kario-studio.com/?utm_source=grokmedia&amp;utm_medium=footer&amp;utm_campaign=crosslink" target="_blank" rel="noopener noreferrer" data-track="kil_footer" onclick="if(typeof gtag==='function')gtag('event','cta_click',{cta_name:'kil_footer',cta_destination:this.href})" class="text-slate-400 hover:text-white underline decoration-slate-600 underline-offset-4 transition-colors">Kario Image Library</a> — Organize, tag and search your ChatGPT image library</p>
     </footer>
 
     <script>if (window.lucide) lucide.createIcons();</script>

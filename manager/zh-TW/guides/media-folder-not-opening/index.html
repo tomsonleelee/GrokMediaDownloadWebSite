@@ -61,77 +61,83 @@
 
     <!-- Schema.org -->
     <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
     {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
+      "@context": "https://schema.org",
+      "@graph": [
         {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Grok Media Manager",
-          "item": "https://grokmedia.kario-studio.com/manager/zh-TW/"
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Grok Media Manager",
+              "item": "https://grokmedia.kario-studio.com/manager/zh-TW/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "使用指南",
+              "item": "https://grokmedia.kario-studio.com/manager/zh-TW/guides/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Grok Media Manager 無法開啟或選取媒體資料夾，怎麼修復？",
+              "item": "https://grokmedia.kario-studio.com/manager/zh-TW/guides/media-folder-not-opening/"
+            }
+          ]
         },
         {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Grok Media Manager 無法開啟或選取媒體資料夾，怎麼修復？",
-          "item": "https://grokmedia.kario-studio.com/manager/zh-TW/guides/media-folder-not-opening/"
-        }
-      ]
-    },
-    {
-      "@type": "Article",
-      "headline": "Grok Media Manager 無法開啟或選取媒體資料夾，怎麼修復？",
-      "description": "解決 Grok Media Manager（v1.0.5+）選不了媒體資料夾的問題：Brave 開啟 File System Access API、Chrome 檔案編輯權限排查與資料夾結構說明。",
-      "image": "https://grokmedia.kario-studio.com/assets/og-manager.jpg",
-      "inLanguage": "zh-TW",
-      "datePublished": "2026-12-13",
-      "dateModified": "2026-12-13",
-      "author": {
-        "@type": "Organization",
-        "name": "Kario Studio",
-        "url": "https://www.kario-studio.com"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "Kario LLC",
-        "url": "https://www.kario-studio.com"
-      },
-      "mainEntityOfPage": "https://grokmedia.kario-studio.com/manager/zh-TW/guides/media-folder-not-opening/"
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "為什麼 Brave 出現 (TypeError)？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Brave 預設關閉 File System Access API。請到 brave://flags/#file-system-access-api 設為 Enabled 後重啟 Brave（v1.0.5 起介面已改為明確說明）。"
-          }
+          "@type": "Article",
+          "headline": "Grok Media Manager 無法開啟或選取媒體資料夾，怎麼修復？",
+          "description": "解決 Grok Media Manager（v1.0.5+）選不了媒體資料夾的問題：Brave 開啟 File System Access API、Chrome 檔案編輯權限排查與資料夾結構說明。",
+          "image": "https://grokmedia.kario-studio.com/assets/og-manager.jpg",
+          "inLanguage": "zh-TW",
+          "datePublished": "2026-12-13",
+          "dateModified": "2026-12-13",
+          "author": {
+            "@type": "Organization",
+            "name": "Kario Studio",
+            "url": "https://www.kario-studio.com"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Kario LLC",
+            "url": "https://www.kario-studio.com"
+          },
+          "mainEntityOfPage": "https://grokmedia.kario-studio.com/manager/zh-TW/guides/media-folder-not-opening/"
         },
         {
-          "@type": "Question",
-          "name": "沒有設定媒體資料夾就不能下載檔案嗎？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "可以下載。免費與 Pro 的一般 Download 按鈕都不需要媒體資料夾，會直接存到瀏覽器預設下載資料夾。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "把媒體資料夾指到 Grok Media Downloader 的下載資料夾會自動匯入嗎？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "不會。GMM 的藝廊來自 Sync Full Library，且只認得 GMM 自己的媒體 ID 檔名格式。"
-          }
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "為什麼 Brave 出現 (TypeError)？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Brave 預設關閉 File System Access API。請到 brave://flags/#file-system-access-api 設為 Enabled 後重啟 Brave（v1.0.5 起介面已改為明確說明）。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "沒有設定媒體資料夾就不能下載檔案嗎？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "可以下載。免費與 Pro 的一般 Download 按鈕都不需要媒體資料夾，會直接存到瀏覽器預設下載資料夾。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "把媒體資料夾指到 Grok Media Downloader 的下載資料夾會自動匯入嗎？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "不會。GMM 的藝廊來自 Sync Full Library，且只認得 GMM 自己的媒體 ID 檔名格式。"
+              }
+            }
+          ]
         }
       ]
     }
-  ]
-}
     </script>
 
     <!-- Fonts -->
@@ -179,6 +185,7 @@
                 <div class="hidden md:flex items-center gap-5 text-sm font-medium text-slate-300">
                     <a href="/manager/zh-TW/#features" class="hover:text-white">功能</a>
                     <a href="/manager/zh-TW/#how" class="hover:text-white">使用方式</a>
+                    <a href="/manager/zh-TW/guides/" class="accent font-semibold">使用指南</a>
                     <a href="/manager/privacy.html" class="hover:text-white">隱私權政策</a>
                     <a href="/manager/zh-TW/#pricing" class="hover:text-white">方案價格</a>
                     <a href="/manager/zh-TW/#faq" class="hover:text-white">常見問題</a>
@@ -199,7 +206,7 @@
             <nav aria-label="Breadcrumb" class="text-sm text-slate-400 mb-6">
                 <a href="/manager/zh-TW/" class="hover:text-white">Grok Media Manager</a>
                 <span class="px-2 text-slate-600">/</span>
-                <span class="text-slate-300">指南</span>
+                <a href="/manager/zh-TW/guides/" class="hover:text-white">使用指南</a>
             </nav>
 
             <header class="mb-10">
@@ -310,6 +317,7 @@
                 <p>© 2026 <a href="https://www.kario-studio.com" target="_blank" rel="noopener noreferrer" class="hover:text-white">Kario LLC</a> · Grok Media Manager 與 xAI 或 Grok 無關聯。</p>
                 <nav class="flex flex-wrap gap-x-5 gap-y-2" aria-label="Footer">
                     <a href="/manager/zh-TW/" class="hover:text-white">Grok Media Manager</a>
+                    <a href="/manager/zh-TW/guides/" class="hover:text-white">使用指南</a>
                     <a href="/manager/privacy.html" class="hover:text-white">隱私權政策</a>
                     <a href="/manager/zh-TW/#pricing" class="hover:text-white">方案價格</a>
                     <a href="/zh-TW/support.html?product=gmm" class="hover:text-white">聯絡支援</a>

@@ -61,77 +61,83 @@
 
     <!-- Schema.org -->
     <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
     {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
+      "@context": "https://schema.org",
+      "@graph": [
         {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Grok Media Manager",
-          "item": "https://grokmedia.kario-studio.com/manager/"
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Grok Media Manager",
+              "item": "https://grokmedia.kario-studio.com/manager/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Guides",
+              "item": "https://grokmedia.kario-studio.com/manager/guides/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Grok Media Manager can't open or select my media folder. How do I fix it?",
+              "item": "https://grokmedia.kario-studio.com/manager/guides/media-folder-not-opening/"
+            }
+          ]
         },
         {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Grok Media Manager can't open or select my media folder. How do I fix it?",
-          "item": "https://grokmedia.kario-studio.com/manager/guides/media-folder-not-opening/"
-        }
-      ]
-    },
-    {
-      "@type": "Article",
-      "headline": "Grok Media Manager can't open or select my media folder. How do I fix it?",
-      "description": "Fix media folder picker errors in Grok Media Manager (v1.0.5+): enable File System Access API in Brave, allow browser file editing in Chrome, and understand folder structure.",
-      "image": "https://grokmedia.kario-studio.com/assets/og-manager.jpg",
-      "inLanguage": "en",
-      "datePublished": "2026-12-13",
-      "dateModified": "2026-12-13",
-      "author": {
-        "@type": "Organization",
-        "name": "Kario Studio",
-        "url": "https://www.kario-studio.com"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "Kario LLC",
-        "url": "https://www.kario-studio.com"
-      },
-      "mainEntityOfPage": "https://grokmedia.kario-studio.com/manager/guides/media-folder-not-opening/"
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Why did GMM show '(TypeError)' in Brave?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Brave disables the File System Access API by default. GMM v1.0.4 displayed '(TypeError)'; v1.0.5+ explains how to enable brave://flags/#file-system-access-api and relaunch Brave."
-          }
+          "@type": "Article",
+          "headline": "Grok Media Manager can't open or select my media folder. How do I fix it?",
+          "description": "Fix media folder picker errors in Grok Media Manager (v1.0.5+): enable File System Access API in Brave, allow browser file editing in Chrome, and understand folder structure.",
+          "image": "https://grokmedia.kario-studio.com/assets/og-manager.jpg",
+          "inLanguage": "en",
+          "datePublished": "2026-12-13",
+          "dateModified": "2026-12-13",
+          "author": {
+            "@type": "Organization",
+            "name": "Kario Studio",
+            "url": "https://www.kario-studio.com"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Kario LLC",
+            "url": "https://www.kario-studio.com"
+          },
+          "mainEntityOfPage": "https://grokmedia.kario-studio.com/manager/guides/media-folder-not-opening/"
         },
         {
-          "@type": "Question",
-          "name": "Can I still download files without selecting a media folder?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. The regular Download button works on both Free and Pro without a media folder and saves directly to your browser's default download directory."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Will pointing GMM at my Grok Media Downloader folder import those files?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. GMM syncs directly from your Grok account via Sync Full Library and uses its own media-ID filenames inside images/ and videos/."
-          }
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Why did GMM show '(TypeError)' in Brave?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Brave disables the File System Access API by default. GMM v1.0.4 displayed '(TypeError)'; v1.0.5+ explains how to enable brave://flags/#file-system-access-api and relaunch Brave."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I still download files without selecting a media folder?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. The regular Download button works on both Free and Pro without a media folder and saves directly to your browser's default download directory."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Will pointing GMM at my Grok Media Downloader folder import those files?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. GMM syncs directly from your Grok account via Sync Full Library and uses its own media-ID filenames inside images/ and videos/."
+              }
+            }
+          ]
         }
       ]
     }
-  ]
-}
     </script>
 
     <!-- Fonts -->
@@ -179,6 +185,7 @@
                 <div class="hidden md:flex items-center gap-5 text-sm font-medium text-slate-300">
                     <a href="/manager/#features" class="hover:text-white">Features</a>
                     <a href="/manager/#how" class="hover:text-white">How it works</a>
+                    <a href="/manager/guides/" class="accent font-semibold">Guides</a>
                     <a href="/manager/privacy.html" class="hover:text-white">Privacy policy</a>
                     <a href="/manager/#pricing" class="hover:text-white">Pricing</a>
                     <a href="/manager/#faq" class="hover:text-white">FAQ</a>
@@ -199,7 +206,7 @@
             <nav aria-label="Breadcrumb" class="text-sm text-slate-400 mb-6">
                 <a href="/manager/" class="hover:text-white">Grok Media Manager</a>
                 <span class="px-2 text-slate-600">/</span>
-                <span class="text-slate-300">Guide</span>
+                <a href="/manager/guides/" class="hover:text-white">Guides</a>
             </nav>
 
             <header class="mb-10">
@@ -311,6 +318,7 @@
                 <p>© 2026 <a href="https://www.kario-studio.com" target="_blank" rel="noopener noreferrer" class="hover:text-white">Kario LLC</a> · Grok Media Manager is not affiliated with xAI or Grok.</p>
                 <nav class="flex flex-wrap gap-x-5 gap-y-2" aria-label="Footer">
                     <a href="/manager/" class="hover:text-white">Grok Media Manager</a>
+                    <a href="/manager/guides/" class="hover:text-white">Guides</a>
                     <a href="/manager/privacy.html" class="hover:text-white">Privacy policy</a>
                     <a href="/manager/#pricing" class="hover:text-white">Pricing</a>
                     <a href="/support.html?product=gmm" class="hover:text-white">Support</a>

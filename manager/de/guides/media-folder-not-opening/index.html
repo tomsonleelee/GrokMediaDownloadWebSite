@@ -61,69 +61,75 @@
 
     <!-- Schema.org -->
     <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
     {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
+      "@context": "https://schema.org",
+      "@graph": [
         {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Grok Media Manager",
-          "item": "https://grokmedia.kario-studio.com/manager/de/"
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Grok Media Manager",
+              "item": "https://grokmedia.kario-studio.com/manager/de/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Anleitungen",
+              "item": "https://grokmedia.kario-studio.com/manager/de/guides/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Grok Media Manager kann meinen Medienordner nicht öffnen oder auswählen. Wie behebe ich das?",
+              "item": "https://grokmedia.kario-studio.com/manager/de/guides/media-folder-not-opening/"
+            }
+          ]
         },
         {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Grok Media Manager kann meinen Medienordner nicht öffnen oder auswählen. Wie behebe ich das?",
-          "item": "https://grokmedia.kario-studio.com/manager/de/guides/media-folder-not-opening/"
-        }
-      ]
-    },
-    {
-      "@type": "Article",
-      "headline": "Grok Media Manager kann meinen Medienordner nicht öffnen oder auswählen. Wie behebe ich das?",
-      "description": "Ordner-Auswahlfehler in Grok Media Manager (v1.0.5+) beheben: File System Access API in Brave aktivieren und Dateizugriff in Chrome erlauben.",
-      "image": "https://grokmedia.kario-studio.com/assets/og-manager.jpg",
-      "inLanguage": "de",
-      "datePublished": "2026-12-13",
-      "dateModified": "2026-12-13",
-      "author": {
-        "@type": "Organization",
-        "name": "Kario Studio",
-        "url": "https://www.kario-studio.com"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "Kario LLC",
-        "url": "https://www.kario-studio.com"
-      },
-      "mainEntityOfPage": "https://grokmedia.kario-studio.com/manager/de/guides/media-folder-not-opening/"
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Warum zeigte Brave „(TypeError)“ an?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Brave deaktiviert die File System Access API standardmäßig. Aktiviere brave://flags/#file-system-access-api und starte Brave neu."
-          }
+          "@type": "Article",
+          "headline": "Grok Media Manager kann meinen Medienordner nicht öffnen oder auswählen. Wie behebe ich das?",
+          "description": "Ordner-Auswahlfehler in Grok Media Manager (v1.0.5+) beheben: File System Access API in Brave aktivieren und Dateizugriff in Chrome erlauben.",
+          "image": "https://grokmedia.kario-studio.com/assets/og-manager.jpg",
+          "inLanguage": "de",
+          "datePublished": "2026-12-13",
+          "dateModified": "2026-12-13",
+          "author": {
+            "@type": "Organization",
+            "name": "Kario Studio",
+            "url": "https://www.kario-studio.com"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Kario LLC",
+            "url": "https://www.kario-studio.com"
+          },
+          "mainEntityOfPage": "https://grokmedia.kario-studio.com/manager/de/guides/media-folder-not-opening/"
         },
         {
-          "@type": "Question",
-          "name": "Kann ich ohne Medienordner trotzdem Dateien herunterladen?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Ja. Der reguläre Download-Button funktioniert in Free und Pro ohne Medienordner."
-          }
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Warum zeigte Brave „(TypeError)“ an?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Brave deaktiviert die File System Access API standardmäßig. Aktiviere brave://flags/#file-system-access-api und starte Brave neu."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Kann ich ohne Medienordner trotzdem Dateien herunterladen?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ja. Der reguläre Download-Button funktioniert in Free und Pro ohne Medienordner."
+              }
+            }
+          ]
         }
       ]
     }
-  ]
-}
     </script>
 
     <!-- Fonts -->
@@ -171,6 +177,7 @@
                 <div class="hidden md:flex items-center gap-5 text-sm font-medium text-slate-300">
                     <a href="/manager/de/#features" class="hover:text-white">Funktionen</a>
                     <a href="/manager/de/#how" class="hover:text-white">So funktioniert’s</a>
+                    <a href="/manager/de/guides/" class="accent font-semibold">Anleitungen</a>
                     <a href="/manager/privacy.html" class="hover:text-white">Datenschutz</a>
                     <a href="/manager/de/#pricing" class="hover:text-white">Preise</a>
                     <a href="/manager/de/#faq" class="hover:text-white">FAQ</a>
@@ -191,7 +198,7 @@
             <nav aria-label="Breadcrumb" class="text-sm text-slate-400 mb-6">
                 <a href="/manager/de/" class="hover:text-white">Grok Media Manager</a>
                 <span class="px-2 text-slate-600">/</span>
-                <span class="text-slate-300">Anleitung</span>
+                <a href="/manager/de/guides/" class="hover:text-white">Anleitungen</a>
             </nav>
 
             <header class="mb-10">
@@ -292,6 +299,7 @@
                 <p>© 2026 <a href="https://www.kario-studio.com" target="_blank" rel="noopener noreferrer" class="hover:text-white">Kario LLC</a> · Grok Media Manager steht in keiner Verbindung zu xAI oder Grok.</p>
                 <nav class="flex flex-wrap gap-x-5 gap-y-2" aria-label="Footer">
                     <a href="/manager/de/" class="hover:text-white">Grok Media Manager</a>
+                    <a href="/manager/de/guides/" class="hover:text-white">Anleitungen</a>
                     <a href="/manager/privacy.html" class="hover:text-white">Datenschutz</a>
                     <a href="/manager/de/#pricing" class="hover:text-white">Preise</a>
                     <a href="/de/support.html?product=gmm" class="hover:text-white">Support</a>

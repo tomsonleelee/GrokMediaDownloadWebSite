@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        if (location.hostname === 'localhost' || location.hostname === '127.0.0.1' || location.hostname.indexOf('100.') === 0) {
+            window['ga-disable-G-6YPN8563C6'] = true;
+        } else {
+            var gtagScript = document.createElement('script'); gtagScript.async = true;
+            gtagScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-6YPN8563C6';
+            document.head.appendChild(gtagScript);
+        }
+        gtag('js', new Date());
+        gtag('config', 'G-6YPN8563C6');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>如何找回以前用過的 Grok Imagine 提示詞 — Grok Media Manager</title>
+    <meta name="description" content="教你用 Grok Media Manager 依關鍵字搜尋 Grok Imagine 提示詞、在「提示詞」檢視比較各版本、補抓遺失提示詞並複製重複使用。">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Kario Studio">
+
+    <!-- Canonical -->
+    <link rel="canonical" href="https://grokmedia.kario-studio.com/manager/zh-TW/guides/find-grok-imagine-prompt/">
+
+    <!-- Hreflang -->
+    <link rel="alternate" hreflang="en" href="https://grokmedia.kario-studio.com/manager/guides/find-grok-imagine-prompt/">
+    <link rel="alternate" hreflang="zh-TW" href="https://grokmedia.kario-studio.com/manager/zh-TW/guides/find-grok-imagine-prompt/">
+    <link rel="alternate" hreflang="zh-CN" href="https://grokmedia.kario-studio.com/manager/zh-CN/guides/find-grok-imagine-prompt/">
+    <link rel="alternate" hreflang="ja" href="https://grokmedia.kario-studio.com/manager/ja/guides/find-grok-imagine-prompt/">
+    <link rel="alternate" hreflang="ko" href="https://grokmedia.kario-studio.com/manager/ko/guides/find-grok-imagine-prompt/">
+    <link rel="alternate" hreflang="es" href="https://grokmedia.kario-studio.com/manager/es/guides/find-grok-imagine-prompt/">
+    <link rel="alternate" hreflang="de" href="https://grokmedia.kario-studio.com/manager/de/guides/find-grok-imagine-prompt/">
+    <link rel="alternate" hreflang="x-default" href="https://grokmedia.kario-studio.com/manager/guides/find-grok-imagine-prompt/">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://grokmedia.kario-studio.com/manager/zh-TW/guides/find-grok-imagine-prompt/">
+    <meta property="og:title" content="如何找回以前用過的 Grok Imagine 提示詞 — Grok Media Manager">
+    <meta property="og:description" content="教你用 Grok Media Manager 依關鍵字搜尋 Grok Imagine 提示詞、在「提示詞」檢視比較各版本、補抓遺失提示詞並複製重複使用。">
+    <meta property="og:image" content="https://grokmedia.kario-studio.com/assets/og-manager.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:locale" content="zh_TW">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:locale:alternate" content="zh_CN">
+    <meta property="og:locale:alternate" content="ja_JP">
+    <meta property="og:locale:alternate" content="ko_KR">
+    <meta property="og:locale:alternate" content="es_ES">
+    <meta property="og:locale:alternate" content="de_DE">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="如何找回以前用過的 Grok Imagine 提示詞 — Grok Media Manager">
+    <meta name="twitter:description" content="教你用 Grok Media Manager 依關鍵字搜尋 Grok Imagine 提示詞、在「提示詞」檢視比較各版本、補抓遺失提示詞並複製重複使用。">
+    <meta name="twitter:image" content="https://grokmedia.kario-studio.com/assets/og-manager.jpg">
+
+    <!-- Schema.org -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Grok Media Manager",
+              "item": "https://grokmedia.kario-studio.com/manager/zh-TW/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "使用指南",
+              "item": "https://grokmedia.kario-studio.com/manager/zh-TW/guides/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "如何找回以前用過的 Grok Imagine 提示詞",
+              "item": "https://grokmedia.kario-studio.com/manager/zh-TW/guides/find-grok-imagine-prompt/"
+            }
+          ]
+        },
+        {
+          "@type": "Article",
+          "headline": "如何找回以前用過的 Grok Imagine 提示詞",
+          "description": "教你用 Grok Media Manager 依關鍵字搜尋 Grok Imagine 提示詞、在「提示詞」檢視比較各版本、補抓遺失提示詞並複製重複使用。",
+          "image": "https://grokmedia.kario-studio.com/assets/og-manager.jpg",
+          "inLanguage": "zh-TW",
+          "datePublished": "2026-12-17",
+          "dateModified": "2026-12-17",
+          "author": {
+            "@type": "Organization",
+            "name": "Kario Studio",
+            "url": "https://www.kario-studio.com"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Kario LLC",
+            "url": "https://www.kario-studio.com",
+            "sameAs": [
+              "https://www.youtube.com/channel/UC6NGygwkySafZL4hc-MRU-Q"
+            ]
+          },
+          "mainEntityOfPage": "https://grokmedia.kario-studio.com/manager/zh-TW/guides/find-grok-imagine-prompt/"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "如何查看完整的 Grok Imagine 歷史紀錄，並找到任何提示詞",
+          "description": "Grok Imagine 會保留你做過的所有作品，但要找出上個月的某張圖，或它背後的那段提示詞，往往得一路往下捲。這支影片示範如何用免費的 Chrome 擴充功能 Grok Media Manager，在一個地方看到完整的 Grok Imagine 歷史紀錄，並在幾秒內找到任何提示詞。",
+          "thumbnailUrl": "https://grokmedia.kario-studio.com/assets/manager/howto-history-prompt-poster.jpg",
+          "uploadDate": "2026-12-17",
+          "duration": "PT1M41S",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/J5bVzwovydE",
+          "contentUrl": "https://www.youtube.com/watch?v=J5bVzwovydE",
+          "inLanguage": "en",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Kario Studio",
+            "url": "https://www.kario-studio.com",
+            "sameAs": [
+              "https://www.youtube.com/channel/UC6NGygwkySafZL4hc-MRU-Q"
+            ]
+          }
+        }
+      ]
+    }
+    </script>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <link rel="icon" href="/assets/manager/gmm-favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/manager/gmm-favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/manager/gmm-favicon-16.png">
+    <link rel="apple-touch-icon" href="/assets/manager/gmm-apple-touch-icon.png">
+    <link rel="stylesheet" href="/css/styles.css?v=20261119">
+    <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+
+    <script src="https://unpkg.com/lucide@1.7.0/dist/umd/lucide.min.js" integrity="sha384-CykfT8/c0napBs4OEPBYSNzMhNhJUvjNEulxWZVAK+p2D3vEfYGg9zyOd8bzqyNO" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    <style>
+        :root {
+            --gmm-accent: #F5C542;
+            --gmm-accent-deep: #E8B92F;
+            --gmm-ink: #0b0f1a;
+        }
+        body { font-family: 'Inter', 'Noto Sans TC', 'Noto Sans SC', 'Noto Sans JP', sans-serif; scroll-behavior: smooth; }
+        .accent { color: var(--gmm-accent); }
+        .btn-accent { background: var(--gmm-accent); color: var(--gmm-ink); }
+        .btn-accent:hover { background: var(--gmm-accent-deep); }
+        .ui { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; padding: 1px 6px; border-radius: 4px; background: #1e293b; color: #e2e8f0; white-space: nowrap; }
+        .gmm-lang-select { background: #0f172a; color: #e2e8f0; border: 1px solid #334155; border-radius: 8px; padding: 4px 8px; font-size: 13px; }
+        .guide-card { transition: border-color .15s ease; }
+        .guide-card:hover { border-color: rgba(245, 197, 66, 0.55); }
+        .guide-card:hover .guide-title { color: #fde047; }
+        .video-pill { position: absolute; bottom: 0.75rem; right: 0.75rem; }
+    </style>
+</head>
+
+<body class="bg-slate-950 text-slate-50 antialiased selection:bg-yellow-400 selection:text-slate-950">
+
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:bg-yellow-400 focus:text-slate-950 focus:px-4 focus:py-2 focus:rounded-lg">跳至主要內容</a>
+
+    <nav class="fixed w-full z-50 top-0 left-0 border-b border-slate-800/50 bg-slate-950/80 backdrop-blur-md" aria-label="Main">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <a href="/manager/zh-TW/" class="flex items-center gap-2">
+                    <span class="w-8 h-8 rounded-lg flex items-center justify-center btn-accent shadow-lg shadow-yellow-500/10"><i data-lucide="layout-grid" class="w-5 h-5"></i></span>
+                    <span class="font-bold text-lg tracking-tight">Grok Media Manager</span>
+                </a>
+                <div class="hidden md:flex items-center gap-5 text-sm font-medium text-slate-300">
+                    <a href="/manager/zh-TW/#features" class="hover:text-white">功能介紹</a>
+                    <a href="/manager/zh-TW/#how" class="hover:text-white">運作方式</a>
+                    <a href="/manager/zh-TW/guides/" class="accent font-semibold">使用指南</a>
+                    <a href="/manager/privacy.html" class="hover:text-white">隱私政策</a>
+                    <a href="/manager/zh-TW/#pricing" class="hover:text-white">方案價格</a>
+                    <a href="/manager/zh-TW/#faq" class="hover:text-white">常見問題</a>
+                    <a href="/zh-TW/support.html?product=gmm" class="hover:text-white">聯絡支援</a>
+                    <select class="gmm-lang-select" aria-label="語言" onchange="if(this.value)location.href=this.value"><option value="/manager/guides/find-grok-imagine-prompt/">English</option><option value="/manager/zh-TW/guides/find-grok-imagine-prompt/" selected>繁體中文</option><option value="/manager/zh-CN/guides/find-grok-imagine-prompt/">简体中文</option><option value="/manager/ja/guides/find-grok-imagine-prompt/">日本語</option><option value="/manager/ko/guides/find-grok-imagine-prompt/">한국어</option><option value="/manager/es/guides/find-grok-imagine-prompt/">Español</option><option value="/manager/de/guides/find-grok-imagine-prompt/">Deutsch</option></select>
+                    <a href="/zh-TW/" class="text-slate-500 hover:text-slate-300" title="姊妹擴充功能：批次下載器">Grok Media Downloader</a>
+                </div>
+                <div class="md:hidden flex items-center gap-3">
+                    <select class="gmm-lang-select" aria-label="語言" onchange="if(this.value)location.href=this.value"><option value="/manager/guides/find-grok-imagine-prompt/">English</option><option value="/manager/zh-TW/guides/find-grok-imagine-prompt/" selected>繁體中文</option><option value="/manager/zh-CN/guides/find-grok-imagine-prompt/">简体中文</option><option value="/manager/ja/guides/find-grok-imagine-prompt/">日本語</option><option value="/manager/ko/guides/find-grok-imagine-prompt/">한국어</option><option value="/manager/es/guides/find-grok-imagine-prompt/">Español</option><option value="/manager/de/guides/find-grok-imagine-prompt/">Deutsch</option></select>
+                    <a href="/manager/zh-TW/" class="text-sm font-semibold accent">總覽</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main id="main-content" class="pt-28 pb-24">
+        <article class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <nav aria-label="Breadcrumb" class="text-sm text-slate-400 mb-6">
+                <a href="/manager/zh-TW/" class="hover:text-white">Grok Media Manager</a>
+                <span class="px-2 text-slate-600">/</span>
+                <a href="/manager/zh-TW/guides/" class="hover:text-white">使用指南</a>
+            </nav>
+
+            <header class="mb-10">
+                <h1 class="text-3xl md:text-4xl font-extrabold tracking-tight leading-tight text-white mb-5">如何找回以前用過的 Grok Imagine 提示詞</h1>
+                <p class="text-lg text-slate-300 leading-relaxed">三週前做過一張很滿意的圖，想再找回來——或是想拿到那段提示詞來跑新變化。只要還記得提示詞裡的任何一個字，就夠了。</p>
+            </header>
+
+            <section id="video-history-prompts" class="mb-10" aria-labelledby="guide-video-heading">
+                <h2 id="guide-video-heading" class="text-xl md:text-2xl font-bold text-white mb-3">如何查看完整的 Grok Imagine 歷史紀錄，並找到任何提示詞</h2>
+                <p class="text-slate-400 mb-6">Grok Imagine 會保留你做過的所有作品，但要找出上個月的某張圖，或它背後的那段提示詞，往往得一路往下捲。這支影片示範如何用免費的 Chrome 擴充功能 Grok Media Manager，在一個地方看到完整的 Grok Imagine 歷史紀錄，並在幾秒內找到任何提示詞。</p>
+                <div id="howto-history-prompt" class="relative aspect-video rounded-2xl overflow-hidden border border-slate-800 shadow-2xl bg-slate-900">
+                    <button type="button" id="howto-history-prompt-play" class="group absolute inset-0 w-full h-full p-0 border-0 bg-transparent cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-yellow-400" aria-label="播放歷史紀錄與提示詞搜尋教學影片（1分41秒，開啟 YouTube 播放器）">
+                        <img src="/assets/manager/howto-history-prompt-poster.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="教學影片封面：如何查看完整的 Grok Imagine 歷史紀錄，並找到任何提示詞（Grok Media Manager）。" class="absolute inset-0 w-full h-full object-cover">
+                        <span class="absolute inset-0 bg-slate-950/30 group-hover:bg-slate-950/15 transition-colors"></span>
+                        <span class="sm:hidden absolute inset-0 flex items-center justify-center">
+                            <span class="inline-flex items-center justify-center w-14 h-14 rounded-full btn-accent shadow-xl"><i data-lucide="play" class="w-6 h-6"></i></span>
+                        </span>
+                        <span class="hidden sm:flex absolute bottom-8 right-8">
+                            <span class="inline-flex items-center gap-3 px-6 py-3 rounded-full btn-accent font-semibold text-base shadow-xl">
+                                <i data-lucide="play" class="w-5 h-5"></i>播放教學<span class="text-slate-900/70 font-normal">1:41</span>
+                            </span>
+                        </span>
+                    </button>
+                </div>
+                <p class="text-center text-slate-500 text-xs mt-3">僅在點擊播放後以隱私強化模式載入 YouTube。旁白為英文，字幕為繁體中文。 <a href="https://youtu.be/J5bVzwovydE" target="_blank" rel="noopener noreferrer" class="hover:text-slate-300 underline">在 YouTube 觀看</a></p>
+            </section>
+
+            <div class="space-y-8 text-slate-300 leading-relaxed">
+                <section>
+                    <h2 class="text-xl md:text-2xl font-bold text-white mb-3">1. 用提示詞裡的任何一個字搜尋</h2>
+                    <p>在 Manager 裡，搜尋涵蓋所有提示詞、備註與媒體 ID。只要輸入記得的關鍵字，就會列出所有由該提示詞生成的圖片與影片；開啟側邊欄就能在 grok.com 旁邊直接搜尋，不必切換頁面。</p>
+                </section>
+
+                <section>
+                    <h2 class="text-xl md:text-2xl font-bold text-white mb-3">2. 開啟「提示詞」檢視</h2>
+                    <p>切換到 <span class="ui">提示詞</span> 檢視後，同一個提示詞產生的所有版本會自動集中在一起，方便並排比較、整組評分並挑出最佳作品。詳情面板會顯示完整提示詞與 <span class="ui">複製提示詞</span> 按鈕，以及標籤、星等、分類、備註與檔案資訊。</p>
+                </section>
+
+                <section>
+                    <h2 class="text-xl md:text-2xl font-bold text-white mb-3">3. 如果舊作品沒有附帶提示詞</h2>
+                    <p>較早生成的作品有時沒有附帶提示詞。點擊 <span class="ui">找回提示詞</span> 會從你的 Grok 對話紀錄中比對補回，並把影片與來源圖片重新關聯起來。如果「找回提示詞」也找不到（例如 Grok 上的對話已經刪除），可以把提示詞或你記得的字打在該項目的「備註」裡。搜尋也涵蓋備註，下次就找得到。</p>
+                </section>
+
+                <section>
+                    <h2 class="text-xl md:text-2xl font-bold text-white mb-3">4. 複製並立即再利用</h2>
+                    <p>在詳情面板按下 <span class="ui">複製提示詞</span>，貼回 Grok Imagine 就能繼續迭代新版本。整個流程就是這麼單純：搜尋、找回原本那段提示詞、直接產下一版。</p>
+                </section>
+
+                <section class="p-6 rounded-2xl bg-slate-900 border border-slate-800 space-y-4">
+                    <p class="text-slate-300">這篇指南教你找回自己以前用過的提示詞，而不是新提示詞清單。免費版支援單一檢視最多 1,000 項；Pro（月付 $3 或終身 $40）解除上限。</p>
+                    <div class="flex flex-wrap gap-3">
+                        <a href="https://chromewebstore.google.com/detail/grok-media-manager/dkfndiamgeiefohlonpjipakclppgeik?utm_source=grokmedia_guide&amp;utm_medium=website&amp;utm_campaign=manager&amp;utm_content=guide_prompt" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl font-semibold btn-accent transition-colors">前往 Chrome 商店免費安裝</a>
+                        <a href="/manager/zh-TW/" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl font-semibold bg-slate-800 hover:bg-slate-700 text-white transition-colors">回到 Grok Media Manager 介紹</a>
+                    </div>
+                </section>
+
+                <aside class="pt-6 border-t border-slate-800">
+                    <p class="text-sm text-slate-400">相關指南： <a href="/manager/zh-TW/guides/organize-grok-imagine-images/" class="text-yellow-400 hover:text-yellow-300 underline underline-offset-4">如何整理你的 Grok Imagine 圖片 &rarr;</a></p>
+                </aside>
+            </div>
+        </article>
+    </main>
+
+    <footer class="bg-slate-950 border-t border-slate-900 py-10 text-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4 text-slate-500">
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+                <p>© 2026 <a href="https://www.kario-studio.com" target="_blank" rel="noopener noreferrer" class="hover:text-white">Kario LLC</a> · Grok Media Manager 與 xAI 或 Grok 無關聯。</p>
+                <nav class="flex flex-wrap gap-x-5 gap-y-2" aria-label="Footer">
+                    <a href="/manager/zh-TW/" class="hover:text-white">Grok Media Manager</a>
+                    <a href="/manager/zh-TW/guides/" class="hover:text-white">使用指南</a>
+                    <a href="/manager/privacy.html" class="hover:text-white">隱私政策</a>
+                    <a href="/manager/zh-TW/#pricing" class="hover:text-white">方案價格</a>
+                    <a href="/zh-TW/support.html?product=gmm" class="hover:text-white">聯絡支援</a>
+                    <a href="/zh-TW/" class="hover:text-white">Grok Media Downloader</a>
+                </nav>
+            </div>
+            <p class="text-xs text-slate-500">Kario LLC 更多工具：<a href="https://imglib.kario-studio.com/zh-TW?utm_source=grokmedia&amp;utm_medium=footer&amp;utm_campaign=crosslink" target="_blank" rel="noopener noreferrer" data-track="kil_footer" onclick="if(typeof gtag==='function')gtag('event','cta_click',{cta_name:'kil_footer',cta_destination:this.href})" class="text-slate-400 hover:text-white underline decoration-slate-600 underline-offset-4 transition-colors">Kario Image Library</a> — 整理、標記並搜尋你的 ChatGPT 圖片庫</p>
+        </div>
+    </footer>
+
+    <script>if (window.lucide) lucide.createIcons();</script>
+    <script>
+        (function () {
+            var box = document.getElementById('howto-history-prompt');
+            var play = document.getElementById('howto-history-prompt-play');
+            if (!box || !play) return;
+            play.addEventListener('click', function () {
+                var f = document.createElement('iframe');
+                f.src = "https://www.youtube-nocookie.com/embed/J5bVzwovydE?autoplay=1&rel=0&cc_load_policy=1&cc_lang_pref=zh-Hant";
+                f.title = "如何查看完整的 Grok Imagine 歷史紀錄，並找到任何提示詞";
+                f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+                f.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
+                f.className = 'absolute inset-0 w-full h-full border-0';
+                box.replaceChild(f, play);
+                if (typeof gtag === 'function') gtag('event', 'video_start', { video_title: 'How to See Your Whole Grok Imagine History and Find Any Prompt', video_provider: 'youtube', product: 'gmm' });
+            });
+        })();
+    </script>
+</body>
+
+</html>

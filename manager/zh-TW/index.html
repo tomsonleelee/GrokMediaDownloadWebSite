@@ -130,76 +130,20 @@
 
     <!-- Schema.org - FAQPage -->
     <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
     {
-      "@type": "Question",
-      "name": "Grok Media Manager 和 Grok Media Downloader 有什麼不同？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Grok Media Downloader 專注於把檔案從 Grok 抓下來，是下載工具；Grok Media Manager 負責整理媒體庫：同步你生成過的所有作品，讓你加標籤、評分、分類、搜尋、分組，並將副本存到本機硬碟。兩者是獨立擴充功能，可以同時並存使用。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "我的資料存在哪裡？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "存在你的瀏覽器（IndexedDB）中；已保存的媒體與備份則存放在你自行選擇的電腦資料夾。唯一會連線伺服器的動作只有授權驗證。擴充功能內沒有帳號也沒有追蹤分析，提示詞與媒體檔絕不離開你的裝置。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Manager 會改動我 Grok 帳號裡的什麼內容？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "只會同步標籤。標籤與你的 Grok 收藏雙向同步，所以在 Manager 新增或移除標籤時，Grok 端也會同步變更。媒體、提示詞、對話標題、評分、分類與備註都不會寫回 Grok。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "免費版和 Pro 版差別在哪？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "免費版提供：完整媒體庫同步、瀏覽時被動收錄、無上限標籤、評分、備註、搜尋、篩選、四種檢視模式、分組、對話標題、提示詞補回與 Chrome 下載；畫廊檢視上限為 1,000 個項目與 3 個分類。Pro 版解除項目與分類上限，並新增 Save to Local 本機保存與 Backup & Restore 備份還原。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "付款後要怎麼啟用 Pro？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "付款成功頁面會顯示「Activate in Grok Media Manager」按鈕，點一下即可啟用 Pro。你也可以點擊 Chrome 工具列的 Grok Media Manager 圖示 → Open Manager，把授權金鑰貼到左側欄底部的 License 並點擊 Activate。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "要怎麼取消月繳訂閱？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "請使用本頁的「管理你的訂閱」表單（#manage）：輸入結帳時使用的電子郵件，系統會寄送訂閱管理連結，開啟後即可取消、更換卡片或查看發票；Pro 權限會維持到當期計費結束。你也可以寫信給 support@kario-studio.com 由我們協助取消。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "退款政策是什麼？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "終身方案：購買後 7 天內可全額退款。月繳方案：首次付款後 7 天內可全額退款，之後每月的扣款不予退款。請附授權信中的訂單編號寄信至 support@kario-studio.com，我們會在 Stripe 辦理退款；退款後該授權將停用，月繳方案退款時也會一併取消訂閱。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "支援哪些語言？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "支援英文、繁體中文、簡體中文、日文、韓文、德文與西班牙文，擴充功能會自動跟隨 Chrome 的介面語言。"
-      }
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "Grok Media Manager 和 Grok Media Downloader 有什麼不同？", "acceptedAnswer": {"@type": "Answer", "text": "Grok Media Downloader 專注於把檔案從 Grok 抓下來，是下載工具；Grok Media Manager 負責整理媒體庫：同步你生成過的所有作品，讓你加標籤、評分、分類、搜尋、分組，並將副本存到本機硬碟。兩者是獨立擴充功能，可以同時並存使用。"}},
+        {"@type": "Question", "name": "我的資料存在哪裡？", "acceptedAnswer": {"@type": "Answer", "text": "存在你的瀏覽器（IndexedDB）中；已保存的媒體與備份則存放在你自行選擇的電腦資料夾。唯一會連線伺服器的動作只有授權驗證。擴充功能內沒有帳號也沒有追蹤分析，提示詞與媒體檔絕不離開你的裝置。"}},
+        {"@type": "Question", "name": "Manager 會改動我 Grok 帳號裡的什麼內容？", "acceptedAnswer": {"@type": "Answer", "text": "只會同步標籤。標籤與你的 Grok 收藏雙向同步，所以在 Manager 新增或移除標籤時，Grok 端也會同步變更。媒體、提示詞、對話標題、評分、分類與備註都不會寫回 Grok。"}},
+        {"@type": "Question", "name": "免費版和 Pro 版差別在哪？", "acceptedAnswer": {"@type": "Answer", "text": "免費版提供：完整媒體庫同步、瀏覽時被動收錄、無上限標籤、評分、備註、搜尋、篩選、四種檢視模式、分組、對話標題、提示詞補回與 Chrome 單項下載；畫廊檢視上限為 1,000 個項目與 3 個分類。Pro 版解除項目與分類上限，並新增一次下載多個項目、Save to Local 本機保存與 Backup & Restore 備份還原。"}},
+        {"@type": "Question", "name": "付款後要怎麼啟用 Pro？", "acceptedAnswer": {"@type": "Answer", "text": "付款成功頁面會顯示「Activate in Grok Media Manager」按鈕，點一下即可啟用 Pro。你也可以點擊 Chrome 工具列的 Grok Media Manager 圖示 → Open Manager，把授權金鑰貼到左側欄底部的 License 並點擊 Activate。"}},
+        {"@type": "Question", "name": "要怎麼取消月繳訂閱？", "acceptedAnswer": {"@type": "Answer", "text": "請使用本頁的「管理你的訂閱」表單（#manage）：輸入結帳時使用的電子郵件，系統會寄送訂閱管理連結，開啟後即可取消、更換卡片或查看發票；Pro 權限會維持到當期計費結束。你也可以寫信給 support@kario-studio.com 由我們協助取消。"}},
+        {"@type": "Question", "name": "退款政策是什麼？", "acceptedAnswer": {"@type": "Answer", "text": "終身方案：購買後 7 天內可全額退款。月繳方案：首次付款後 7 天內可全額退款，之後每月的扣款不予退款。請附授權信中的訂單編號寄信至 support@kario-studio.com，我們會在 Stripe 辦理退款；退款後該授權將停用，月繳方案退款時也會一併取消訂閱。"}},
+        {"@type": "Question", "name": "支援哪些語言？", "acceptedAnswer": {"@type": "Answer", "text": "支援英文、繁體中文、簡體中文、日文、韓文、德文與西班牙文，擴充功能會自動跟隨 Chrome 的介面語言。"}}
+      ]
     }
-  ]
-}
     </script>
 
     <!-- Schema.org - VideoObject -->
@@ -546,7 +490,7 @@
                 </div>
                 <div>
                     <div><span class="ui">Select All</span> <span class="ui">Download</span></div>
-                    <div class="text-slate-300">支援 Shift／Ctrl 點選、框選或 Select All 批次選取，接著一次管理標籤、評分、分類，或透過 Chrome 批次下載（可平鋪或依分類建資料夾）。</div>
+                    <div class="text-slate-300">支援 Shift／Ctrl 點選、框選或 Select All 批次選取，接著一次管理標籤、評分、分類；Pro 版還能透過 Chrome 一次下載多個項目（可平鋪或依分類建資料夾）。</div>
                 </div>
                 <div>
                     <div><span class="ui">Save to Local</span> <span class="ui">Save All to Local</span> <span class="text-xs font-semibold accent ml-1">Pro</span></div>
@@ -634,7 +578,8 @@
                         <tr><td class="py-3 pr-4 text-slate-300">標籤，與 Grok 收藏雙向同步</td><td class="py-3 px-4">✓ 無上限</td><td class="py-3 px-4">✓ 無上限</td></tr>
                         <tr><td class="py-3 pr-4 text-slate-300">評分、備註、搜尋、篩選、四種檢視、分組</td><td class="py-3 px-4">✓</td><td class="py-3 px-4">✓</td></tr>
                         <tr><td class="py-3 pr-4 text-slate-300">對話標題、提示詞補回（Recover prompts）</td><td class="py-3 px-4">✓</td><td class="py-3 px-4">✓</td></tr>
-                        <tr><td class="py-3 pr-4 text-slate-300">批次下載（Chrome 下載）</td><td class="py-3 px-4">✓</td><td class="py-3 px-4">✓</td></tr>
+                        <tr><td class="py-3 pr-4 text-slate-300">單項下載（Chrome 下載）</td><td class="py-3 px-4">✓</td><td class="py-3 px-4">✓</td></tr>
+                        <tr><td class="py-3 pr-4 text-slate-300">一次下載多個項目</td><td class="py-3 px-4 text-slate-600">—</td><td class="py-3 px-4">✓</td></tr>
                         <tr><td class="py-3 pr-4 text-slate-300">畫廊檢視顯示項目上限</td><td class="py-3 px-4">前 1,000 項</td><td class="py-3 px-4">無上限</td></tr>
                         <tr><td class="py-3 pr-4 text-slate-300">自訂分類數量</td><td class="py-3 px-4">3 個</td><td class="py-3 px-4">無上限</td></tr>
                         <tr><td class="py-3 pr-4 text-slate-300">Save to Local（儲存選取／全部至本機）</td><td class="py-3 px-4 text-slate-600">—</td><td class="py-3 px-4">✓</td></tr>
@@ -764,7 +709,7 @@
                 </details>
                 <details class="bg-slate-900 border border-slate-800 rounded-xl">
                     <summary class="px-6 py-4 flex justify-between items-center font-medium text-white"><span>免費版和 Pro 版差別在哪？</span><i data-lucide="chevron-down" class="chev w-5 h-5 text-slate-500 transition-transform flex-shrink-0 ml-4"></i></summary>
-                    <div class="px-6 pb-5 text-slate-400 border-t border-slate-800 pt-4">免費版提供：完整媒體庫同步、瀏覽時被動收錄、無上限標籤、評分、備註、搜尋、篩選、四種檢視模式、分組、對話標題、提示詞補回與 Chrome 下載；畫廊檢視上限為 1,000 個項目與 3 個分類。Pro 版解除項目與分類上限，並新增 Save to Local 本機保存與 Backup &amp; Restore 備份還原。</div>
+                    <div class="px-6 pb-5 text-slate-400 border-t border-slate-800 pt-4">免費版提供：完整媒體庫同步、瀏覽時被動收錄、無上限標籤、評分、備註、搜尋、篩選、四種檢視模式、分組、對話標題、提示詞補回與 Chrome 單項下載；畫廊檢視上限為 1,000 個項目與 3 個分類。Pro 版解除項目與分類上限，並新增一次下載多個項目、Save to Local 本機保存與 Backup &amp; Restore 備份還原。</div>
                 </details>
                 <details class="bg-slate-900 border border-slate-800 rounded-xl">
                     <summary class="px-6 py-4 flex justify-between items-center font-medium text-white"><span>付款後要怎麼啟用 Pro？</span><i data-lucide="chevron-down" class="chev w-5 h-5 text-slate-500 transition-transform flex-shrink-0 ml-4"></i></summary>

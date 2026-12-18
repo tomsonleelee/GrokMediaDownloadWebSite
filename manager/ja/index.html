@@ -130,76 +130,20 @@
 
     <!-- Schema.org - FAQPage -->
     <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
     {
-      "@type": "Question",
-      "name": "Grok Media Manager と Grok Media Downloader の違いは？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Grok Media Downloader は Grok からファイルを取り出すダウンローダーです。Grok Media Manager はライブラリを整理するための拡張機能で、生成した作品を同期し、タグ・評価・カテゴリ・検索・グループ化・ローカル保存ができます。2つは独立した拡張機能で、併用できます。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "データはどこに保存されますか？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "ブラウザ内（IndexedDB）に保存され、ローカル保存したメディアとバックアップはご自身で選んだフォルダに保存されます。サーバー通信はライセンス認証のみです。アカウントや拡張機能内の解析はなく、プロンプトやメディアが端末外に出ることはありません。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Manager は Grok 側の何を変更しますか？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "タグのみです。タグは Grok コレクションと双方向同期されるため、Manager で追加・削除すると Grok にも反映されます。メディア、プロンプト、会話タイトル、評価、カテゴリ、メモは Grok に書き込まれません。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Free 版と Pro 版の違いは？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Free 版ではフル同期、閲覧時の自動取得、無制限タグ、評価、メモ、検索、フィルタ、4つの表示モード、グループ化、会話タイトル、プロンプト復元、Chrome ダウンロードが使えます（ギャラリー表示は最大 1,000 件、カテゴリは 3 つまで）。Pro 版は件数・カテゴリ上限を解除し、Save to Local と Backup & Restore を追加します。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "支払い後、Pro はどう有効化しますか？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "決済完了ページの「Activate in Grok Media Manager」ボタンをクリックするだけで有効になります。または Chrome ツールバーのアイコン → Open Manager から左サイドバー下部の License にキーを貼り付けて Activate を押してください。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "月額プランの解約方法は？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "このページの「サブスクリプションの管理」（#manage）から決済時のメールアドレスを入力すると、解約・カード変更・請求書確認ができるリンクが届きます。Pro は現在の請求期間終了まで利用できます。support@kario-studio.com へのメールでも解約を承ります。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "返金ポリシーは？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "買い切りプランは購入から7日以内、月額プランは初回のお支払いから7日以内であれば全額返金します（2回目以降の月額料金は返金の対象外です）。ライセンスメール記載の注文番号を添えて support@kario-studio.com までご連絡ください。Stripe 上で返金処理を行います。返金されたライセンスは利用停止となり、月額プランの場合はサブスクリプションも解約されます。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "対応言語は？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "英語、繁体字中国語、簡体字中国語、日本語、韓国語、ドイツ語、スペイン語に対応しています。拡張機能は Chrome の表示言語に自動で合わせます。"
-      }
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "Grok Media Manager と Grok Media Downloader の違いは？", "acceptedAnswer": {"@type": "Answer", "text": "Grok Media Downloader は Grok からファイルを取り出すダウンローダーです。Grok Media Manager はライブラリを整理するための拡張機能で、生成した作品を同期し、タグ・評価・カテゴリ・検索・グループ化・ローカル保存ができます。2つは独立した拡張機能で、併用できます。"}},
+        {"@type": "Question", "name": "データはどこに保存されますか？", "acceptedAnswer": {"@type": "Answer", "text": "ブラウザ内（IndexedDB）に保存され、ローカル保存したメディアとバックアップはご自身で選んだフォルダに保存されます。サーバー通信はライセンス認証のみです。アカウントや拡張機能内の解析はなく、プロンプトやメディアが端末外に出ることはありません。"}},
+        {"@type": "Question", "name": "Manager は Grok 側の何を変更しますか？", "acceptedAnswer": {"@type": "Answer", "text": "タグのみです。タグは Grok コレクションと双方向同期されるため、Manager で追加・削除すると Grok にも反映されます。メディア、プロンプト、会話タイトル、評価、カテゴリ、メモは Grok に書き込まれません。"}},
+        {"@type": "Question", "name": "Free 版と Pro 版の違いは？", "acceptedAnswer": {"@type": "Answer", "text": "Free 版ではフル同期、閲覧時の自動取得、無制限タグ、評価、メモ、検索、フィルタ、4つの表示モード、グループ化、会話タイトル、プロンプト復元、1 件ずつの Chrome ダウンロードが使えます（ギャラリー表示は最大 1,000 件、カテゴリは 3 つまで）。Pro 版は件数・カテゴリ上限を解除し、複数アイテムのまとめてダウンロード、Save to Local、Backup & Restore を追加します。"}},
+        {"@type": "Question", "name": "支払い後、Pro はどう有効化しますか？", "acceptedAnswer": {"@type": "Answer", "text": "決済完了ページの「Activate in Grok Media Manager」ボタンをクリックするだけで有効になります。または Chrome ツールバーのアイコン → Open Manager から左サイドバー下部の License にキーを貼り付けて Activate を押してください。"}},
+        {"@type": "Question", "name": "月額プランの解約方法は？", "acceptedAnswer": {"@type": "Answer", "text": "このページの「サブスクリプションの管理」（#manage）から決済時のメールアドレスを入力すると、解約・カード変更・請求書確認ができるリンクが届きます。Pro は現在の請求期間終了まで利用できます。support@kario-studio.com へのメールでも解約を承ります。"}},
+        {"@type": "Question", "name": "返金ポリシーは？", "acceptedAnswer": {"@type": "Answer", "text": "買い切りプランは購入から7日以内、月額プランは初回のお支払いから7日以内であれば全額返金します（2回目以降の月額料金は返金の対象外です）。ライセンスメール記載の注文番号を添えて support@kario-studio.com までご連絡ください。Stripe 上で返金処理を行います。返金されたライセンスは利用停止となり、月額プランの場合はサブスクリプションも解約されます。"}},
+        {"@type": "Question", "name": "対応言語は？", "acceptedAnswer": {"@type": "Answer", "text": "英語、繁体字中国語、簡体字中国語、日本語、韓国語、ドイツ語、スペイン語に対応しています。拡張機能は Chrome の表示言語に自動で合わせます。"}}
+      ]
     }
-  ]
-}
     </script>
 
     <!-- Schema.org - VideoObject -->
@@ -546,7 +490,7 @@
                 </div>
                 <div>
                     <div><span class="ui">Select All</span> <span class="ui">Download</span></div>
-                    <div class="text-slate-300">Shift／Ctrl クリック、ドラッグ選択、Select All でまとめて選び、タグ・評価・カテゴリ変更や Chrome ダウンロード（フラット保存またはカテゴリ別フォルダ保存）ができます。</div>
+                    <div class="text-slate-300">Shift／Ctrl クリック、ドラッグ選択、Select All でまとめて選び、タグ・評価・カテゴリをまとめて変更できます。Pro なら Chrome でまとめてダウンロード（フラット保存またはカテゴリ別フォルダ保存）もできます。</div>
                 </div>
                 <div>
                     <div><span class="ui">Save to Local</span> <span class="ui">Save All to Local</span> <span class="text-xs font-semibold accent ml-1">Pro</span></div>
@@ -634,7 +578,8 @@
                         <tr><td class="py-3 pr-4 text-slate-300">タグ（Grok コレクションと双方向同期）</td><td class="py-3 px-4">✓ 無制限</td><td class="py-3 px-4">✓ 無制限</td></tr>
                         <tr><td class="py-3 pr-4 text-slate-300">評価、メモ、検索、フィルタ、4表示モード、グループ化</td><td class="py-3 px-4">✓</td><td class="py-3 px-4">✓</td></tr>
                         <tr><td class="py-3 pr-4 text-slate-300">会話タイトル、プロンプト復元（Recover prompts）</td><td class="py-3 px-4">✓</td><td class="py-3 px-4">✓</td></tr>
-                        <tr><td class="py-3 pr-4 text-slate-300">ダウンロード（Chrome ダウンロード）</td><td class="py-3 px-4">✓</td><td class="py-3 px-4">✓</td></tr>
+                        <tr><td class="py-3 pr-4 text-slate-300">1 件ずつダウンロード（Chrome ダウンロード）</td><td class="py-3 px-4">✓</td><td class="py-3 px-4">✓</td></tr>
+                        <tr><td class="py-3 pr-4 text-slate-300">複数アイテムのまとめてダウンロード</td><td class="py-3 px-4 text-slate-600">—</td><td class="py-3 px-4">✓</td></tr>
                         <tr><td class="py-3 pr-4 text-slate-300">ギャラリー表示件数</td><td class="py-3 px-4">先頭 1,000 件</td><td class="py-3 px-4">無制限</td></tr>
                         <tr><td class="py-3 pr-4 text-slate-300">カテゴリ数</td><td class="py-3 px-4">3</td><td class="py-3 px-4">無制限</td></tr>
                         <tr><td class="py-3 pr-4 text-slate-300">Save to Local（選択／一括ローカル保存）</td><td class="py-3 px-4 text-slate-600">—</td><td class="py-3 px-4">✓</td></tr>
@@ -764,7 +709,7 @@
                 </details>
                 <details class="bg-slate-900 border border-slate-800 rounded-xl">
                     <summary class="px-6 py-4 flex justify-between items-center font-medium text-white"><span>Free 版と Pro 版の違いは？</span><i data-lucide="chevron-down" class="chev w-5 h-5 text-slate-500 transition-transform flex-shrink-0 ml-4"></i></summary>
-                    <div class="px-6 pb-5 text-slate-400 border-t border-slate-800 pt-4">Free 版ではフル同期、閲覧時の自動取得、無制限タグ、評価、メモ、検索、フィルタ、4つの表示モード、グループ化、会話タイトル、プロンプト復元、Chrome ダウンロードが使えます（ギャラリー表示は最大 1,000 件、カテゴリは 3 つまで）。Pro 版は件数・カテゴリ上限を解除し、Save to Local と Backup &amp; Restore を追加します。</div>
+                    <div class="px-6 pb-5 text-slate-400 border-t border-slate-800 pt-4">Free 版ではフル同期、閲覧時の自動取得、無制限タグ、評価、メモ、検索、フィルタ、4つの表示モード、グループ化、会話タイトル、プロンプト復元、1 件ずつの Chrome ダウンロードが使えます（ギャラリー表示は最大 1,000 件、カテゴリは 3 つまで）。Pro 版は件数・カテゴリ上限を解除し、複数アイテムのまとめてダウンロード、Save to Local、Backup &amp; Restore を追加します。</div>
                 </details>
                 <details class="bg-slate-900 border border-slate-800 rounded-xl">
                     <summary class="px-6 py-4 flex justify-between items-center font-medium text-white"><span>支払い後、Pro はどう有効化しますか？</span><i data-lucide="chevron-down" class="chev w-5 h-5 text-slate-500 transition-transform flex-shrink-0 ml-4"></i></summary>

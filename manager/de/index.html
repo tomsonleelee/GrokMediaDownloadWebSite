@@ -130,76 +130,20 @@
 
     <!-- Schema.org - FAQPage -->
     <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
     {
-      "@type": "Question",
-      "name": "Worin unterscheidet sich Grok Media Manager von Grok Media Downloader?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Grok Media Downloader lädt Dateien aus Grok herunter. Grok Media Manager organisiert deine Bibliothek: Er synchronisiert deine Werke, lässt dich taggen, bewerten, kategorisieren, suchen, gruppieren und Kopien lokal aufbewahren. Beide sind getrennte Erweiterungen und funktionieren nebeneinander."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Wo werden meine Daten gespeichert?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Im Browser (IndexedDB) und – für gespeicherte Medien und Backups – in einem Ordner deiner Wahl auf deiner Festplatte. Der einzige Serveraufruf ist die Lizenzprüfung. Es gibt kein Konto und keine Analyse in der Erweiterung; Prompts und Medien verlassen nie dein Gerät."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Was ändert der Manager auf Grok?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Nur deine Tags. Tags werden in beide Richtungen mit deinen Grok-Sammlungen synchronisiert. Medien, Prompts, Gesprächstitel, Bewertungen, Kategorien und Notizen werden niemals auf Grok zurückgeschrieben."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Was ist kostenlos und was erfordert Pro?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Kostenlos: vollständige Synchronisierung, passive Erfassung, unbegrenzte Tags, Bewertungen, Notizen, Suche, Filter, vier Ansichten, Gruppierung, Gesprächstitel, Prompt-Wiederherstellung und Chrome-Downloads – bis zu 1.000 Elemente in einer Galerieansicht und 3 Kategorien. Pro entfernt beide Limits und ergänzt Save to Local sowie Backup & Restore."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Wie aktiviere ich Pro nach dem Kauf?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Auf der Bestätigungsseite gibt es die Schaltfläche „Activate in Grok Media Manager“ – ein Klick schaltet Pro frei. Alternativ klickst du in Chrome auf das Symbol → Open Manager, fügst den Schlüssel links unten unter License ein und klickst auf Activate."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Wie kündige ich das Monatsabo?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Nutze das Formular „Abo verwalten“ (#manage) auf dieser Seite: Gib deine Checkout-E-Mail ein und du erhältst einen Link zur Aboseite für Kündigung, Kartenänderung oder Rechnungen. Pro bleibt bis zum Ende des bezahlten Zeitraums aktiv. Du kannst auch an support@kario-studio.com schreiben."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Wie lautet die Rückerstattungsrichtlinie?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Lifetime: volle Rückerstattung innerhalb von 7 Tagen nach dem Kauf. Monatsabo: volle Rückerstattung innerhalb von 7 Tagen nach der ersten Zahlung; spätere Monatszahlungen werden nicht erstattet. Schreibe mit der Bestellnummer aus deiner Lizenz-E-Mail an support@kario-studio.com – wir erstatten über Stripe. Eine erstattete Lizenz wird deaktiviert; beim Monatsabo wird mit der Erstattung auch das Abo gekündigt."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Welche Sprachen werden unterstützt?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Englisch, Traditionelles Chinesisch, Vereinfachtes Chinesisch, Japanisch, Koreanisch, Deutsch und Spanisch. Die Erweiterung folgt der Sprache von Chrome."
-      }
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "Worin unterscheidet sich Grok Media Manager von Grok Media Downloader?", "acceptedAnswer": {"@type": "Answer", "text": "Grok Media Downloader lädt Dateien aus Grok herunter. Grok Media Manager organisiert deine Bibliothek: Er synchronisiert deine Werke, lässt dich taggen, bewerten, kategorisieren, suchen, gruppieren und Kopien lokal aufbewahren. Beide sind getrennte Erweiterungen und funktionieren nebeneinander."}},
+        {"@type": "Question", "name": "Wo werden meine Daten gespeichert?", "acceptedAnswer": {"@type": "Answer", "text": "Im Browser (IndexedDB) und – für gespeicherte Medien und Backups – in einem Ordner deiner Wahl auf deiner Festplatte. Der einzige Serveraufruf ist die Lizenzprüfung. Es gibt kein Konto und keine Analyse in der Erweiterung; Prompts und Medien verlassen nie dein Gerät."}},
+        {"@type": "Question", "name": "Was ändert der Manager auf Grok?", "acceptedAnswer": {"@type": "Answer", "text": "Nur deine Tags. Tags werden in beide Richtungen mit deinen Grok-Sammlungen synchronisiert. Medien, Prompts, Gesprächstitel, Bewertungen, Kategorien und Notizen werden niemals auf Grok zurückgeschrieben."}},
+        {"@type": "Question", "name": "Was ist kostenlos und was erfordert Pro?", "acceptedAnswer": {"@type": "Answer", "text": "Kostenlos: vollständige Synchronisierung, passive Erfassung, unbegrenzte Tags, Bewertungen, Notizen, Suche, Filter, vier Ansichten, Gruppierung, Gesprächstitel, Prompt-Wiederherstellung und Chrome-Downloads einzelner Elemente – bis zu 1.000 Elemente in einer Galerieansicht und 3 Kategorien. Pro entfernt beide Limits und ergänzt das Herunterladen mehrerer Elemente auf einmal, Save to Local sowie Backup & Restore."}},
+        {"@type": "Question", "name": "Wie aktiviere ich Pro nach dem Kauf?", "acceptedAnswer": {"@type": "Answer", "text": "Auf der Bestätigungsseite gibt es die Schaltfläche „Activate in Grok Media Manager“ – ein Klick schaltet Pro frei. Alternativ klickst du in Chrome auf das Symbol → Open Manager, fügst den Schlüssel links unten unter License ein und klickst auf Activate."}},
+        {"@type": "Question", "name": "Wie kündige ich das Monatsabo?", "acceptedAnswer": {"@type": "Answer", "text": "Nutze das Formular „Abo verwalten“ (#manage) auf dieser Seite: Gib deine Checkout-E-Mail ein und du erhältst einen Link zur Aboseite für Kündigung, Kartenänderung oder Rechnungen. Pro bleibt bis zum Ende des bezahlten Zeitraums aktiv. Du kannst auch an support@kario-studio.com schreiben."}},
+        {"@type": "Question", "name": "Wie lautet die Rückerstattungsrichtlinie?", "acceptedAnswer": {"@type": "Answer", "text": "Lifetime: volle Rückerstattung innerhalb von 7 Tagen nach dem Kauf. Monatsabo: volle Rückerstattung innerhalb von 7 Tagen nach der ersten Zahlung; spätere Monatszahlungen werden nicht erstattet. Schreibe mit der Bestellnummer aus deiner Lizenz-E-Mail an support@kario-studio.com – wir erstatten über Stripe. Eine erstattete Lizenz wird deaktiviert; beim Monatsabo wird mit der Erstattung auch das Abo gekündigt."}},
+        {"@type": "Question", "name": "Welche Sprachen werden unterstützt?", "acceptedAnswer": {"@type": "Answer", "text": "Englisch, Traditionelles Chinesisch, Vereinfachtes Chinesisch, Japanisch, Koreanisch, Deutsch und Spanisch. Die Erweiterung folgt der Sprache von Chrome."}}
+      ]
     }
-  ]
-}
     </script>
 
     <!-- Schema.org - VideoObject -->
@@ -546,7 +490,7 @@
                 </div>
                 <div>
                     <div><span class="ui">Select All</span> <span class="ui">Download</span></div>
-                    <div class="text-slate-300">Wähle mehrere Elemente per Shift-/Strg-Klick, Auswahlrahmen oder Select All aus. Dann Tags, Bewertung oder Kategorie ändern oder über Chrome herunterladen – flach oder in Ordnern nach Kategorie.</div>
+                    <div class="text-slate-300">Wähle mehrere Elemente per Shift-/Strg-Klick, Auswahlrahmen oder Select All aus. Dann Tags, Bewertung oder Kategorie für alle ändern – und mit Pro alle auf einmal über Chrome herunterladen, flach oder in Ordnern nach Kategorie.</div>
                 </div>
                 <div>
                     <div><span class="ui">Save to Local</span> <span class="ui">Save All to Local</span> <span class="text-xs font-semibold accent ml-1">Pro</span></div>
@@ -634,7 +578,8 @@
                         <tr><td class="py-3 pr-4 text-slate-300">Tags, Zwei-Wege-Sync mit Grok-Sammlungen</td><td class="py-3 px-4">✓ unbegrenzt</td><td class="py-3 px-4">✓ unbegrenzt</td></tr>
                         <tr><td class="py-3 pr-4 text-slate-300">Bewertungen, Notizen, Suche, Filter, 4 Ansichten, Gruppierung</td><td class="py-3 px-4">✓</td><td class="py-3 px-4">✓</td></tr>
                         <tr><td class="py-3 pr-4 text-slate-300">Gesprächstitel, Prompt-Wiederherstellung</td><td class="py-3 px-4">✓</td><td class="py-3 px-4">✓</td></tr>
-                        <tr><td class="py-3 pr-4 text-slate-300">Download (Chrome-Downloads)</td><td class="py-3 px-4">✓</td><td class="py-3 px-4">✓</td></tr>
+                        <tr><td class="py-3 pr-4 text-slate-300">Download einzeln (Chrome-Downloads)</td><td class="py-3 px-4">✓</td><td class="py-3 px-4">✓</td></tr>
+                        <tr><td class="py-3 pr-4 text-slate-300">Mehrere Elemente auf einmal herunterladen</td><td class="py-3 px-4 text-slate-600">—</td><td class="py-3 px-4">✓</td></tr>
                         <tr><td class="py-3 pr-4 text-slate-300">Angezeigte Elemente pro Galerieansicht</td><td class="py-3 px-4">erste 1.000</td><td class="py-3 px-4">unbegrenzt</td></tr>
                         <tr><td class="py-3 pr-4 text-slate-300">Kategorien</td><td class="py-3 px-4">3</td><td class="py-3 px-4">unbegrenzt</td></tr>
                         <tr><td class="py-3 pr-4 text-slate-300">Save to Local (Auswahl / alle)</td><td class="py-3 px-4 text-slate-600">—</td><td class="py-3 px-4">✓</td></tr>
@@ -764,7 +709,7 @@
                 </details>
                 <details class="bg-slate-900 border border-slate-800 rounded-xl">
                     <summary class="px-6 py-4 flex justify-between items-center font-medium text-white"><span>Was ist kostenlos und was erfordert Pro?</span><i data-lucide="chevron-down" class="chev w-5 h-5 text-slate-500 transition-transform flex-shrink-0 ml-4"></i></summary>
-                    <div class="px-6 pb-5 text-slate-400 border-t border-slate-800 pt-4">Kostenlos: vollständige Synchronisierung, passive Erfassung, unbegrenzte Tags, Bewertungen, Notizen, Suche, Filter, vier Ansichten, Gruppierung, Gesprächstitel, Prompt-Wiederherstellung und Chrome-Downloads – bis zu 1.000 Elemente in einer Galerieansicht und 3 Kategorien. Pro entfernt beide Limits und ergänzt Save to Local sowie Backup &amp; Restore.</div>
+                    <div class="px-6 pb-5 text-slate-400 border-t border-slate-800 pt-4">Kostenlos: vollständige Synchronisierung, passive Erfassung, unbegrenzte Tags, Bewertungen, Notizen, Suche, Filter, vier Ansichten, Gruppierung, Gesprächstitel, Prompt-Wiederherstellung und Chrome-Downloads einzelner Elemente – bis zu 1.000 Elemente in einer Galerieansicht und 3 Kategorien. Pro entfernt beide Limits und ergänzt das Herunterladen mehrerer Elemente auf einmal, Save to Local sowie Backup &amp; Restore.</div>
                 </details>
                 <details class="bg-slate-900 border border-slate-800 rounded-xl">
                     <summary class="px-6 py-4 flex justify-between items-center font-medium text-white"><span>Wie aktiviere ich Pro nach dem Kauf?</span><i data-lucide="chevron-down" class="chev w-5 h-5 text-slate-500 transition-transform flex-shrink-0 ml-4"></i></summary>

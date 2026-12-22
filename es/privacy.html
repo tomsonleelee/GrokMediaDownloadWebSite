@@ -162,7 +162,7 @@
 
                         <div>
                             <h2 class="text-xl font-bold text-white mb-3">3. Almacenamiento de datos</h2>
-                            <p>Todos los datos generados por la Extensión, incluidos el historial de descargas, los datos de la cola, las preferencias del usuario y los blobs de video temporales, se almacenan localmente en tu dispositivo mediante las API de almacenamiento integradas de Chrome (<code class="text-pink-300">chrome.storage.local</code>) e IndexedDB. Estos datos nunca salen de tu dispositivo y ni nosotros ni ningún tercero tenemos acceso a ellos.</p>
+                            <p>Todos los datos generados por la Extensión, incluidos el historial de descargas, los datos de la cola, las preferencias del usuario y los blobs de video temporales, se almacenan localmente en tu dispositivo mediante las API de almacenamiento integradas de Chrome (<code class="text-pink-300">chrome.storage.local</code>) e IndexedDB. Aparte de los datos de activación PRO descritos anteriormente, estos datos nunca salen de tu dispositivo y ni nosotros ni ningún tercero tenemos acceso a ellos.</p>
                             <p class="mt-2">Tienes control total sobre tus datos locales en todo momento. Puedes exportar, importar o borrar tus datos con la función de gestión de datos integrada en la Extensión. Todos los datos locales también se eliminan automáticamente al desinstalar la Extensión.</p>
                         </div>
 
@@ -181,9 +181,9 @@
                                 <li><strong class="text-white">downloads</strong> -- Permite que la Extensión guarde archivos multimedia en el sistema de archivos local de tu computadora.</li>
                                 <li><strong class="text-white">sidePanel</strong> -- Impulsa la interfaz de Video Studio y de la cola que se muestra en el panel lateral de Chrome.</li>
                                 <li><strong class="text-white">offscreen</strong> -- Permite que el procesamiento de video con FFmpeg WebAssembly se ejecute en un documento en segundo plano para mejorar el rendimiento.</li>
-                                <li><strong class="text-white">Permiso de host (<code class="text-pink-300">*://grok.com/*</code>)</strong> -- Limita el funcionamiento de la Extensión únicamente al dominio grok.com. La Extensión no se ejecuta en ningún otro sitio web ni accede a él.</li>
+                                <li><strong class="text-white">Permisos de host (<code class="text-pink-300">grok.com</code>, <code class="text-pink-300">x.ai</code> y <code class="text-pink-300">api.lemonsqueezy.com</code>)</strong> -- Permiten que la Extensión funcione con Grok y tus archivos multimedia de Grok, y verifique claves de licencia compradas a través de Lemon Squeezy. Cuando activas una clave PRO, la Extensión se conecta a nuestro servicio de licencias y, en el caso de claves de Lemon Squeezy, también puede conectarse a Lemon Squeezy. Tus prompts, imágenes, videos y actividad de navegación no se envían a ninguno de los dos.</li>
                             </ul>
-                            <p class="mt-3">La Extensión no establece ninguna cookie. Ningún dato obtenido mediante estos permisos se transmite al exterior.</p>
+                            <p class="mt-3">La Extensión no establece ninguna cookie.</p>
                         </div>
 
                         <div>

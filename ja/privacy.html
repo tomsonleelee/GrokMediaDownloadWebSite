@@ -162,7 +162,7 @@
 
                         <div>
                             <h2 class="text-xl font-bold text-white mb-3">3. データの保存</h2>
-                            <p>拡張機能によって生成されるすべてのデータ——ダウンロード履歴、キューデータ、ユーザー設定、一時的な動画ファイルを含む——は、Chromeの組み込みストレージAPI（<code class="text-pink-300">chrome.storage.local</code>）およびIndexedDBを使用して、お客様のローカルデバイスに保存されます。このデータがお客様のデバイスから離れることはなく、当社やサードパーティがアクセスすることはできません。</p>
+                            <p>拡張機能によって生成されるすべてのデータ——ダウンロード履歴、キューデータ、ユーザー設定、一時的な動画ファイルを含む——は、Chromeの組み込みストレージAPI（<code class="text-pink-300">chrome.storage.local</code>）およびIndexedDBを使用して、お客様のローカルデバイスに保存されます。上記の PRO 有効化情報を除き、このデータがお客様のデバイスから離れることはなく、当社やサードパーティがアクセスすることはできません。</p>
                             <p class="mt-2">お客様はローカルデータを常に完全にコントロールできます。拡張機能の組み込みデータ管理機能を使用して、データのエクスポート、インポート、削除が可能です。拡張機能をアンインストールすると、すべてのローカルデータも自動的に削除されます。</p>
                         </div>
 
@@ -181,9 +181,9 @@
                                 <li><strong class="text-white">downloads</strong> —— メディアファイルをコンピュータのローカルファイルシステムに保存します。</li>
                                 <li><strong class="text-white">sidePanel</strong> —— Chromeのサイドパネルに表示されるVideo Studioおよびキューのユーザーインターフェースを駆動します。</li>
                                 <li><strong class="text-white">offscreen</strong> —— パフォーマンス向上のため、FFmpeg WebAssembly動画処理をバックグラウンドドキュメントで実行します。</li>
-                                <li><strong class="text-white">ホスト権限（<code class="text-pink-300">*://grok.com/*</code>）</strong> —— 拡張機能の動作をgrok.comドメインのみに制限します。本拡張機能は他のウェブサイトでは動作せず、他のウェブサイトにアクセスすることもありません。</li>
+                                <li><strong class="text-white">ホスト権限（<code class="text-pink-300">grok.com</code>、<code class="text-pink-300">x.ai</code>、<code class="text-pink-300">api.lemonsqueezy.com</code>）</strong> —— 拡張機能が Grok およびお客様の Grok メディアファイルと連携し、Lemon Squeezy 経由で購入されたライセンスキーを確認できるようにします。PRO キーを有効化する際、拡張機能は当社のライセンスサービスに接続し、Lemon Squeezy キーの場合は Lemon Squeezy にも接続することがあります。お客様のプロンプト、画像、動画、閲覧履歴がいずれにも送信されることはありません。</li>
                             </ul>
-                            <p class="mt-3">本拡張機能はCookieを設定しません。これらの権限を通じて収集されたデータが外部に送信されることはありません。</p>
+                            <p class="mt-3">本拡張機能はCookieを設定しません。</p>
                         </div>
 
                         <div>

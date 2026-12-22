@@ -160,7 +160,7 @@
 
                         <div>
                             <h2 class="text-xl font-bold text-white mb-3">3. Datenspeicherung</h2>
-                            <p>Alle von der Erweiterung erzeugten Daten – einschließlich Download-Verlauf, Warteschlangendaten, Benutzereinstellungen und temporärer Video-Blobs – werden lokal auf Ihrem Gerät über die integrierten Speicher-APIs von Chrome (<code class="text-pink-300">chrome.storage.local</code>) und IndexedDB gespeichert. Diese Daten verlassen Ihr Gerät nie und sind weder für uns noch für Dritte zugänglich.</p>
+                            <p>Alle von der Erweiterung erzeugten Daten – einschließlich Download-Verlauf, Warteschlangendaten, Benutzereinstellungen und temporärer Video-Blobs – werden lokal auf Ihrem Gerät über die integrierten Speicher-APIs von Chrome (<code class="text-pink-300">chrome.storage.local</code>) und IndexedDB gespeichert. Abgesehen von den oben beschriebenen PRO-Aktivierungsdaten verlassen diese Daten Ihr Gerät nie und sind weder für uns noch für Dritte zugänglich.</p>
                             <p class="mt-2">Sie haben jederzeit die volle Kontrolle über Ihre lokalen Daten. Sie können Ihre Daten mit der integrierten Datenverwaltung der Erweiterung exportieren, importieren oder löschen. Alle lokalen Daten werden außerdem automatisch entfernt, wenn Sie die Erweiterung deinstallieren.</p>
                         </div>
 
@@ -179,9 +179,9 @@
                                 <li><strong class="text-white">downloads</strong> – Ermöglicht der Erweiterung, Mediendateien im lokalen Dateisystem Ihres Computers zu speichern.</li>
                                 <li><strong class="text-white">sidePanel</strong> – Stellt die Benutzeroberfläche von Video Studio und Warteschlange im Side Panel von Chrome bereit.</li>
                                 <li><strong class="text-white">offscreen</strong> – Ermöglicht, die Videoverarbeitung mit FFmpeg WebAssembly aus Performance-Gründen in einem Hintergrunddokument auszuführen.</li>
-                                <li><strong class="text-white">Host-Berechtigung (<code class="text-pink-300">*://grok.com/*</code>)</strong> – Beschränkt die Erweiterung auf die Domain grok.com. Die Erweiterung läuft auf keinen anderen Websites und greift nicht auf sie zu.</li>
+                                <li><strong class="text-white">Host-Berechtigungen (<code class="text-pink-300">grok.com</code>, <code class="text-pink-300">x.ai</code> und <code class="text-pink-300">api.lemonsqueezy.com</code>)</strong> – Ermöglichen der Erweiterung die Zusammenarbeit mit Grok und Ihren Grok-Mediendateien sowie die Prüfung von über Lemon Squeezy gekauften Lizenzschlüsseln. Wenn Sie einen PRO-Schlüssel aktivieren, kontaktiert die Erweiterung unseren Lizenzdienst und bei Lemon-Squeezy-Schlüsseln ggf. auch Lemon Squeezy. Ihre Prompts, Bilder, Videos und Browseraktivitäten werden an keinen von beiden gesendet.</li>
                             </ul>
-                            <p class="mt-3">Die Erweiterung setzt keine Cookies. Über diese Berechtigungen erhobene Daten werden nicht nach außen übertragen.</p>
+                            <p class="mt-3">Die Erweiterung setzt keine Cookies.</p>
                         </div>
 
                         <div>

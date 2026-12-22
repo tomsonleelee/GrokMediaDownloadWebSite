@@ -56,7 +56,7 @@ Each guide is also available in Traditional Chinese, Japanese, Korean, Spanish a
 
 ## Stats
 - About 5,000 users on the Chrome Web Store (November 2026)
-- 4.1/5 average from 27 ratings on the Chrome Web Store
+- 4.1/5 average from 29 ratings on the Chrome Web Store
 - Extension UI available in 7 languages: English, Traditional Chinese, Simplified Chinese, Japanese, Korean, Spanish, German (website in 6 languages)
 
 ## Technical

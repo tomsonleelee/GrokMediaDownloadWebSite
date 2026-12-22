@@ -160,7 +160,7 @@
 
                         <div>
                             <h2 class="text-xl font-bold text-white mb-3">3. Datenspeicherung</h2>
-                            <p>Alle von der Erweiterung erzeugten Daten – einschließlich Download-Verlauf, Warteschlangendaten, Benutzereinstellungen und temporärer Video-Blobs – werden lokal auf Ihrem Gerät über die integrierten Speicher-APIs von Chrome (<code class="text-pink-300">chrome.storage.local</code>) und IndexedDB gespeichert. Abgesehen von den oben beschriebenen PRO-Aktivierungsdaten verlassen diese Daten Ihr Gerät nie und sind weder für uns noch für Dritte zugänglich.</p>
+                            <p>Alle von der Erweiterung erzeugten Daten – einschließlich Download-Verlauf, Warteschlangendaten, Benutzereinstellungen und temporärer Video-Blobs – werden über die integrierten Speicher-APIs von Chrome und IndexedDB in Ihrem eigenen Browser gespeichert. Abgesehen von den oben beschriebenen PRO-Aktivierungsdaten wird nichts davon an uns gesendet.</p>
                             <p class="mt-2">Sie haben jederzeit die volle Kontrolle über Ihre lokalen Daten. Sie können Ihre Daten mit der integrierten Datenverwaltung der Erweiterung exportieren, importieren oder löschen. Alle lokalen Daten werden außerdem automatisch entfernt, wenn Sie die Erweiterung deinstallieren.</p>
                         </div>
 
@@ -175,7 +175,7 @@
                             <p class="mb-3">Die Erweiterung fordert nur die minimalen Berechtigungen an, die für ihre Kernfunktionen erforderlich sind. Wofür jede Berechtigung verwendet wird:</p>
                             <ul class="list-disc list-inside mt-2 space-y-2">
                                 <li><strong class="text-white">activeTab</strong> – Ermöglicht der Erweiterung, mit der aktuell angezeigten Grok-Seite zu interagieren, um verfügbare Medien zu erkennen und aufzulisten.</li>
-                                <li><strong class="text-white">storage</strong> – Dient dazu, Ihren Download-Verlauf, die Einstellungen der Erweiterung und Warteschlangendaten lokal auf Ihrem Gerät zu speichern.</li>
+                                <li><strong class="text-white">storage</strong> – Dient dazu, Ihren Download-Verlauf, die Einstellungen der Erweiterung und Warteschlangendaten in Ihrem Browser zu speichern.</li>
                                 <li><strong class="text-white">downloads</strong> – Ermöglicht der Erweiterung, Mediendateien im lokalen Dateisystem Ihres Computers zu speichern.</li>
                                 <li><strong class="text-white">sidePanel</strong> – Stellt die Benutzeroberfläche von Video Studio und Warteschlange im Side Panel von Chrome bereit.</li>
                                 <li><strong class="text-white">offscreen</strong> – Ermöglicht, die Videoverarbeitung mit FFmpeg WebAssembly aus Performance-Gründen in einem Hintergrunddokument auszuführen.</li>
@@ -186,7 +186,7 @@
 
                         <div>
                             <h2 class="text-xl font-bold text-white mb-3">6. Datensicherheit</h2>
-                            <p>Da Ihre Prompts, Mediendateien, Ihr Download-Verlauf und Ihre Einstellungen ausschließlich auf Ihrem lokalen Gerät verbleiben und niemals an externe Server übertragen werden, behalten Sie die volle Kontrolle über Ihre Inhalte. Unser Lizenzdienst speichert ausschließlich die Lizenz- und Geräteplatzdaten, die zur Prüfung von PRO-Schlüsseln und zur Verwaltung von bis zu 3 Geräten nötig sind – niemals Ihre Prompts, Bilder, Videos oder Browser-Aktivitäten.</p>
+                            <p>Da Ihre Prompts, Mediendateien, Ihr Download-Verlauf und Ihre Einstellungen niemals an uns gesendet werden, behalten Sie die volle Kontrolle über Ihre Inhalte. Unser Lizenzdienst speichert ausschließlich die Lizenz- und Geräteplatzdaten, die zur Prüfung von PRO-Schlüsseln und zur Verwaltung von bis zu 3 Geräten nötig sind – niemals Ihre Prompts, Bilder, Videos oder Browser-Aktivitäten.</p>
                         </div>
 
                         <div>

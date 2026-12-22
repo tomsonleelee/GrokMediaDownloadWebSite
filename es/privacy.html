@@ -162,7 +162,7 @@
 
                         <div>
                             <h2 class="text-xl font-bold text-white mb-3">3. Almacenamiento de datos</h2>
-                            <p>Todos los datos generados por la Extensión, incluidos el historial de descargas, los datos de la cola, las preferencias del usuario y los blobs de video temporales, se almacenan localmente en tu dispositivo mediante las API de almacenamiento integradas de Chrome (<code class="text-pink-300">chrome.storage.local</code>) e IndexedDB. Aparte de los datos de activación PRO descritos anteriormente, estos datos nunca salen de tu dispositivo y ni nosotros ni ningún tercero tenemos acceso a ellos.</p>
+                            <p>Todos los datos generados por la Extensión, incluidos el historial de descargas, los datos de la cola, las preferencias del usuario y los blobs de video temporales, se almacenan en tu propio navegador mediante las API de almacenamiento integradas de Chrome e IndexedDB. Aparte de los datos de activación PRO descritos anteriormente, nada de esto se nos envía.</p>
                             <p class="mt-2">Tienes control total sobre tus datos locales en todo momento. Puedes exportar, importar o borrar tus datos con la función de gestión de datos integrada en la Extensión. Todos los datos locales también se eliminan automáticamente al desinstalar la Extensión.</p>
                         </div>
 
@@ -177,7 +177,7 @@
                             <p class="mb-3">La Extensión solicita solo los permisos mínimos necesarios para su funcionamiento principal. Para esto se usa cada permiso:</p>
                             <ul class="list-disc list-inside mt-2 space-y-2">
                                 <li><strong class="text-white">activeTab</strong> -- Permite que la Extensión interactúe con la página de Grok que estás viendo, para detectar y listar los medios disponibles.</li>
-                                <li><strong class="text-white">storage</strong> -- Se usa para guardar localmente en tu dispositivo el historial de descargas, la configuración de la extensión y los datos de la cola.</li>
+                                <li><strong class="text-white">storage</strong> -- Se usa para guardar tu historial de descargas, la configuración de la extensión y los datos de la cola en tu navegador.</li>
                                 <li><strong class="text-white">downloads</strong> -- Permite que la Extensión guarde archivos multimedia en el sistema de archivos local de tu computadora.</li>
                                 <li><strong class="text-white">sidePanel</strong> -- Impulsa la interfaz de Video Studio y de la cola que se muestra en el panel lateral de Chrome.</li>
                                 <li><strong class="text-white">offscreen</strong> -- Permite que el procesamiento de video con FFmpeg WebAssembly se ejecute en un documento en segundo plano para mejorar el rendimiento.</li>
@@ -188,7 +188,7 @@
 
                         <div>
                             <h2 class="text-xl font-bold text-white mb-3">6. Seguridad de los datos</h2>
-                            <p>Como tus prompts, archivos multimedia, historial de descargas y configuración permanecen estrictamente en tu dispositivo local y nunca se envían a servidores externos, tu contenido sigue bajo tu control. Nuestro servicio de licencias almacena únicamente los registros de licencia y plazas de dispositivo necesarios para verificar claves PRO y gestionar hasta 3 dispositivos; nunca tus prompts, imágenes, videos ni tu actividad de navegación.</p>
+                            <p>Como tus prompts, archivos multimedia, historial de descargas y configuración nunca se nos envían, tu contenido sigue bajo tu control. Nuestro servicio de licencias almacena únicamente los registros de licencia y plazas de dispositivo necesarios para verificar claves PRO y gestionar hasta 3 dispositivos; nunca tus prompts, imágenes, videos ni tu actividad de navegación.</p>
                         </div>
 
                         <div>

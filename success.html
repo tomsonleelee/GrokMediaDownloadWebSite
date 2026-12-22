@@ -104,6 +104,42 @@
         .checkmark-animate {
             animation: checkmark 0.5s ease-out forwards;
         }
+        .gmm-companion-card {
+            background: rgba(15, 23, 42, 0.85);
+            border: 1px solid rgba(245, 197, 66, 0.32);
+            border-radius: 1rem;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+            text-align: left;
+        }
+        .gmm-companion-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.375rem;
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            color: #f5c542;
+            margin-bottom: 0.5rem;
+        }
+        .gmm-companion-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-top: 1rem;
+            padding: 0.625rem 1.25rem;
+            border-radius: 0.75rem;
+            background: #f5c542;
+            color: #0b0f1a;
+            font-weight: 700;
+            font-size: 0.875rem;
+            text-decoration: none;
+            transition: background-color 0.15s ease;
+        }
+        .gmm-companion-cta:hover {
+            background: #e8b92f;
+        }
     </style>
 </head>
 
@@ -153,7 +189,7 @@
                     <i data-lucide="clock" class="w-5 h-5 text-amber-400"></i>
                     <span>Payment is still processing</span>
                 </h2>
-                <p class="text-slate-300">Some payment methods (PayPal, bank debits) take a few minutes to settle. We&#x27;ll e-mail your key as soon as it clears. Keep this page open — it checks again automatically.</p>
+                <p class="text-slate-300">Some payment methods (bank debits) take a few minutes to settle. We&#x27;ll e-mail your key as soon as it clears. Keep this page open — it checks again automatically.</p>
                 <p class="lk-email-wrap text-slate-300 mt-2" hidden>It will go to <strong class="lk-email text-white"></strong>.</p>
                 <p class="lk-ref-wrap text-slate-500 text-xs mt-4" hidden><span class="font-mono">Order reference: <span class="lk-ref"></span></span> — quote it when you contact support.</p>
             </div>
@@ -212,6 +248,20 @@
                     <i data-lucide="monitor-smartphone" class="w-4 h-4 mt-0.5 flex-shrink-0"></i>
                     <span>One key activates up to 3 devices. Reinstalling on the same device doesn&#x27;t use a slot; uninstalling the extension frees one. Your key starts with GMD- and needs GrokMediaDownloader 2.6.0 or newer; if the extension rejects it, update the extension from the Chrome Web Store first.</span>
                 </p>
+            </div>
+
+            <!-- Grok Media Manager Companion Card -->
+            <div id="gmm-success-card" class="gmm-companion-card">
+                <div class="gmm-companion-badge">
+                    <i data-lucide="layout-grid" class="w-4 h-4"></i>
+                    <span>Companion Extension · GMD PRO Perk</span>
+                </div>
+                <h2 class="text-lg font-bold text-white mb-2">Organize, tag &amp; search your Grok Imagine library with Grok Media Manager</h2>
+                <p class="text-slate-300 text-sm leading-relaxed">Keep every image and video you create searchable by prompt, tags, ratings and notes — plus local backup. As a GrokMediaDownloader PRO owner, you get <strong class="text-white">$10 off Lifetime</strong> or <strong class="text-white">your first month free on Monthly</strong>.</p>
+                <a href="/manager/?utm_source=gmd&amp;utm_medium=website&amp;utm_campaign=post_purchase&amp;utm_content=success_gmm_card#upgrade-form" data-track="gmm_success_card" class="gmm-companion-cta">
+                    <span>See Grok Media Manager &amp; claim discount</span>
+                    <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </a>
             </div>
 
             <!-- Rate Us CTA -->

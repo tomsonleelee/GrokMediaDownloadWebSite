@@ -444,6 +444,9 @@ async function loadComponents() {
             const headerEl = document.getElementById('header-placeholder');
             if (headerEl) {
                 headerEl.innerHTML = headerHTML;
+                if (/\/success(\.html|\/)?$/i.test(window.location.pathname)) {
+                    headerEl.querySelectorAll('button[onclick*="openCheckout"]').forEach(btn => btn.remove());
+                }
             }
         }
 
@@ -806,9 +809,22 @@ function initConversionTracking() {
     });
 }
 
-// Grok Media Manager cross-links (nav, footer, homepage section)
+// Show feature-limit callout on pricing pages when arriving from the extension PRO gate
+function initFeatureLimitBanner() {
+    const banner = document.getElementById('feature-limit-banner');
+    if (!banner) return;
+    try {
+        const params = new URLSearchParams(window.location.search);
+        if (params.get('utm_content') === 'feature_limit') {
+            banner.hidden = false;
+            banner.classList.add('is-visible');
+        }
+    } catch (e) {}
+}
+
+// Grok Media Manager cross-links (nav, footer, homepage section, success page card)
 document.addEventListener('click', function(e) {
-    const link = e.target.closest('a[href="/manager/"]');
+    const link = e.target.closest('a[href*="/manager/"]');
     if (!link) return;
     Analytics.track('gmm_link_click', {
         link_location: link.getAttribute('data-track') || 'other',
@@ -834,6 +850,7 @@ if (typeof gtag === 'function') {
 // --- Initialization ---
 window.addEventListener('DOMContentLoaded', () => {
     loadComponents();
+    initFeatureLimitBanner();
     initConversionTracking();
     initWebVitalsTracking();
     initJourneyTracking();

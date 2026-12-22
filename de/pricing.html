@@ -146,6 +146,31 @@
         ::-webkit-scrollbar-track { background: #0f172a; }
         ::-webkit-scrollbar-thumb { background: #334155; border-radius: 4px; }
         ::-webkit-scrollbar-thumb:hover { background: #475569; }
+        .feature-limit-banner {
+            display: none;
+            margin-bottom: 2rem;
+            padding: 1.25rem 1.5rem;
+            border-radius: 1rem;
+            border: 1px solid rgba(236, 72, 153, 0.45);
+            background: linear-gradient(90deg, rgba(236, 72, 153, 0.14), rgba(147, 51, 234, 0.14));
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem 1.5rem;
+            flex-wrap: wrap;
+        }
+        .feature-limit-banner.is-visible {
+            display: flex;
+        }
+        .feature-limit-banner p {
+            margin: 0;
+            flex: 1 1 320px;
+            color: #f8fafc;
+            font-size: 0.98rem;
+            line-height: 1.55;
+        }
+        .feature-limit-banner button {
+            flex: 0 0 auto;
+        }
     </style>
 </head>
 
@@ -183,6 +208,14 @@
     <!-- Pricing Cards -->
     <section class="pb-24">
         <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Feature Limit Banner (shown only when utm_content=feature_limit) -->
+            <div id="feature-limit-banner" class="feature-limit-banner" role="region" aria-label="PRO upgrade notice" hidden>
+                <p>Du hast ein Limit der kostenlosen Version erreicht. PRO hebt es auf: Video-Downloads, deine gesamte Bibliothek und HD-Upgrades. Einmalig US$4.99, 7 Tage Geld-zurück-Garantie.</p>
+                <button type="button" onclick="openCheckout()" class="px-6 py-3 bg-gradient-to-r from-pink-600 to-purple-600 hover:from-pink-500 hover:to-purple-500 text-white rounded-xl font-bold text-base transition-all inline-flex items-center justify-center gap-2 whitespace-nowrap">
+                    <span>PRO jetzt aktivieren</span>
+                    <i data-lucide="zap" class="w-4 h-4"></i>
+                </button>
+            </div>
             <div class="grid md:grid-cols-2 gap-8">
                 <!-- Free Tier -->
                 <div class="bg-slate-900 border border-slate-800 rounded-3xl p-8 relative">
@@ -546,7 +579,7 @@
 
                 <div class="bg-slate-900 border border-slate-800 rounded-xl p-6">
                     <h3 class="font-bold text-white mb-2">Welche Zahlungsmethoden gibt es?</h3>
-                    <p class="text-slate-400 text-sm">Zahlungen werden von Stripe abgewickelt und unterstützen gängige Kredit- und Debitkarten, Apple Pay, Google Pay, PayPal und je nach Region weitere Methoden. Dein Lizenzschlüssel erscheint direkt nach der Zahlung auf der Bestätigungsseite und wird dir zusätzlich per E-Mail zugeschickt. Lizenzen, die vor der Umstellung auf Stripe über Lemon Squeezy gekauft wurden, funktionieren unverändert weiter, mit dem Gerätelimit, das beim Kauf galt. Von Stripe ausgestellte Schlüssel beginnen mit GMD- und benötigen GrokMediaDownloader 2.6.0 oder neuer; lehnt eine ältere Version den Schlüssel ab, aktualisiere zuerst die Erweiterung über den Chrome Web Store.</p>
+                    <p class="text-slate-400 text-sm">Zahlungen werden von Stripe abgewickelt und unterstützen gängige Kredit- und Debitkarten, Apple Pay, Google Pay und je nach Region weitere Methoden. Dein Lizenzschlüssel erscheint direkt nach der Zahlung auf der Bestätigungsseite und wird dir zusätzlich per E-Mail zugeschickt. Lizenzen, die vor der Umstellung auf Stripe über Lemon Squeezy gekauft wurden, funktionieren unverändert weiter, mit dem Gerätelimit, das beim Kauf galt. Von Stripe ausgestellte Schlüssel beginnen mit GMD- und benötigen GrokMediaDownloader 2.6.0 oder neuer; lehnt eine ältere Version den Schlüssel ab, aktualisiere zuerst die Erweiterung über den Chrome Web Store.</p>
                 </div>
 
                 <div class="bg-slate-900 border border-slate-800 rounded-xl p-6">

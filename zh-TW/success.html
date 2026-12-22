@@ -104,6 +104,42 @@
         .checkmark-animate {
             animation: checkmark 0.5s ease-out forwards;
         }
+        .gmm-companion-card {
+            background: rgba(15, 23, 42, 0.85);
+            border: 1px solid rgba(245, 197, 66, 0.32);
+            border-radius: 1rem;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+            text-align: left;
+        }
+        .gmm-companion-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.375rem;
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            color: #f5c542;
+            margin-bottom: 0.5rem;
+        }
+        .gmm-companion-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-top: 1rem;
+            padding: 0.625rem 1.25rem;
+            border-radius: 0.75rem;
+            background: #f5c542;
+            color: #0b0f1a;
+            font-weight: 700;
+            font-size: 0.875rem;
+            text-decoration: none;
+            transition: background-color 0.15s ease;
+        }
+        .gmm-companion-cta:hover {
+            background: #e8b92f;
+        }
     </style>
 </head>
 
@@ -155,7 +191,7 @@
                     <i data-lucide="clock" class="w-5 h-5 text-amber-400"></i>
                     <span>付款仍在處理中</span>
                 </h2>
-                <p class="text-slate-300">部分付款方式（PayPal、銀行扣款）需要幾分鐘才會入帳。入帳後我們會立即把授權碼寄給您。請保持本頁開啟，系統會自動重新查詢。</p>
+                <p class="text-slate-300">部分付款方式（銀行扣款）需要幾分鐘才會入帳。入帳後我們會立即把授權碼寄給您。請保持本頁開啟，系統會自動重新查詢。</p>
                 <p class="lk-email-wrap text-slate-300 mt-2" hidden>將寄到 <strong class="lk-email text-white"></strong>。</p>
                 <p class="lk-ref-wrap text-slate-500 text-xs mt-4" hidden><span class="font-mono">訂單編號: <span class="lk-ref"></span></span> — 聯絡客服時請附上。</p>
             </div>
@@ -214,6 +250,20 @@
                     <i data-lucide="monitor-smartphone" class="w-4 h-4 mt-0.5 flex-shrink-0"></i>
                     <span>一組授權碼最多可啟用 3 台裝置。同一台裝置重新安裝不會佔用名額；移除擴充功能會釋放名額。您的授權碼以 GMD- 開頭，需要 GrokMediaDownloader 擴充功能 2.6.0 以上版本；若擴充功能不接受授權碼，請先到 Chrome 線上應用程式商店更新。</span>
                 </p>
+            </div>
+
+            <!-- Grok Media Manager Companion Card -->
+            <div id="gmm-success-card" class="gmm-companion-card">
+                <div class="gmm-companion-badge">
+                    <i data-lucide="layout-grid" class="w-4 h-4"></i>
+                    <span>姊妹擴充功能 · GMD PRO 專屬優惠</span>
+                </div>
+                <h2 class="text-lg font-bold text-white mb-2">用 Grok Media Manager 整理、加標籤並用提示詞搜尋圖庫</h2>
+                <p class="text-slate-300 text-sm leading-relaxed">把你在 Grok 創作的圖片與影片集中管理，支援提示詞搜尋、標籤、評分、筆記與本機備份。身為 GrokMediaDownloader PRO 用戶，升級享<strong class="text-white">終身方案折抵 $10</strong> 或<strong class="text-white">月繳方案首月免費</strong>。</p>
+                <a href="/manager/zh-TW/?utm_source=gmd&amp;utm_medium=website&amp;utm_campaign=post_purchase&amp;utm_content=success_gmm_card#upgrade-form" data-track="gmm_success_card" class="gmm-companion-cta">
+                    <span>前往 Grok Media Manager 查看優惠</span>
+                    <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </a>
             </div>
 
             <!-- Rate Us CTA -->

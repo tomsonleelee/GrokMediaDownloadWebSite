@@ -104,6 +104,42 @@
         .checkmark-animate {
             animation: checkmark 0.5s ease-out forwards;
         }
+        .gmm-companion-card {
+            background: rgba(15, 23, 42, 0.85);
+            border: 1px solid rgba(245, 197, 66, 0.32);
+            border-radius: 1rem;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+            text-align: left;
+        }
+        .gmm-companion-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.375rem;
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            color: #f5c542;
+            margin-bottom: 0.5rem;
+        }
+        .gmm-companion-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-top: 1rem;
+            padding: 0.625rem 1.25rem;
+            border-radius: 0.75rem;
+            background: #f5c542;
+            color: #0b0f1a;
+            font-weight: 700;
+            font-size: 0.875rem;
+            text-decoration: none;
+            transition: background-color 0.15s ease;
+        }
+        .gmm-companion-cta:hover {
+            background: #e8b92f;
+        }
     </style>
 </head>
 
@@ -153,7 +189,7 @@
                     <i data-lucide="clock" class="w-5 h-5 text-amber-400"></i>
                     <span>Die Zahlung wird noch verarbeitet</span>
                 </h2>
-                <p class="text-slate-300">Manche Zahlungsmethoden (PayPal, Lastschrift) brauchen ein paar Minuten bis zur Bestätigung. Wir schicken dir deinen Schlüssel per E-Mail, sobald die Zahlung eingegangen ist. Lass diese Seite geöffnet – sie prüft automatisch erneut.</p>
+                <p class="text-slate-300">Manche Zahlungsmethoden (Lastschrift) brauchen ein paar Minuten bis zur Bestätigung. Wir schicken dir deinen Schlüssel per E-Mail, sobald die Zahlung eingegangen ist. Lass diese Seite geöffnet – sie prüft automatisch erneut.</p>
                 <p class="lk-email-wrap text-slate-300 mt-2" hidden>Er geht an <strong class="lk-email text-white"></strong>.</p>
                 <p class="lk-ref-wrap text-slate-500 text-xs mt-4" hidden><span class="font-mono">Bestellreferenz: <span class="lk-ref"></span></span> – gib sie an, wenn du den Support kontaktierst.</p>
             </div>
@@ -212,6 +248,20 @@
                     <i data-lucide="monitor-smartphone" class="w-4 h-4 mt-0.5 flex-shrink-0"></i>
                     <span>Ein Schlüssel aktiviert bis zu 3 Geräte. Eine Neuinstallation auf demselben Gerät belegt keinen Platz, das Deinstallieren der Erweiterung gibt einen frei. Dein Schlüssel beginnt mit GMD- und benötigt GrokMediaDownloader 2.6.0 oder neuer; lehnt die Erweiterung ihn ab, aktualisiere sie zuerst über den Chrome Web Store.</span>
                 </p>
+            </div>
+
+            <!-- Grok Media Manager Companion Card -->
+            <div id="gmm-success-card" class="gmm-companion-card">
+                <div class="gmm-companion-badge">
+                    <i data-lucide="layout-grid" class="w-4 h-4"></i>
+                    <span>Begleiterweiterung · GMD-PRO-Vorteil</span>
+                </div>
+                <h2 class="text-lg font-bold text-white mb-2">Grok-Imagine-Bibliothek ordnen, taggen &amp; durchsuchen mit Grok Media Manager</h2>
+                <p class="text-slate-300 text-sm leading-relaxed">Durchsuche deine Grok-Medien nach Prompts, Tags, Bewertungen und Notizen – inklusive lokalem Backup. Mit GrokMediaDownloader PRO erhältst du <strong class="text-white">$10 Rabatt auf Lifetime</strong> oder den <strong class="text-white">ersten Monat gratis im Monatsabo</strong>.</p>
+                <a href="/manager/de/?utm_source=gmd&amp;utm_medium=website&amp;utm_campaign=post_purchase&amp;utm_content=success_gmm_card#upgrade-form" data-track="gmm_success_card" class="gmm-companion-cta">
+                    <span>Grok Media Manager &amp; Rabatt ansehen</span>
+                    <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </a>
             </div>
 
             <!-- Rate Us CTA -->

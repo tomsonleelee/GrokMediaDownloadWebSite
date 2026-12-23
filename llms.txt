@@ -24,7 +24,7 @@ In July 2026 Grok moved to a new media backend. Versions before 2.5.0 cannot det
 ## Guides
 Each guide is also available in Traditional Chinese, Japanese, Korean, Spanish and German under /zh-TW/, /ja/, /ko/, /es/ and /de/.
 - How to Download All Your Grok Imagine Favorites at Once: https://grokmedia.kario-studio.com/library-download.html — back up every image and video in your library, one folder per conversation, step by step
-- Grok favorites not loading? Back up your library: https://grokmedia.kario-studio.com/grok-favorites-not-loading.html — why new generations no longer appear in Saved, and how to back up everything anyway
+- Grok Imagine Tab Gone or Favorites Empty? Where Your Images Went: https://grokmedia.kario-studio.com/grok-favorites-not-loading.html — where to find images that no longer show in Favorites, what changed in Grok in 2026, and how to back up your whole library
 - Save Grok Imagine videos with their prompts: https://grokmedia.kario-studio.com/save-grok-imagine-prompts.html — put each prompt in the filename or in a .json file next to the file
 - Download Grok videos in HD: https://grokmedia.kario-studio.com/download-grok-videos-hd.html — check which videos are SD, HD/720p or 1080p, upscale them and download the better version
 - Grok download button missing after update: https://grokmedia.kario-studio.com/grok-download-button-missing.html — fix greyed-out Generate List and Start Download buttons after Grok's November 2026 change

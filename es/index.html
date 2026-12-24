@@ -177,6 +177,30 @@
     }
     </script>
 
+
+    <!-- Schema.org - VideoObject (explainer) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "VideoObject",
+      "name": "Grok Media Downloader en 28 segundos",
+      "description": "Video explicativo de la extensión de Chrome GrokMediaDownloader: tres fuentes de descarga, carpetas inteligentes y nombres de archivo personalizados, copia de seguridad de toda la biblioteca sin agotar la memoria, mejora a 1080p y comparativa Free vs PRO.",
+      "thumbnailUrl": "https://grokmedia.kario-studio.com/assets/explainer/gmd-explainer-poster.jpg",
+      "uploadDate": "2026-10-25T00:00:00+08:00",
+      "contentUrl": "https://grokmedia.kario-studio.com/assets/explainer/gmd-explainer.mp4",
+      "duration": "PT29S",
+      "inLanguage": "en",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Kario Studio",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://grokmedia.kario-studio.com/assets/icon-512.png"
+        }
+      }
+    }
+    </script>
+
     <!-- PWA -->
     <link rel="manifest" href="/manifest.json">
     <meta name="theme-color" content="#db2777">
@@ -416,6 +440,27 @@
     </section>
 
     <!-- Legacy Favorite source notice (v2.5.1) -->
+
+    <!-- Explainer video (28 s, English, shared by all editions) -->
+    <section id="explainer" class="py-16 bg-slate-950 border-t border-slate-800">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-8">
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-3">Míralo en 28 segundos</h2>
+                <p class="text-slate-400 max-w-3xl mx-auto">Tres fuentes de descarga, carpetas inteligentes, bibliotecas grandes y mejora a 1080p: toda la extensión en un clip breve.</p>
+            </div>
+            <div class="relative rounded-2xl overflow-hidden border border-slate-800 shadow-2xl bg-slate-900">
+                <video id="explainer-video" class="w-full aspect-video bg-slate-900" autoplay muted loop playsinline preload="metadata" poster="/assets/explainer/gmd-explainer-poster.jpg">
+                    <source src="/assets/explainer/gmd-explainer.webm" type="video/webm">
+                    <source src="/assets/explainer/gmd-explainer.mp4" type="video/mp4">
+                </video>
+                <button type="button" id="explainer-sound" onclick="toggleExplainerSound()" aria-pressed="false" data-label-on="Activar sonido" data-label-off="Silenciar" class="absolute bottom-4 right-4 inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-950/80 backdrop-blur border border-slate-700 text-sm font-semibold text-white hover:border-pink-400 transition-colors">
+                    <i data-lucide="volume-2" class="w-4 h-4"></i>
+                    <span>Activar sonido</span>
+                </button>
+            </div>
+            <p class="text-center text-slate-500 text-xs mt-3">Música: <a href="https://incompetech.com/music/royalty-free/" target="_blank" rel="noopener noreferrer" class="hover:text-slate-300 underline">"Wallpaper" by Kevin MacLeod (incompetech.com)</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer" class="hover:text-slate-300 underline">CC BY 4.0</a></p>
+        </div>
+    </section>
 
     <!-- Why a dedicated Grok downloader (comparison) -->
     <section id="compare" class="py-20 bg-slate-900/50 border-t border-slate-800">

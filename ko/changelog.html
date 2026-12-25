@@ -141,6 +141,26 @@
     <section class="pb-20">
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
             <p class="text-slate-400 text-sm">이슈 번호는 공개 GitHub 저장소에 등록된 신고를 가리킵니다.</p>
+            <article id="v2-6-11" class="bg-slate-900 border border-slate-800 rounded-2xl p-6 md:p-8">
+                <div class="flex flex-wrap items-baseline gap-x-4 gap-y-1 mb-3">
+                    <h2 class="text-2xl font-bold text-white">v2.6.11</h2>
+                    <time datetime="2026-12-25" class="text-slate-500 text-sm">2026-12-25</time>
+                    <span class="text-xs font-semibold px-2 py-0.5 rounded-full bg-amber-500/15 text-amber-300">수정</span>
+                </div>
+                <h3 class="text-lg font-semibold text-pink-300 mb-3">‘다운로드 기록 초기화’가 선택한 다운로드 소스의 기록을 지우도록 수정</h3>
+                <p class="text-slate-400 mb-4">문제 수정 중심의 업데이트입니다. 새 권한이나 가격·라이선스 변경은 없습니다.</p>
+                <ul class="list-disc pl-5 space-y-2 text-slate-300">
+                    <li>이제 ‘다운로드 기록 초기화’는 선택한 다운로드 소스(즐겨찾기, 태그, 모든 생성 미디어)의 기록을 지웁니다. 이전에는 ‘즐겨찾기’의 기록만 지워져 ‘모든 생성 미디어’의 파일이 계속 다운로드된 것으로 처리되었습니다. ‘태그’를 선택한 경우에는 모든 태그의 기록을 지웁니다.</li>
+                    <li>초기화한 뒤 다시 다운로드하려면 ‘1. 목록 생성’을 다시 누르세요. 컴퓨터에 있는 기존 파일은 삭제되지 않으므로 이름에 ‘(1)’이 붙은 사본이 생길 수 있습니다.</li>
+                    <li>다운로드가 끝난 뒤 버튼이 더 이상 ‘다운로드 중지’로 되돌아가지 않습니다.</li>
+                    <li>Delete Old는 사용자가 확인한 목록에 있는 항목만 삭제합니다. 다른 Grok 탭의 스캔으로 목록이 바뀌었다면 아무것도 삭제하지 않고 다시 스캔하도록 안내합니다.</li>
+                    <li>커스텀 파일명 템플릿이 비어 있으면 ‘즐겨찾기’와 ‘태그’에서 받은 동영상과 ‘프로젝트별’로 받은 파일이 ‘null’ 대신 기본 파일명으로 저장됩니다.</li>
+                    <li>HD Upgrade가 끝난 뒤 더 이상 Grok의 ‘저장됨’ 페이지로 이동하지 않으므로, 같은 탭에서 진행 중인 다운로드, 스캔, 대기열이 중단되지 않습니다.</li>
+                    <li>이제 사이드 패널에서 Story Mode를 사용할 수 없다는 점과 계속 사용할 수 있는 기능을 안내합니다. 저장된 스토리보드는 삭제되지 않습니다.</li>
+                </ul>
+                <p class="text-slate-500 text-sm mt-4">업데이트 후: Chrome이 업데이트를 자동으로 적용합니다. 열려 있는 Grok 탭을 새로고침하세요. 다시 활성화할 필요는 없습니다.</p>
+            </article>
+
             <article id="v2-6-10" class="bg-slate-900 border border-slate-800 rounded-2xl p-6 md:p-8">
                 <div class="flex flex-wrap items-baseline gap-x-4 gap-y-1 mb-3">
                     <h2 class="text-2xl font-bold text-white">v2.6.10</h2>

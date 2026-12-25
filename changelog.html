@@ -141,6 +141,26 @@
     <section class="pb-20">
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
             <p class="text-slate-400 text-sm">Issue numbers refer to reports on the public GitHub repository.</p>
+            <article id="v2-6-11" class="bg-slate-900 border border-slate-800 rounded-2xl p-6 md:p-8">
+                <div class="flex flex-wrap items-baseline gap-x-4 gap-y-1 mb-3">
+                    <h2 class="text-2xl font-bold text-white">v2.6.11</h2>
+                    <time datetime="2026-12-25" class="text-slate-500 text-sm">2026-12-25</time>
+                    <span class="text-xs font-semibold px-2 py-0.5 rounded-full bg-amber-500/15 text-amber-300">Fix</span>
+                </div>
+                <h3 class="text-lg font-semibold text-pink-300 mb-3">“Reset Download History” now clears the history of the source you selected</h3>
+                <p class="text-slate-400 mb-4">A maintenance update: no new permissions and no pricing or licensing change.</p>
+                <ul class="list-disc pl-5 space-y-2 text-slate-300">
+                    <li>“Reset Download History” now clears the history of the download source you selected (Favorite, Tag or All Generated Media). Before, it only cleared the Favorite history, so files from All Generated Media still counted as downloaded. With Tag selected, it clears the history of all tags.</li>
+                    <li>After a reset, click “1. Generate List” again to download the files once more. Files already on your computer are not deleted, so you may get copies with “(1)” in the name.</li>
+                    <li>The download button no longer switches back to “Stop Download” after a download has finished.</li>
+                    <li>Delete Old only deletes the items on the list you confirmed. If a scan in another Grok tab has replaced that list, nothing is deleted and you are asked to scan again.</li>
+                    <li>If the custom filename template is empty, videos from Favorite and Tag downloads, and files saved with “Group by Project”, now get a default name instead of “null”.</li>
+                    <li>HD Upgrade no longer opens Grok’s Saved page when it finishes, so it no longer interrupts a download, a scan or the queue running in the same tab.</li>
+                    <li>The side panel now says that Story Mode is out of service and lists what still works. Saved storyboards are not deleted.</li>
+                </ul>
+                <p class="text-slate-500 text-sm mt-4">After updating: Chrome applies the update automatically; refresh any open Grok tab. No re-activation is needed.</p>
+            </article>
+
             <article id="v2-6-10" class="bg-slate-900 border border-slate-800 rounded-2xl p-6 md:p-8">
                 <div class="flex flex-wrap items-baseline gap-x-4 gap-y-1 mb-3">
                     <h2 class="text-2xl font-bold text-white">v2.6.10</h2>

@@ -141,6 +141,22 @@
     <section class="pb-20">
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
             <p class="text-slate-400 text-sm">issue番号は公開GitHubリポジトリに寄せられた報告の番号です。</p>
+            <article id="v2-6-12" class="bg-slate-900 border border-slate-800 rounded-2xl p-6 md:p-8">
+                <div class="flex flex-wrap items-baseline gap-x-4 gap-y-1 mb-3">
+                    <h2 class="text-2xl font-bold text-white">v2.6.12</h2>
+                    <time datetime="2026-12-26" class="text-slate-500 text-sm">2026-12-26</time>
+                    <span class="text-xs font-semibold px-2 py-0.5 rounded-full bg-amber-500/15 text-amber-300">改善</span>
+                </div>
+                <h3 class="text-lg font-semibold text-pink-300 mb-3">プロンプトの取得中に途中経過を保存するようになりました</h3>
+                <p class="text-slate-400 mb-4">今回の変更は 1 点だけです。新しい権限はなく、価格とライセンスにも変更はありません。</p>
+                <ul class="list-disc pl-5 space-y-2 text-slate-300">
+                    <li>「1. リスト生成」でプロンプトを取得している間、50 会話ごとに途中経過を保存するようになりました。これまでは、取得が終わった時点で一度だけ保存していました。</li>
+                    <li>Chrome が強制終了したり、Grok のタブを閉じたり再読み込みしたりした場合でも、失われるのは最大で直近の 50 会話分のプロンプトだけです。「1. リスト生成」をもう一度押すと、保存済みのプロンプトはそのまま使われます。</li>
+                    <li>接続が切れただけの場合は、これまでどおり、取得済みのプロンプトは残ります。</li>
+                </ul>
+                <p class="text-slate-500 text-sm mt-4">更新後：Chromeが自動的に更新を適用します。開いているGrokのタブを更新してください。再有効化は不要です。</p>
+            </article>
+
             <article id="v2-6-11" class="bg-slate-900 border border-slate-800 rounded-2xl p-6 md:p-8">
                 <div class="flex flex-wrap items-baseline gap-x-4 gap-y-1 mb-3">
                     <h2 class="text-2xl font-bold text-white">v2.6.11</h2>

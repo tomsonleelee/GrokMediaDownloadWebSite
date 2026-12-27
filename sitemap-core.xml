@@ -251,9 +251,15 @@
   </url>
   <url>
     <loc>https://grokmedia.kario-studio.com/manager/guides/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://grokmedia.kario-studio.com/manager/guides/grok-imagine-deleted/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://grokmedia.kario-studio.com/manager/guides/organize-grok-imagine-images/</loc>
@@ -263,7 +269,7 @@
   </url>
   <url>
     <loc>https://grokmedia.kario-studio.com/manager/guides/find-grok-imagine-prompt/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

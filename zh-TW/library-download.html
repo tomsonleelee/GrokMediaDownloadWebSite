@@ -61,222 +61,235 @@
 
     <!-- Schema.org - TechArticle -->
     <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "TechArticle",
-      "headline": "如何一次下載所有 Grok Imagine 收藏",
-      "alternativeHeadline": "整庫下載逐步教學",
-      "description": "使用 Grok Media Downloader Chrome 擴充功能，一次下載所有 Grok Imagine 收藏、圖片與影片的逐步教學。",
-      "image": "https://grokmedia.kario-studio.com/assets/og-library-download.jpg",
-      "inLanguage": "zh-TW",
-      "datePublished": "2026-07-29",
-      "dateModified": "2026-11-28",
-      "mainEntityOfPage": "https://grokmedia.kario-studio.com/zh-TW/library-download.html",
-      "author": { "@type": "Organization", "name": "Kario Studio", "url": "https://www.kario-studio.com" },
-      "publisher": { "@type": "Organization", "name": "Kario Studio", "url": "https://www.kario-studio.com" },
-      "about": { "@type": "SoftwareApplication", "name": "Grok Media Downloader", "applicationCategory": "BrowserApplication", "operatingSystem": "Chrome" }
-    }
-    </script>
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "如何一次下載所有 Grok Imagine 收藏",
+  "alternativeHeadline": "整庫下載逐步教學",
+  "description": "使用 Grok Media Downloader Chrome 擴充功能，一次下載所有 Grok Imagine 收藏、圖片與影片的逐步教學。",
+  "image": "https://grokmedia.kario-studio.com/assets/og-library-download.jpg",
+  "inLanguage": "zh-TW",
+  "datePublished": "2026-07-29",
+  "dateModified": "2026-12-29",
+  "mainEntityOfPage": "https://grokmedia.kario-studio.com/zh-TW/library-download.html",
+  "author": {
+    "@type": "Organization",
+    "name": "Kario Studio",
+    "url": "https://www.kario-studio.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Kario Studio",
+    "url": "https://www.kario-studio.com"
+  },
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "Grok Media Downloader",
+    "applicationCategory": "BrowserApplication",
+    "operatingSystem": "Chrome"
+  }
+}
+</script>
 
     <!-- Schema.org - BreadcrumbList -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
     {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "首頁",
-          "item": "https://grokmedia.kario-studio.com/zh-TW/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "如何一次下載所有 Grok Imagine 收藏",
-          "item": "https://grokmedia.kario-studio.com/zh-TW/library-download.html"
-        }
-      ]
+      "@type": "ListItem",
+      "position": 1,
+      "name": "首頁",
+      "item": "https://grokmedia.kario-studio.com/zh-TW/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "如何一次下載所有 Grok Imagine 收藏",
+      "item": "https://grokmedia.kario-studio.com/zh-TW/library-download.html"
     }
-    </script>
+  ]
+}
+</script>
 
     <!-- Schema.org - FAQPage (generated from the visible Troubleshooting and FAQ entries) -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
     {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "「生成下載列表」和「開始下載」變成灰色",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "先確認目前的分頁是 grok.com 頁面；在其他網站上，彈出視窗會停用這兩個按鈕，並附上前往 Grok Library 的連結。如果已經在 grok.com 上，按鈕仍是灰色，代表你的擴充功能版本早於 2.6.3。2026 年 11 月 12 至 13 日，Grok 把 Imagine 併入 Grok 主程式，舊版因此認不出頁面。Chrome 會在幾小時內自動更新擴充功能；想立刻更新，請開啟 chrome://extensions，開啟「開發人員模式」再按「更新」。完整說明：Grok 更新後下載按鈕不見了。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "生成下載列表什麼都沒找到，或漏掉最新的圖片",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "請檢查 下載來源 選擇器。如果仍是收藏，請切換到 所有生成媒體（依對話）。自 Grok 2026 年 7 月的變更後，新生成的作品不再加入收藏，所以用收藏來源掃描確實可能一無所獲。整庫來源人人都能免費使用（最近 7 天的圖片；影片與完整媒體庫需要 PRO），且自 v2.5.1 起就是預設來源。切換後再按一次生成下載列表即可。背景說明請看Grok 收藏不顯示？備份你的媒體庫。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "只下載到圖片，沒有影片",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "免費版本來就只下載圖片。下載影片（🎬 媒體類型中的 🎬 視頻 (Pro)）需要 PRO 授權。在彈出視窗的授權區塊啟用 PRO 後，勾選視頻，重新生成下載列表再按開始下載；已經下載的圖片會被下載紀錄略過。請參考價格方案。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "下載自己暫停了",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "這是預先安排的暫停，不是錯誤。擴充功能每下載 250 支影片就會暫停一次，預設等待 3 分鐘後自動繼續；單次下載超過 250 支影片時，下載摘要會先提醒。等待時間可以在 ⚙️ 設定 → ⏱️ 速率限制冷卻 中調整為 1 到 60 分鐘。你不需要按任何東西，保持瀏覽器和 grok.com 分頁開著即可。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "下載了幾千個檔案之後開始失敗",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "在非常長的下載過程中，Grok 可能中途開始拒絕下載，例如下載了幾千支影片之後出現 HTTP 403 錯誤。請重新整理 grok.com 分頁，打開彈出視窗再按一次開始。下載紀錄會略過已經存好的檔案，只補抓缺少的部分。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "HD 畫質升級顯示所有影片都已升級",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "原因和清單是空的一樣：升級掃描讀的是所選來源的清單，而收藏清單並不完整。請把升級來源設為 🌐 整庫、重新產生清單，再執行一次升級掃描。自 v2.5 起掃描結果會收斂：重複執行會得到相同結果，而且 1080p 被當成獨立層級追蹤，720p 檔案不會再被誤認為最高畫質。HD 畫質升級是 PRO 功能。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "檔名、資料夾名稱或 metadata.json 裡沒有提示詞",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Grok 自 2026 年 9 月起不再隨媒體清單傳送提示詞。請更新到 v2.5.6 或更新版本，它會從生成該作品的對話找回每一則提示詞；接著 重新產生一次清單：名稱是在生成下載列表這一步決定的，舊版本產生的清單會沿用舊名稱。若想在檔名中使用提示詞，請在設定中選擇「使用提示詞」檔名格式。找回的提示詞會存入持久快取，之後重新產生清單只要幾秒。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "我在 Grok 建立的標籤不見了，或某個標籤只下載到一個檔案",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Grok 自 2026 年 8 月遷移後同時運行兩套標籤系統，兩者各自缺少對方有的項目。v2.5.2 至 v2.5.4 只讀取新系統。請更新到 v2.5.6 或更新版本：它會同時讀取兩套系統並合併，標籤清單與標籤內容都是兩者的聯集。更新後，請為該標籤重新產生清單。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "檔案遺失了，擴充功能卻說全部都已下載",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "每個來源都有各自的下載紀錄。若是整庫來源，請開啟彈出視窗，展開 🧹 清除操作 並點 清除對話歷史，再於對話框中確認。「重置下載歷史（將重新下載所有檔案）」按鈕只適用於收藏來源，標籤來源則有自己的「清除標籤歷史」按鈕。清除紀錄不會刪除 Grok 上或磁碟裡的任何東西，只是讓下一次執行能重新下載這些項目。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "可以一次下載所有 Grok Imagine 收藏嗎？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "可以。開啟 grok.com/library，點 Grok Media Downloader 圖示，下載來源選 🌟 收藏，再按 1. 生成下載列表 與 2. 開始下載。不過自 2026 年 7 月起，許多帳號的收藏清單不再收到新媒體，所以多數人改用 📦 所有生成媒體（依對話）會得到更完整的結果：不管有沒有收藏，整個媒體庫都會下載。免費版下載圖片，整庫來源涵蓋最近 7 天；PRO 加上影片並取消時間限制。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "什麼是整庫下載？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "整庫下載是 GrokMediaDownloader v2.5 新增的下載來源，會抓取你 Grok Imagine 媒體庫中每一張生成圖片與每一支影片，不限於你標成收藏或歸類到標籤底下的項目。在擴充功能的下載來源選擇器中，它顯示為「📦 所有生成媒體（依對話）」，與收藏、標籤兩個來源並列。由於它讀取的是完整資產清單而非精選子集，想把所有作品完整封存到本機時，就該選它。檔案會依對話分成資料夾，開啟對話的來源圖片與由它生成的影片會放在一起，不會散落在同一層下載目錄裡。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "整庫下載和收藏、標籤下載差在哪裡？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "三種來源對應不同需求，而且彼此完全獨立。收藏只下載你在 Grok 收藏的項目，範圍小而精選。標籤下載特定 Grok 標籤或資料夾底下的所有內容，輸出整理在 tags/{tagName}/ 之下。整庫則忽略這兩種篩選，涵蓋你完整的生成媒體庫，改以對話來整理輸出。每個來源都有各自獨立的下載紀錄，所以下載整庫不會把你的收藏標記成已下載，反之亦然。你可以長期並用三種來源，不必擔心其中一種污染另一種的去重紀錄，這在 v2.5 之前是常見的困擾。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "免費版可以下載影片嗎？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "不行。免費版在每種來源都只下載圖片，整庫來源涵蓋最近 7 天。下載影片、不限時間的完整媒體庫和日期篩選屬於 PRO，一次性 $4.99 買斷。生成下載列表、三種來源、檔名模板、.json metadata 檔與下載紀錄都是免費的。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "擴充功能把檔案存在哪裡？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "存在 Chrome 的「下載」資料夾裡的 grok_downloads。整庫來源寫入 grok_downloads/conversations，一個對話一個資料夾；收藏來源的檔案放在 images 與 videos（依專案分組模式則是 projects），標籤下載放在 tags。每個路徑都能在設定中修改。所有處理都在你的瀏覽器本機完成，檔案直接從 Grok 存到你的磁碟。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "資料夾與檔名是怎麼決定的？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "每個對話會成為一個資料夾，命名格式是 yyyymmdd_提示詞_短ID。對話沒有標題時，擴充功能會改用該對話的提示詞，而不是標成「untitled」，幾個月後再瀏覽時資料夾名稱依然有意義。自 9 月起 Grok 不再於媒體清單提供提示詞，因此 v2.5.6 起改從生成該項目的對話取回提示詞：影片使用自己的動畫提示詞，沒有時才借用來源圖片的。持久的提示詞快取會保存取回的結果，整庫重新產生清單因此從幾分鐘縮短到幾秒。只有檔名或 metadata 設定真的用到提示詞時才會去抓；變更這些設定後，彈出視窗會提示你重新生成列表。若偏好機器風格的命名，「Grok 原生」檔名格式會輸出 grok_image_YYYYMMDD_id。metadata.json 另外會記錄 userId，影片檔名也與產生的清單一致，帶有相同的短 ID 尾碼。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "為什麼我的擴充功能抓不到新產生的 Grok 媒體？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "2026 年 7 月起，Grok 改用全新的「對話 + 資產」媒體後端。舊版擴充功能所依賴的端點已不再支撐 Saved 與媒體庫畫面，因此 v2.5.0 之前的版本看不到那次遷移之後產生的圖片與影片。GrokMediaDownloader v2.5.0 是針對新後端的完整適配，恢復了對新生成媒體的偵測。更新後請開啟 chrome://extensions 重新載入擴充功能，並重新整理 Grok 分頁。你也應該重新產生一次下載清單，讓合併後的標籤結果與 v2.5.6 從生成對話取回的提示詞能夠套用；提示詞檔名與對話資料夾規則是在生成下載列表時寫入的，不會回溯套用到舊版本建立的清單上。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "整庫下載可以用日期篩選嗎？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "可以，需要 PRO。整庫來源支援與收藏來源相同的日期篩選，包括「最近 N 小時」與明確的日期區間；標籤來源沒有日期篩選。掃描會由新到舊走訪媒體庫，一越過所選範圍的結尾就提早停止，所以用日期篩選時不必掃完整個媒體庫才看得到結果。這對大型帳號特別重要：搭配自適應節流與 429 限流退避，8,000 筆以上的資產可以完整掃完，而較窄的日期範圍會快上許多。生成下載列表按鈕會依序回報掃描、影片畫質解析、準備資料夾三個階段的進度，讓你知道目前跑到哪一步。沒有 PRO 時，整庫來源涵蓋最近 7 天。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "v2.5 的 1080p 支援帶來什麼？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "v2.5 在擴充功能各處都把 1080p 當成獨立的畫質層級。下載時會自動選取可用的最高畫質，優先順序是 1080p、HD，再來才是原始檔。掃描統計會分別列出 SD、HD/720p、1080p 各有幾支影片，不再把一切壓成 SD 與 HD 兩類。HD 畫質升級功能（PRO）可以一次提升一階，從 SD 升到 HD，以及從 720p 或 HD 升到 1080p。升級到 1080p 需要付費的 Grok 方案，具體來說是 SuperGrok Heavy，所以它放在一個預設關閉、需明確勾選的選項後面。沒勾選時，擴充功能完全不會送出 1080p 請求。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "為什麼以前重複執行升級掃描，結果每次都不一樣？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Grok 伺服器對剛生成的影片回傳 HD 媒體網址並不穩定：同一支影片在幾秒內連續查詢兩次，可能一次有這個欄位、下一次就沒有，即使解析度欄位本身是穩定的。這讓同一支影片在某次掃描被判為 SD、下一次卻是 HD，因此重複執行「升級最近 N 小時」每次結果都不同。v2.5 加入了只用於升級判斷的畫質記憶，記錄每支影片曾解析到的最高畫質，之後某次查詢不完整時也不會降級。記錄有 30 天有效期與筆數上限，若記住的網址已失效也會自動清除。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "免費版有整庫下載嗎？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "有，涵蓋最近 7 天的圖片。自 v2.5.1 起，下載來源選擇器對所有人免費開放，因為沒有人應該被鎖在一個看不到自己媒體的來源上。免費使用者可以選擇「📦 所有生成媒體（依對話）」並下載最近 7 天的圖片；擴充功能會在介面上寫明這個範圍，不會默默截斷結果。GrokMediaDownloader PRO 為一次性 $4.99 買斷、終身授權，加上影片下載、解除時間限制以封存完整媒體庫，並解鎖日期篩選（指定區間或最近幾小時）。PRO 也包含串流擷取、無限次影片生成佇列、專案下載、HD 與 1080p 升級，以及下載紀錄匯出匯入。所有處理都在你的瀏覽器本機完成，檔案直接從 Grok 存到你的磁碟；唯一的對外連線是向 Kario Studio 授權伺服器驗證授權。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "再跑一次，會不會重複下載同樣的檔案？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "不會。每個來源都有下載紀錄，生成下載列表時會排除已記錄的項目，所以第二次只會抓新的東西。這也代表你可以先中斷一個很長的下載，之後再接著下載，不必從頭來。如果想全部重新下載，請先清除該來源的下載紀錄。"
-          }
-        }
-      ]
+      "@type": "Question",
+      "name": "「生成下載列表」和「開始下載」變成灰色",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "先確認目前的分頁是 grok.com 頁面；在其他網站上，彈出視窗會停用這兩個按鈕，並附上前往 Grok Library 的連結。如果已經在 grok.com 上，按鈕仍是灰色，代表你的擴充功能版本早於 2.6.3。2026 年 11 月 12 至 13 日，Grok 把 Imagine 併入 Grok 主程式，舊版因此認不出頁面。Chrome 會在幾小時內自動更新擴充功能；想立刻更新，請開啟 chrome://extensions，開啟「開發人員模式」再按「更新」。完整說明：Grok 更新後下載按鈕不見了。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "生成下載列表什麼都沒找到，或漏掉最新的圖片",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "請檢查 下載來源 選擇器。如果仍是收藏，請切換到 所有生成媒體（依對話）。自 Grok 2026 年 7 月的變更後，新生成的作品不再加入收藏，所以用收藏來源掃描確實可能一無所獲。整庫來源人人都能免費使用（最近 7 天的圖片；影片與完整媒體庫需要 PRO），且自 v2.5.1 起就是預設來源。切換後再按一次生成下載列表即可。背景說明請看Grok 收藏不顯示？備份你的媒體庫。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "只下載到圖片，沒有影片",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "免費版本來就只下載圖片。下載影片（🎬 媒體類型中的 🎬 視頻 (Pro)）需要 PRO 授權。在彈出視窗的授權區塊啟用 PRO 後，勾選視頻，重新生成下載列表再按開始下載；已經下載的圖片會被下載紀錄略過。請參考價格方案。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "下載自己暫停了",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "這是預先安排的暫停，不是錯誤。擴充功能每下載 250 支影片就會暫停一次，預設等待 3 分鐘後自動繼續；單次下載超過 250 支影片時，下載摘要會先提醒。等待時間可以在 ⚙️ 設定 → ⏱️ 速率限制冷卻 中調整為 1 到 60 分鐘。你不需要按任何東西，保持瀏覽器和 grok.com 分頁開著即可。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "下載了幾千個檔案之後開始失敗",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "在非常長的下載過程中，Grok 可能中途開始拒絕下載，例如下載了幾千支影片之後出現 HTTP 403 錯誤。請重新整理 grok.com 分頁，打開彈出視窗再按一次開始。下載紀錄會略過已經存好的檔案，只補抓缺少的部分。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "HD 畫質升級顯示所有影片都已升級",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "原因和清單是空的一樣：升級掃描讀的是所選來源的清單，而收藏清單並不完整。請把升級來源設為 🌐 整庫、重新產生清單，再執行一次升級掃描。自 v2.5 起掃描結果會收斂：重複執行會得到相同結果，而且 1080p 被當成獨立層級追蹤，720p 檔案不會再被誤認為最高畫質。HD 畫質升級是 PRO 功能。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "檔名、資料夾名稱或 metadata.json 裡沒有提示詞",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Grok 自 2026 年 9 月起不再隨媒體清單傳送提示詞。請更新到 v2.5.6 或更新版本，它會從生成該作品的對話找回每一則提示詞；接著 重新產生一次清單：名稱是在生成下載列表這一步決定的，舊版本產生的清單會沿用舊名稱。若想在檔名中使用提示詞，請在設定中選擇「使用提示詞」檔名格式。找回的提示詞會存入持久快取，之後重新產生清單只要幾秒。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "我在 Grok 建立的標籤不見了，或某個標籤只下載到一個檔案",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Grok 自 2026 年 8 月遷移後同時運行兩套標籤系統，兩者各自缺少對方有的項目。v2.5.2 至 v2.5.4 只讀取新系統。請更新到 v2.5.6 或更新版本：它會同時讀取兩套系統並合併，標籤清單與標籤內容都是兩者的聯集。更新後，請為該標籤重新產生清單。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "檔案遺失了，擴充功能卻說全部都已下載",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "每個來源都有各自的下載紀錄。開啟彈出視窗，選好下載來源，展開 🧹 清除操作，按「重置下載歷史（目前選的下載來源）」，再於對話框中確認，就會清除目前所選來源的紀錄。選標籤時，會清除所有標籤的紀錄。選整庫來源時，也會清除已儲存的提示詞，所以媒體庫很大時，下一次生成下載列表可能會比較久。清除紀錄不會刪除 Grok 上或磁碟裡的任何東西，只是讓下一次執行能重新下載這些項目。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "可以一次下載所有 Grok Imagine 收藏嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "可以。開啟 grok.com/library，點 Grok Media Downloader 圖示，下載來源選 🌟 收藏，再按 1. 生成下載列表 與 2. 開始下載。不過自 2026 年 7 月起，許多帳號的收藏清單不再收到新媒體，所以多數人改用 📦 所有生成媒體（依對話）會得到更完整的結果：不管有沒有收藏，整個媒體庫都會下載。免費版下載圖片，整庫來源涵蓋最近 7 天；PRO 加上影片並取消時間限制。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "什麼是整庫下載？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "整庫下載是 GrokMediaDownloader v2.5 新增的下載來源，會抓取你 Grok Imagine 媒體庫中每一張生成圖片與每一支影片，不限於你標成收藏或歸類到標籤底下的項目。在擴充功能的下載來源選擇器中，它顯示為「📦 所有生成媒體（依對話）」，與收藏、標籤兩個來源並列。由於它讀取的是完整資產清單而非精選子集，想把所有作品完整封存到本機時，就該選它。檔案會依對話分成資料夾，開啟對話的來源圖片與由它生成的影片會放在一起，不會散落在同一層下載目錄裡。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "整庫下載和收藏、標籤下載差在哪裡？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "三種來源對應不同需求，而且彼此完全獨立。收藏只下載你在 Grok 收藏的項目，範圍小而精選。標籤下載特定 Grok 標籤或資料夾底下的所有內容，輸出整理在 tags/{tagName}/ 之下。整庫則忽略這兩種篩選，涵蓋你完整的生成媒體庫，改以對話來整理輸出。每個來源都有各自獨立的下載紀錄，所以下載整庫不會把你的收藏標記成已下載，反之亦然。你可以長期並用三種來源，不必擔心其中一種污染另一種的去重紀錄，這在 v2.5 之前是常見的困擾。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "免費版可以下載影片嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不行。免費版在每種來源都只下載圖片，整庫來源涵蓋最近 7 天。下載影片、不限時間的完整媒體庫和日期篩選屬於 PRO，一次性 $4.99 買斷。生成下載列表、三種來源、檔名模板、.json metadata 檔與下載紀錄都是免費的。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "擴充功能把檔案存在哪裡？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "存在 Chrome 的「下載」資料夾裡的 grok_downloads。整庫來源寫入 grok_downloads/conversations，一個對話一個資料夾；收藏來源的檔案放在 images 與 videos（依專案分組模式則是 projects），標籤下載放在 tags。每個路徑都能在設定中修改。所有處理都在你的瀏覽器本機完成，檔案直接從 Grok 存到你的磁碟。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "資料夾與檔名是怎麼決定的？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "每個對話會成為一個資料夾，命名格式是 yyyymmdd_提示詞_短ID。對話沒有標題時，擴充功能會改用該對話的提示詞，而不是標成「untitled」，幾個月後再瀏覽時資料夾名稱依然有意義。自 9 月起 Grok 不再於媒體清單提供提示詞，因此 v2.5.6 起改從生成該項目的對話取回提示詞：影片使用自己的動畫提示詞，沒有時才借用來源圖片的。持久的提示詞快取會保存取回的結果，整庫重新產生清單因此從幾分鐘縮短到幾秒。只有檔名或 metadata 設定真的用到提示詞時才會去抓；變更這些設定後，彈出視窗會提示你重新生成列表。若偏好機器風格的命名，「Grok 原生」檔名格式會輸出 grok_image_YYYYMMDD_id。metadata.json 另外會記錄 userId，影片檔名也與產生的清單一致，帶有相同的短 ID 尾碼。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "為什麼我的擴充功能抓不到新產生的 Grok 媒體？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "2026 年 7 月起，Grok 改用全新的「對話 + 資產」媒體後端。舊版擴充功能所依賴的端點已不再支撐 Saved 與媒體庫畫面，因此 v2.5.0 之前的版本看不到那次遷移之後產生的圖片與影片。GrokMediaDownloader v2.5.0 是針對新後端的完整適配，恢復了對新生成媒體的偵測。更新後請開啟 chrome://extensions 重新載入擴充功能，並重新整理 Grok 分頁。你也應該重新產生一次下載清單，讓合併後的標籤結果與 v2.5.6 從生成對話取回的提示詞能夠套用；提示詞檔名與對話資料夾規則是在生成下載列表時寫入的，不會回溯套用到舊版本建立的清單上。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "整庫下載可以用日期篩選嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "可以，需要 PRO。整庫來源支援與收藏來源相同的日期篩選，包括「最近 N 小時」與明確的日期區間；標籤來源沒有日期篩選。掃描會由新到舊走訪媒體庫，一越過所選範圍的結尾就提早停止，所以用日期篩選時不必掃完整個媒體庫才看得到結果。這對大型帳號特別重要：搭配自適應節流與 429 限流退避，8,000 筆以上的資產可以完整掃完，而較窄的日期範圍會快上許多。生成下載列表按鈕會依序回報掃描、影片畫質解析、準備資料夾三個階段的進度，讓你知道目前跑到哪一步。沒有 PRO 時，整庫來源涵蓋最近 7 天。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "v2.5 的 1080p 支援帶來什麼？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "v2.5 在擴充功能各處都把 1080p 當成獨立的畫質層級。下載時會自動選取可用的最高畫質，優先順序是 1080p、HD，再來才是原始檔。掃描統計會分別列出 SD、HD/720p、1080p 各有幾支影片，不再把一切壓成 SD 與 HD 兩類。HD 畫質升級功能（PRO）可以一次提升一階，從 SD 升到 HD，以及從 720p 或 HD 升到 1080p。升級到 1080p 需要付費的 Grok 方案，具體來說是 SuperGrok Heavy，所以它放在一個預設關閉、需明確勾選的選項後面。沒勾選時，擴充功能完全不會送出 1080p 請求。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "為什麼以前重複執行升級掃描，結果每次都不一樣？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Grok 伺服器對剛生成的影片回傳 HD 媒體網址並不穩定：同一支影片在幾秒內連續查詢兩次，可能一次有這個欄位、下一次就沒有，即使解析度欄位本身是穩定的。這讓同一支影片在某次掃描被判為 SD、下一次卻是 HD，因此重複執行「升級最近 N 小時」每次結果都不同。v2.5 加入了只用於升級判斷的畫質記憶，記錄每支影片曾解析到的最高畫質，之後某次查詢不完整時也不會降級。記錄有 30 天有效期與筆數上限，若記住的網址已失效也會自動清除。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "免費版有整庫下載嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "有，涵蓋最近 7 天的圖片。自 v2.5.1 起，下載來源選擇器對所有人免費開放，因為沒有人應該被鎖在一個看不到自己媒體的來源上。免費使用者可以選擇「📦 所有生成媒體（依對話）」並下載最近 7 天的圖片；擴充功能會在介面上寫明這個範圍，不會默默截斷結果。GrokMediaDownloader PRO 為一次性 $4.99 買斷、終身授權，加上影片下載、解除時間限制以封存完整媒體庫，並解鎖日期篩選（指定區間或最近幾小時）。PRO 也包含串流擷取、無限次影片生成佇列、專案下載、HD 與 1080p 升級，以及下載紀錄匯出匯入。所有處理都在你的瀏覽器本機完成，檔案直接從 Grok 存到你的磁碟；唯一的對外連線是向 Kario Studio 授權伺服器驗證授權。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "再跑一次，會不會重複下載同樣的檔案？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不會。每個來源都有下載紀錄，生成下載列表時會排除已記錄的項目，所以第二次只會抓新的東西。這也代表你可以先中斷一個很長的下載，之後再接著下載，不必從頭來。如果想全部重新下載，請先清除該來源的下載紀錄。"
+      }
     }
-    </script>
+  ]
+}
+</script>
 
     <!-- PWA -->
     <link rel="manifest" href="/manifest.json">
@@ -344,7 +357,7 @@
             <div class="text-center max-w-4xl mx-auto">
                 <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-300 text-xs font-semibold uppercase tracking-wide mb-6">
                     <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-                    <span>逐步教學 · 2026 年 11 月更新</span>
+                    <span>逐步教學 · 2026 年 12 月 29 日更新</span>
                 </div>
 
                 <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight mb-6 leading-tight">
@@ -825,7 +838,7 @@
                         <i data-lucide="target" class="w-4 h-4 text-emerald-400"></i>
                         <span>升級整個媒體庫，不限收藏</span>
                     </h3>
-                    <p class="text-slate-400 text-sm leading-relaxed">HD 畫質升級有自己的「🎯 升級來源」選擇器，可選收藏或 🌐 整庫，不再只能升級你記得收藏的影片。確認對話框會依 SD、HD/720p、1080p 分層列出你的媒體庫，並寫明這次會升級幾支，每支大約 8 秒。整庫掃描可以中途停止。升級完成後，再跑一次生成下載列表與開始下載，就能抓到較高畫質的版本。完整步驟請看<a href="/zh-TW/download-grok-videos-hd.html" class="text-emerald-300 underline hover:text-white">下載 HD 高畫質的 Grok 影片</a>。</p>
+                    <p class="text-slate-400 text-sm leading-relaxed">HD 畫質升級有自己的「🎯 升級來源」選擇器，可選收藏或 🌐 整庫，不再只能升級你記得收藏的影片。確認對話框會依 SD、HD/720p、1080p 分層列出你的媒體庫，並寫明這次會升級幾支，每支大約 12 到 15 秒。整庫掃描可以中途停止。升級完成後，再跑一次生成下載列表與開始下載，就能抓到較高畫質的版本。完整步驟請看<a href="/zh-TW/download-grok-videos-hd.html" class="text-emerald-300 underline hover:text-white">下載 HD 高畫質的 Grok 影片</a>。</p>
                 </div>
             </div>
         </div>
@@ -873,7 +886,7 @@
                 </details>
                 <details class="group bg-slate-900 border border-slate-800 rounded-xl overflow-hidden">
                     <summary class="cursor-pointer px-6 py-4 font-semibold text-white flex justify-between items-center gap-4"><span data-faq-q>檔案遺失了，擴充功能卻說全部都已下載</span><i data-lucide="chevron-down" class="w-5 h-5 text-slate-500 transition-transform group-open:rotate-180 flex-shrink-0"></i></summary>
-                    <div data-faq-a class="px-6 pb-5 text-slate-400 leading-relaxed border-t border-slate-800 pt-4">每個來源都有各自的下載紀錄。若是整庫來源，請開啟彈出視窗，展開 <strong class="text-slate-200">🧹 清除操作</strong> 並點 <strong class="text-slate-200">清除對話歷史</strong>，再於對話框中確認。「重置下載歷史（將重新下載所有檔案）」按鈕只適用於收藏來源，標籤來源則有自己的「清除標籤歷史」按鈕。清除紀錄不會刪除 Grok 上或磁碟裡的任何東西，只是讓下一次執行能重新下載這些項目。</div>
+                    <div data-faq-a class="px-6 pb-5 text-slate-400 leading-relaxed border-t border-slate-800 pt-4">每個來源都有各自的下載紀錄。開啟彈出視窗，選好下載來源，展開 <strong class="text-slate-200">🧹 清除操作</strong>，按「重置下載歷史（目前選的下載來源）」，再於對話框中確認，就會清除目前所選來源的紀錄。選標籤時，會清除所有標籤的紀錄。選整庫來源時，也會清除已儲存的提示詞，所以媒體庫很大時，下一次生成下載列表可能會比較久。清除紀錄不會刪除 Grok 上或磁碟裡的任何東西，只是讓下一次執行能重新下載這些項目。</div>
                 </details>
             </div>
             <p class="text-center text-slate-500 text-sm mt-8">還是沒解決？<a href="/zh-TW/faq.html" class="underline hover:text-slate-300">常見問題</a>涵蓋更多情況，也可以透過頁尾的「聯絡支援」按鈕找到真人協助。</p>

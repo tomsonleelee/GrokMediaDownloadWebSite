@@ -61,222 +61,235 @@
 
     <!-- Schema.org - TechArticle -->
     <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "TechArticle",
-      "headline": "Cómo descargar todos tus favoritos de Grok Imagine de una vez",
-      "alternativeHeadline": "Whole Library Download, paso a paso",
-      "description": "Guía paso a paso para descargar de una vez todos tus favoritos de Grok Imagine, imágenes y videos, con la extensión de Chrome Grok Media Downloader.",
-      "image": "https://grokmedia.kario-studio.com/assets/og-library-download.jpg",
-      "inLanguage": "es",
-      "datePublished": "2026-07-29",
-      "dateModified": "2026-11-28",
-      "mainEntityOfPage": "https://grokmedia.kario-studio.com/es/library-download.html",
-      "author": { "@type": "Organization", "name": "Kario Studio", "url": "https://www.kario-studio.com" },
-      "publisher": { "@type": "Organization", "name": "Kario Studio", "url": "https://www.kario-studio.com" },
-      "about": { "@type": "SoftwareApplication", "name": "Grok Media Downloader", "applicationCategory": "BrowserApplication", "operatingSystem": "Chrome" }
-    }
-    </script>
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Cómo descargar todos tus favoritos de Grok Imagine de una vez",
+  "alternativeHeadline": "Whole Library Download, paso a paso",
+  "description": "Guía paso a paso para descargar de una vez todos tus favoritos de Grok Imagine, imágenes y videos, con la extensión de Chrome Grok Media Downloader.",
+  "image": "https://grokmedia.kario-studio.com/assets/og-library-download.jpg",
+  "inLanguage": "es",
+  "datePublished": "2026-07-29",
+  "dateModified": "2026-12-29",
+  "mainEntityOfPage": "https://grokmedia.kario-studio.com/es/library-download.html",
+  "author": {
+    "@type": "Organization",
+    "name": "Kario Studio",
+    "url": "https://www.kario-studio.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Kario Studio",
+    "url": "https://www.kario-studio.com"
+  },
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "Grok Media Downloader",
+    "applicationCategory": "BrowserApplication",
+    "operatingSystem": "Chrome"
+  }
+}
+</script>
 
     <!-- Schema.org - BreadcrumbList -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
     {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Inicio",
-          "item": "https://grokmedia.kario-studio.com/es/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Cómo descargar todos tus favoritos de Grok Imagine de una vez",
-          "item": "https://grokmedia.kario-studio.com/es/library-download.html"
-        }
-      ]
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Inicio",
+      "item": "https://grokmedia.kario-studio.com/es/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Cómo descargar todos tus favoritos de Grok Imagine de una vez",
+      "item": "https://grokmedia.kario-studio.com/es/library-download.html"
     }
-    </script>
+  ]
+}
+</script>
 
     <!-- Schema.org - FAQPage (generated from the visible Troubleshooting and FAQ entries) -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
     {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Generar lista e Iniciar descarga aparecen en gris",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Primero comprueba que la pestaña activa sea una página de grok.com; en cualquier otro sitio el popup desactiva ambos botones y ofrece el enlace Ir a la Biblioteca de Grok →. Si estás en grok.com y los botones siguen en gris, tu extensión es anterior a la 2.6.3. El 12 y 13 de noviembre de 2026 Grok integró Imagine en la aplicación principal de Grok, y las versiones antiguas dejaron de reconocer la página. Chrome actualiza las extensiones automáticamente en unas horas; para actualizar ya, abre chrome://extensions, activa el Modo de desarrollador y haz clic en Actualizar. Guía completa: El botón de descarga de Grok no aparece tras la actualización."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Generar lista no encuentra nada o no muestra mis imágenes más recientes",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Revisa el selector Fuente de descarga. Si todavía indica Favoritos, cambia a Todos los medios generados (por conversación). Desde el cambio de Grok de julio de 2026, las nuevas generaciones ya no se añaden a Favoritos, así que un escaneo de Favoritos puede volver vacío con toda razón. La fuente de toda la biblioteca es gratis para todos (imágenes de los últimos 7 días; PRO cubre los videos y la biblioteca completa) y es la predeterminada desde la v2.5.1. Después, haz clic de nuevo en Generar lista. Más contexto en ¿Los favoritos de Grok no cargan?"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Solo se descargaron imágenes, ningún video",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Así funciona la versión gratuita: solo descarga imágenes. La descarga de videos, que aparece como Videos (Pro) en 🎬 Tipos de medios, requiere una licencia PRO. Cuando actives PRO en la sección Licencia del popup, marca Videos, vuelve a ejecutar Generar lista y haz clic en Iniciar descarga; tu historial de descargas omite las imágenes que ya tienes. Consulta los precios."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "La descarga se pausó sola",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Es una pausa programada, no un error. La extensión se detiene cada 250 videos, espera 3 minutos por defecto y luego continúa sola; el resumen de descarga lo avisa antes de una tanda de más de 250 videos. Puedes ajustar la espera entre 1 y 60 minutos en ⚙️ Configuración → ⏱️ Enfriamiento de límite. No tienes que hacer clic en nada; deja abiertos el navegador y la pestaña de grok.com."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Las descargas empiezan a fallar después de miles de archivos",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "En ejecuciones muy largas, Grok puede empezar a rechazar descargas a mitad de camino, por ejemplo con errores HTTP 403 después de miles de videos. Recarga la pestaña de grok.com, abre el popup y vuelve a hacer clic en Iniciar descarga. Tu historial de descargas omite todo lo que ya se guardó, así que solo se obtienen los archivos que faltan."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "La Mejora HD dice que todos los videos ya están mejorados",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "La causa es la misma que la de una lista vacía: el escaneo de mejora lee la lista de la fuente seleccionada, y la lista de Favoritos está incompleta. Pon la Fuente de mejora en 🌐 Biblioteca completa, vuelve a generar la lista y ejecuta de nuevo el escaneo de mejora. Desde la v2.5 el escaneo converge: las ejecuciones repetidas devuelven el mismo resultado, y 1080p se registra como nivel propio, así que un archivo de 720p nunca se confunde con la calidad máxima. La Mejora HD es una función PRO."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Los nombres de archivo, los nombres de carpeta o metadata.json no incluyen el prompt",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Grok dejó de enviar el prompt junto con la lista de medios en septiembre de 2026. Actualiza a la v2.5.6 o posterior, que recupera cada prompt de la conversación que generó el elemento, y luego vuelve a generar la lista una vez: los nombres se deciden durante el paso Generar lista, así que una lista creada con una versión anterior conserva los nombres antiguos. En Configuración, elige el formato de nombre de archivo «Basado en prompt» si quieres prompts en los nombres de archivo. Una caché persistente guarda los prompts recuperados, así que las regeneraciones posteriores tardan segundos."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Falta una etiqueta que creé en Grok, o una etiqueta descarga solo un archivo",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Desde su migración de agosto de 2026, Grok mantiene dos sistemas de etiquetas en paralelo, y a cada uno le faltan elementos que el otro sí tiene. Las versiones 2.5.2 a 2.5.4 solo leen el nuevo. Actualiza a la v2.5.6 o posterior: lee ambos y los combina, así que las listas de etiquetas y su contenido son la unión de los dos. Tras actualizar, vuelve a generar la lista de la etiqueta."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Perdí mis archivos y la extensión dice que ya está todo descargado",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Cada fuente guarda su propio historial de descargas. Para la fuente de toda la biblioteca, abre el popup, despliega 🧹 Limpiar y haz clic en Borrar historial de conversaciones; confirma el diálogo. El botón «Restablecer historial de descargas» solo se aplica a la fuente Favoritos, y la fuente Etiqueta tiene su propio botón «Borrar historial de etiquetas». Borrar un historial no elimina nada en Grok ni en el disco; solo permite que la siguiente ejecución vuelva a descargar esos elementos."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Puedo descargar todos mis favoritos de Grok Imagine de una vez?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sí. Abre grok.com/library, haz clic en el icono de Grok Media Downloader, elige 🌟 Favoritos como Fuente de descarga y haz clic en 1. Generar lista y 2. Iniciar descarga. Como en julio de 2026 la lista de Favoritos de Grok dejó de recibir medios nuevos en muchas cuentas, la mayoría de la gente obtiene un resultado más completo con 📦 Todos los medios generados (por conversación), que descarga toda tu biblioteca, hayas guardado o no cada elemento. La versión gratuita descarga imágenes y, con la fuente de toda la biblioteca, abarca los últimos 7 días; PRO añade los videos y elimina el límite de tiempo."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Qué es Whole Library Download?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Whole Library Download (descarga de toda la biblioteca) es una fuente de descarga introducida en GrokMediaDownloader v2.5 que obtiene cada imagen y video generado de tu biblioteca de Grok Imagine, no solo los elementos que marcaste como favoritos o guardaste en una etiqueta. En el popup de la extensión aparece en el selector Fuente de descarga como «Todos los medios generados (por conversación)», junto a las fuentes Favoritos y Etiqueta. Como lee tu lista completa de assets en lugar de un subconjunto seleccionado, es la opción adecuada cuando quieres un archivo local completo de todo lo que has generado. Los archivos se agrupan en una carpeta por conversación, de modo que las imágenes que iniciaron un hilo y los videos generados a partir de ellas quedan juntos en lugar de dispersos en un directorio de descargas plano."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿En qué se diferencia Whole Library Download de las descargas por Favoritos y por Etiqueta?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Las tres fuentes responden a necesidades distintas y son totalmente independientes entre sí. Favoritos descarga solo los elementos que guardaste en Grok, lo que mantiene el conjunto pequeño y seleccionado. Etiqueta descarga todo lo archivado en una etiqueta o carpeta concreta de Grok y organiza el resultado en tags/{tagName}/. Whole Library ignora ambos filtros, cubre toda tu biblioteca generada y organiza el resultado por conversación. Cada fuente mantiene su propio historial de descargas, así que descargar toda tu biblioteca nunca marca tus favoritos como ya descargados, y viceversa. Puedes usar las tres con el tiempo sin que una contamine los registros de deduplicación de otra, algo que causaba confusión con frecuencia antes de la v2.5."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿La versión gratuita descarga videos?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. La versión gratuita descarga imágenes de todas las fuentes y, con la fuente de toda la biblioteca, abarca los últimos 7 días. La descarga de videos, la biblioteca completa sin límite de tiempo y el filtro de fecha forman parte de PRO, un pago único de $4.99. Generar lista, las tres fuentes, las plantillas de nombre de archivo, el archivo de metadatos .json y el historial de descargas son gratis."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Dónde guarda los archivos la extensión?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "En la carpeta de descargas de Chrome, dentro de grok_downloads. La fuente de toda la biblioteca guarda en grok_downloads/conversations, con una carpeta por conversación; las descargas de Favoritos van a images y videos (o a projects en el modo Por proyecto), y las de Etiqueta a tags. Puedes cambiar todas las rutas en Configuración. Todo se ejecuta localmente en tu navegador, y los archivos van directamente de Grok a tu disco."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Cómo se deciden las carpetas y los nombres de archivo?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Cada conversación se convierte en una carpeta, nombrada con el patrón yyyymmdd_prompt_shortID. Cuando una conversación no tiene título, la extensión usa el prompt de esa conversación en lugar de llamar a la carpeta «untitled», lo que mantiene las carpetas comprensibles cuando las revisas meses después. Desde septiembre Grok ya no envía los prompts con la lista de medios, así que a partir de la v2.5.6 el prompt se recupera de la conversación que generó el elemento: un video usa su propio prompt de animación o, si no tiene, toma el de la imagen de origen. Una caché persistente de prompts guarda lo que recupera, de modo que regenerar toda la biblioteca pasa de minutos a segundos. Los prompts solo se obtienen cuando tu configuración de nombres de archivo o de metadatos realmente los usa, y tras cambiar alguno de esos ajustes el popup te pide que vuelvas a generar la lista. Si prefieres nombres de estilo técnico, el formato Grok Nativo produce grok_image_YYYYMMDD_id. metadata.json también registra el userId, y los nombres de archivo de los videos coinciden con la lista generada, con el mismo sufijo de ID corto."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Por qué mi extensión dejó de encontrar los medios recién generados en Grok?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "En julio de 2026 Grok migró a un nuevo backend de medios basado en conversaciones y assets. Los endpoints antiguos de los que dependían las versiones anteriores de la extensión ya no respaldan las vistas Guardados y de la biblioteca de medios, por lo que las versiones anteriores a la v2.5.0 no pueden ver las imágenes y videos creados después de esa migración. GrokMediaDownloader v2.5.0 es una adaptación completa al nuevo backend y restablece la detección de los medios recién generados. Después de actualizar, abre chrome://extensions, recarga la extensión y actualiza tu pestaña de Grok. También conviene volver a generar tu lista de descargas una vez, para que se apliquen los resultados de etiquetas combinados y los prompts que la v2.5.6 recupera de la conversación generadora; los nombres de archivo basados en el prompt y las reglas de carpetas por conversación se escriben durante el paso Generar lista y no se aplican retroactivamente a una lista creada con una versión anterior."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Puedo filtrar por fecha una descarga de toda la biblioteca?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sí, con PRO. La fuente de toda la biblioteca admite el mismo filtrado por fecha que la fuente Favoritos, tanto una ventana de horas recientes como un rango de fechas explícito; la fuente Etiqueta no tiene filtro por fecha. El escaneo recorre tu biblioteca de lo más reciente a lo más antiguo y se detiene en cuanto supera el final de la ventana seleccionada, así que filtrar por fecha no obliga a escanear toda la biblioteca antes de mostrar resultados. Esto importa en cuentas grandes: con limitación adaptativa y espera ante el límite de velocidad 429, se pueden escanear por completo bibliotecas de 8,000 assets o más, pero un filtro de fechas estrecho termina mucho antes. El botón Generar lista muestra el progreso del escaneo, la resolución de calidad de video y la preparación de carpetas para que veas qué etapa está en curso. Sin PRO, la fuente de toda la biblioteca abarca los últimos 7 días."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Qué aporta la compatibilidad con 1080p en la v2.5?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "La versión 2.5 reconoce 1080p como un nivel de calidad distinto en toda la extensión. Las descargas seleccionan automáticamente la mayor calidad disponible, priorizando 1080p sobre HD y HD sobre el archivo original. Las estadísticas del escaneo muestran cuántos videos están en SD, HD/720p y 1080p en lugar de agruparlo todo en SD y HD. La Mejora HD (PRO) puede subir los videos un nivel a la vez, de SD a HD y de 720p o HD a 1080p. Mejorar a 1080p requiere un plan de pago de Grok, concretamente SuperGrok Heavy, por lo que está tras una casilla de activación explícita desactivada por defecto. Con la casilla desmarcada, la extensión no envía ninguna solicitud de 1080p."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Por qué antes los escaneos de mejora repetidos daban resultados distintos?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "El servidor de Grok devuelve de forma inconsistente la URL del medio HD de los videos recién generados: consultar el mismo video dos veces en pocos segundos podía devolver el campo una vez y omitirlo la siguiente, aunque el campo de resolución se mantuviera estable. Eso hacía que el mismo video pareciera SD en un escaneo y HD en otro, por lo que ejecutar «mejorar las últimas N horas» repetidamente daba un resultado distinto cada vez. La versión 2.5 añade una memoria de calidad exclusiva para mejoras que registra la calidad más alta obtenida para cada video y nunca la rebaja cuando una consulta posterior llega incompleta. Los registros caducan a los 30 días, tienen un número máximo y se borran automáticamente si una URL recordada deja de funcionar."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Whole Library Download está disponible en la versión gratuita?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sí, para las imágenes de los últimos 7 días. Desde la v2.5.1 el selector de fuente de descarga es gratis para todos, porque nadie debería quedarse atascado en una fuente que no puede ver sus propios medios. Los usuarios de la versión gratuita pueden seleccionar «📦 Todos los medios generados (por conversación)» y descargar las imágenes de los últimos 7 días; la extensión indica esta ventana desde el principio en lugar de recortar tus resultados en silencio. GrokMediaDownloader PRO, un pago único de $4.99 con licencia vitalicia, añade la descarga de videos, elimina el límite de tiempo para que puedas archivar toda tu biblioteca y desbloquea el filtrado por fecha (un rango concreto o una ventana de horas recientes). PRO también incluye Stream Capture, Video Gen Queue sin límite, Project-Based Download, la mejora a HD y 1080p, y la exportación e importación del historial. Todo se ejecuta localmente en tu navegador y los archivos van directamente de Grok a tu disco; la única conexión externa es la comprobación de la licencia con el servidor de licencias de Kario Studio."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Si lo vuelvo a ejecutar, ¿descargará los mismos archivos dos veces?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. Cada fuente guarda un historial de descargas, y Generar lista deja fuera lo que ya está registrado ahí, así que una segunda ejecución solo obtiene los elementos nuevos. Esto también significa que puedes detener una descarga larga y continuarla más tarde sin empezar de cero. Si quieres volver a descargarlo todo, borra antes el historial de esa fuente."
-          }
-        }
-      ]
+      "@type": "Question",
+      "name": "Generar lista e Iniciar descarga aparecen en gris",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Primero comprueba que la pestaña activa sea una página de grok.com; en cualquier otro sitio el popup desactiva ambos botones y ofrece el enlace Ir a la Biblioteca de Grok →. Si estás en grok.com y los botones siguen en gris, tu extensión es anterior a la 2.6.3. El 12 y 13 de noviembre de 2026 Grok integró Imagine en la aplicación principal de Grok, y las versiones antiguas dejaron de reconocer la página. Chrome actualiza las extensiones automáticamente en unas horas; para actualizar ya, abre chrome://extensions, activa el Modo de desarrollador y haz clic en Actualizar. Guía completa: El botón de descarga de Grok no aparece tras la actualización."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Generar lista no encuentra nada o no muestra mis imágenes más recientes",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Revisa el selector Fuente de descarga. Si todavía indica Favoritos, cambia a Todos los medios generados (por conversación). Desde el cambio de Grok de julio de 2026, las nuevas generaciones ya no se añaden a Favoritos, así que un escaneo de Favoritos puede volver vacío con toda razón. La fuente de toda la biblioteca es gratis para todos (imágenes de los últimos 7 días; PRO cubre los videos y la biblioteca completa) y es la predeterminada desde la v2.5.1. Después, haz clic de nuevo en Generar lista. Más contexto en ¿Los favoritos de Grok no cargan?"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Solo se descargaron imágenes, ningún video",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Así funciona la versión gratuita: solo descarga imágenes. La descarga de videos, que aparece como Videos (Pro) en 🎬 Tipos de medios, requiere una licencia PRO. Cuando actives PRO en la sección Licencia del popup, marca Videos, vuelve a ejecutar Generar lista y haz clic en Iniciar descarga; tu historial de descargas omite las imágenes que ya tienes. Consulta los precios."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "La descarga se pausó sola",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Es una pausa programada, no un error. La extensión se detiene cada 250 videos, espera 3 minutos por defecto y luego continúa sola; el resumen de descarga lo avisa antes de una tanda de más de 250 videos. Puedes ajustar la espera entre 1 y 60 minutos en ⚙️ Configuración → ⏱️ Enfriamiento de límite. No tienes que hacer clic en nada; deja abiertos el navegador y la pestaña de grok.com."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Las descargas empiezan a fallar después de miles de archivos",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "En ejecuciones muy largas, Grok puede empezar a rechazar descargas a mitad de camino, por ejemplo con errores HTTP 403 después de miles de videos. Recarga la pestaña de grok.com, abre el popup y vuelve a hacer clic en Iniciar descarga. Tu historial de descargas omite todo lo que ya se guardó, así que solo se obtienen los archivos que faltan."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "La Mejora HD dice que todos los videos ya están mejorados",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La causa es la misma que la de una lista vacía: el escaneo de mejora lee la lista de la fuente seleccionada, y la lista de Favoritos está incompleta. Pon la Fuente de mejora en 🌐 Biblioteca completa, vuelve a generar la lista y ejecuta de nuevo el escaneo de mejora. Desde la v2.5 el escaneo converge: las ejecuciones repetidas devuelven el mismo resultado, y 1080p se registra como nivel propio, así que un archivo de 720p nunca se confunde con la calidad máxima. La Mejora HD es una función PRO."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Los nombres de archivo, los nombres de carpeta o metadata.json no incluyen el prompt",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Grok dejó de enviar el prompt junto con la lista de medios en septiembre de 2026. Actualiza a la v2.5.6 o posterior, que recupera cada prompt de la conversación que generó el elemento, y luego vuelve a generar la lista una vez: los nombres se deciden durante el paso Generar lista, así que una lista creada con una versión anterior conserva los nombres antiguos. En Configuración, elige el formato de nombre de archivo «Basado en prompt» si quieres prompts en los nombres de archivo. Una caché persistente guarda los prompts recuperados, así que las regeneraciones posteriores tardan segundos."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Falta una etiqueta que creé en Grok, o una etiqueta descarga solo un archivo",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Desde su migración de agosto de 2026, Grok mantiene dos sistemas de etiquetas en paralelo, y a cada uno le faltan elementos que el otro sí tiene. Las versiones 2.5.2 a 2.5.4 solo leen el nuevo. Actualiza a la v2.5.6 o posterior: lee ambos y los combina, así que las listas de etiquetas y su contenido son la unión de los dos. Tras actualizar, vuelve a generar la lista de la etiqueta."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Perdí mis archivos y la extensión dice que ya está todo descargado",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cada fuente guarda su propio historial de descargas. Abre el popup, selecciona la fuente, despliega 🧹 Limpiar, haz clic en «Restablecer historial de descargas (fuente seleccionada)» y confirma el diálogo. Así se borra el historial de la fuente que tienes seleccionada. Con Etiqueta, se borra el historial de todas las etiquetas. Con la biblioteca completa, también se borran los prompts guardados, así que la siguiente lista puede tardar más si tu biblioteca es grande. Borrar un historial no elimina nada en Grok ni en el disco; solo permite que la siguiente ejecución vuelva a descargar esos elementos."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo descargar todos mis favoritos de Grok Imagine de una vez?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. Abre grok.com/library, haz clic en el icono de Grok Media Downloader, elige 🌟 Favoritos como Fuente de descarga y haz clic en 1. Generar lista y 2. Iniciar descarga. Como en julio de 2026 la lista de Favoritos de Grok dejó de recibir medios nuevos en muchas cuentas, la mayoría de la gente obtiene un resultado más completo con 📦 Todos los medios generados (por conversación), que descarga toda tu biblioteca, hayas guardado o no cada elemento. La versión gratuita descarga imágenes y, con la fuente de toda la biblioteca, abarca los últimos 7 días; PRO añade los videos y elimina el límite de tiempo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué es Whole Library Download?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Whole Library Download (descarga de toda la biblioteca) es una fuente de descarga introducida en GrokMediaDownloader v2.5 que obtiene cada imagen y video generado de tu biblioteca de Grok Imagine, no solo los elementos que marcaste como favoritos o guardaste en una etiqueta. En el popup de la extensión aparece en el selector Fuente de descarga como «Todos los medios generados (por conversación)», junto a las fuentes Favoritos y Etiqueta. Como lee tu lista completa de assets en lugar de un subconjunto seleccionado, es la opción adecuada cuando quieres un archivo local completo de todo lo que has generado. Los archivos se agrupan en una carpeta por conversación, de modo que las imágenes que iniciaron un hilo y los videos generados a partir de ellas quedan juntos en lugar de dispersos en un directorio de descargas plano."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿En qué se diferencia Whole Library Download de las descargas por Favoritos y por Etiqueta?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Las tres fuentes responden a necesidades distintas y son totalmente independientes entre sí. Favoritos descarga solo los elementos que guardaste en Grok, lo que mantiene el conjunto pequeño y seleccionado. Etiqueta descarga todo lo archivado en una etiqueta o carpeta concreta de Grok y organiza el resultado en tags/{tagName}/. Whole Library ignora ambos filtros, cubre toda tu biblioteca generada y organiza el resultado por conversación. Cada fuente mantiene su propio historial de descargas, así que descargar toda tu biblioteca nunca marca tus favoritos como ya descargados, y viceversa. Puedes usar las tres con el tiempo sin que una contamine los registros de deduplicación de otra, algo que causaba confusión con frecuencia antes de la v2.5."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿La versión gratuita descarga videos?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. La versión gratuita descarga imágenes de todas las fuentes y, con la fuente de toda la biblioteca, abarca los últimos 7 días. La descarga de videos, la biblioteca completa sin límite de tiempo y el filtro de fecha forman parte de PRO, un pago único de $4.99. Generar lista, las tres fuentes, las plantillas de nombre de archivo, el archivo de metadatos .json y el historial de descargas son gratis."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Dónde guarda los archivos la extensión?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "En la carpeta de descargas de Chrome, dentro de grok_downloads. La fuente de toda la biblioteca guarda en grok_downloads/conversations, con una carpeta por conversación; las descargas de Favoritos van a images y videos (o a projects en el modo Por proyecto), y las de Etiqueta a tags. Puedes cambiar todas las rutas en Configuración. Todo se ejecuta localmente en tu navegador, y los archivos van directamente de Grok a tu disco."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo se deciden las carpetas y los nombres de archivo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cada conversación se convierte en una carpeta, nombrada con el patrón yyyymmdd_prompt_shortID. Cuando una conversación no tiene título, la extensión usa el prompt de esa conversación en lugar de llamar a la carpeta «untitled», lo que mantiene las carpetas comprensibles cuando las revisas meses después. Desde septiembre Grok ya no envía los prompts con la lista de medios, así que a partir de la v2.5.6 el prompt se recupera de la conversación que generó el elemento: un video usa su propio prompt de animación o, si no tiene, toma el de la imagen de origen. Una caché persistente de prompts guarda lo que recupera, de modo que regenerar toda la biblioteca pasa de minutos a segundos. Los prompts solo se obtienen cuando tu configuración de nombres de archivo o de metadatos realmente los usa, y tras cambiar alguno de esos ajustes el popup te pide que vuelvas a generar la lista. Si prefieres nombres de estilo técnico, el formato Grok Nativo produce grok_image_YYYYMMDD_id. metadata.json también registra el userId, y los nombres de archivo de los videos coinciden con la lista generada, con el mismo sufijo de ID corto."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Por qué mi extensión dejó de encontrar los medios recién generados en Grok?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "En julio de 2026 Grok migró a un nuevo backend de medios basado en conversaciones y assets. Los endpoints antiguos de los que dependían las versiones anteriores de la extensión ya no respaldan las vistas Guardados y de la biblioteca de medios, por lo que las versiones anteriores a la v2.5.0 no pueden ver las imágenes y videos creados después de esa migración. GrokMediaDownloader v2.5.0 es una adaptación completa al nuevo backend y restablece la detección de los medios recién generados. Después de actualizar, abre chrome://extensions, recarga la extensión y actualiza tu pestaña de Grok. También conviene volver a generar tu lista de descargas una vez, para que se apliquen los resultados de etiquetas combinados y los prompts que la v2.5.6 recupera de la conversación generadora; los nombres de archivo basados en el prompt y las reglas de carpetas por conversación se escriben durante el paso Generar lista y no se aplican retroactivamente a una lista creada con una versión anterior."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo filtrar por fecha una descarga de toda la biblioteca?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, con PRO. La fuente de toda la biblioteca admite el mismo filtrado por fecha que la fuente Favoritos, tanto una ventana de horas recientes como un rango de fechas explícito; la fuente Etiqueta no tiene filtro por fecha. El escaneo recorre tu biblioteca de lo más reciente a lo más antiguo y se detiene en cuanto supera el final de la ventana seleccionada, así que filtrar por fecha no obliga a escanear toda la biblioteca antes de mostrar resultados. Esto importa en cuentas grandes: con limitación adaptativa y espera ante el límite de velocidad 429, se pueden escanear por completo bibliotecas de 8,000 assets o más, pero un filtro de fechas estrecho termina mucho antes. El botón Generar lista muestra el progreso del escaneo, la resolución de calidad de video y la preparación de carpetas para que veas qué etapa está en curso. Sin PRO, la fuente de toda la biblioteca abarca los últimos 7 días."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué aporta la compatibilidad con 1080p en la v2.5?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La versión 2.5 reconoce 1080p como un nivel de calidad distinto en toda la extensión. Las descargas seleccionan automáticamente la mayor calidad disponible, priorizando 1080p sobre HD y HD sobre el archivo original. Las estadísticas del escaneo muestran cuántos videos están en SD, HD/720p y 1080p en lugar de agruparlo todo en SD y HD. La Mejora HD (PRO) puede subir los videos un nivel a la vez, de SD a HD y de 720p o HD a 1080p. Mejorar a 1080p requiere un plan de pago de Grok, concretamente SuperGrok Heavy, por lo que está tras una casilla de activación explícita desactivada por defecto. Con la casilla desmarcada, la extensión no envía ninguna solicitud de 1080p."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Por qué antes los escaneos de mejora repetidos daban resultados distintos?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "El servidor de Grok devuelve de forma inconsistente la URL del medio HD de los videos recién generados: consultar el mismo video dos veces en pocos segundos podía devolver el campo una vez y omitirlo la siguiente, aunque el campo de resolución se mantuviera estable. Eso hacía que el mismo video pareciera SD en un escaneo y HD en otro, por lo que ejecutar «mejorar las últimas N horas» repetidamente daba un resultado distinto cada vez. La versión 2.5 añade una memoria de calidad exclusiva para mejoras que registra la calidad más alta obtenida para cada video y nunca la rebaja cuando una consulta posterior llega incompleta. Los registros caducan a los 30 días, tienen un número máximo y se borran automáticamente si una URL recordada deja de funcionar."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Whole Library Download está disponible en la versión gratuita?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, para las imágenes de los últimos 7 días. Desde la v2.5.1 el selector de fuente de descarga es gratis para todos, porque nadie debería quedarse atascado en una fuente que no puede ver sus propios medios. Los usuarios de la versión gratuita pueden seleccionar «📦 Todos los medios generados (por conversación)» y descargar las imágenes de los últimos 7 días; la extensión indica esta ventana desde el principio en lugar de recortar tus resultados en silencio. GrokMediaDownloader PRO, un pago único de $4.99 con licencia vitalicia, añade la descarga de videos, elimina el límite de tiempo para que puedas archivar toda tu biblioteca y desbloquea el filtrado por fecha (un rango concreto o una ventana de horas recientes). PRO también incluye Stream Capture, Video Gen Queue sin límite, Project-Based Download, la mejora a HD y 1080p, y la exportación e importación del historial. Todo se ejecuta localmente en tu navegador y los archivos van directamente de Grok a tu disco; la única conexión externa es la comprobación de la licencia con el servidor de licencias de Kario Studio."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Si lo vuelvo a ejecutar, ¿descargará los mismos archivos dos veces?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Cada fuente guarda un historial de descargas, y Generar lista deja fuera lo que ya está registrado ahí, así que una segunda ejecución solo obtiene los elementos nuevos. Esto también significa que puedes detener una descarga larga y continuarla más tarde sin empezar de cero. Si quieres volver a descargarlo todo, borra antes el historial de esa fuente."
+      }
     }
-    </script>
+  ]
+}
+</script>
 
     <!-- PWA -->
     <link rel="manifest" href="/manifest.json">
@@ -344,7 +357,7 @@
             <div class="text-center max-w-4xl mx-auto">
                 <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-300 text-xs font-semibold uppercase tracking-wide mb-6">
                     <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-                    <span>Guía paso a paso · Actualizada en noviembre de 2026</span>
+                    <span>Guía paso a paso · Actualizada el 29 de diciembre de 2026</span>
                 </div>
 
                 <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight mb-6 leading-tight">
@@ -825,7 +838,7 @@
                         <i data-lucide="target" class="w-4 h-4 text-emerald-400"></i>
                         <span>Mejora toda la biblioteca, no solo los favoritos</span>
                     </h3>
-                    <p class="text-slate-400 text-sm leading-relaxed">La Mejora HD tiene su propio selector, 🎯 Fuente de mejora, con Favoritos o 🌐 Biblioteca completa, así que no estás limitado a mejorar los videos que te acordaste de guardar. El diálogo de confirmación desglosa tu biblioteca en SD, HD/720p y 1080p e indica cuántos se mejorarán en esta ejecución, a unos 8 segundos por video. Un escaneo de toda la biblioteca se puede detener a mitad. Después de mejorar, vuelve a ejecutar Generar lista e Iniciar descarga para obtener las versiones mejoradas. La guía completa está en <a href="/es/download-grok-videos-hd.html" class="text-emerald-300 underline hover:text-white">Descargar videos de Grok en HD</a>.</p>
+                    <p class="text-slate-400 text-sm leading-relaxed">La Mejora HD tiene su propio selector, 🎯 Fuente de mejora, con Favoritos o 🌐 Biblioteca completa, así que no estás limitado a mejorar los videos que te acordaste de guardar. El diálogo de confirmación desglosa tu biblioteca en SD, HD/720p y 1080p e indica cuántos se mejorarán en esta ejecución, a razón de unos 12 a 15 segundos por video. Un escaneo de toda la biblioteca se puede detener a mitad. Después de mejorar, vuelve a ejecutar Generar lista e Iniciar descarga para obtener las versiones mejoradas. La guía completa está en <a href="/es/download-grok-videos-hd.html" class="text-emerald-300 underline hover:text-white">Descargar videos de Grok en HD</a>.</p>
                 </div>
             </div>
         </div>
@@ -873,7 +886,7 @@
                 </details>
                 <details class="group bg-slate-900 border border-slate-800 rounded-xl overflow-hidden">
                     <summary class="cursor-pointer px-6 py-4 font-semibold text-white flex justify-between items-center gap-4"><span data-faq-q>Perdí mis archivos y la extensión dice que ya está todo descargado</span><i data-lucide="chevron-down" class="w-5 h-5 text-slate-500 transition-transform group-open:rotate-180 flex-shrink-0"></i></summary>
-                    <div data-faq-a class="px-6 pb-5 text-slate-400 leading-relaxed border-t border-slate-800 pt-4">Cada fuente guarda su propio historial de descargas. Para la fuente de toda la biblioteca, abre el popup, despliega <strong class="text-slate-200">🧹 Limpiar</strong> y haz clic en <strong class="text-slate-200">Borrar historial de conversaciones</strong>; confirma el diálogo. El botón «Restablecer historial de descargas» solo se aplica a la fuente Favoritos, y la fuente Etiqueta tiene su propio botón «Borrar historial de etiquetas». Borrar un historial no elimina nada en Grok ni en el disco; solo permite que la siguiente ejecución vuelva a descargar esos elementos.</div>
+                    <div data-faq-a class="px-6 pb-5 text-slate-400 leading-relaxed border-t border-slate-800 pt-4">Cada fuente guarda su propio historial de descargas. Abre el popup, selecciona la fuente, despliega <strong class="text-slate-200">🧹 Limpiar</strong>, haz clic en «Restablecer historial de descargas (fuente seleccionada)» y confirma el diálogo. Así se borra el historial de la fuente que tienes seleccionada. Con Etiqueta, se borra el historial de todas las etiquetas. Con la biblioteca completa, también se borran los prompts guardados, así que la siguiente lista puede tardar más si tu biblioteca es grande. Borrar un historial no elimina nada en Grok ni en el disco; solo permite que la siguiente ejecución vuelva a descargar esos elementos.</div>
                 </details>
             </div>
             <p class="text-center text-slate-500 text-sm mt-8">¿Sigues con problemas? Las <a href="/es/faq.html" class="underline hover:text-slate-300">preguntas frecuentes</a> cubren más casos, y el botón «Contactar con soporte» del pie de página te pone en contacto con una persona.</p>

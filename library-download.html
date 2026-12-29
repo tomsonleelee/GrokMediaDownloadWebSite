@@ -61,222 +61,235 @@
 
     <!-- Schema.org - TechArticle -->
     <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "TechArticle",
-      "headline": "How to Download All Your Grok Imagine Favorites at Once",
-      "alternativeHeadline": "Whole Library Download, step by step",
-      "description": "Step-by-step guide to downloading all your Grok Imagine favorites, images and videos at once with the Grok Media Downloader Chrome extension.",
-      "image": "https://grokmedia.kario-studio.com/assets/og-library-download.jpg",
-      "inLanguage": "en",
-      "datePublished": "2026-07-29",
-      "dateModified": "2026-11-28",
-      "mainEntityOfPage": "https://grokmedia.kario-studio.com/library-download.html",
-      "author": { "@type": "Organization", "name": "Kario Studio", "url": "https://www.kario-studio.com" },
-      "publisher": { "@type": "Organization", "name": "Kario Studio", "url": "https://www.kario-studio.com" },
-      "about": { "@type": "SoftwareApplication", "name": "Grok Media Downloader", "applicationCategory": "BrowserApplication", "operatingSystem": "Chrome" }
-    }
-    </script>
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "How to Download All Your Grok Imagine Favorites at Once",
+  "alternativeHeadline": "Whole Library Download, step by step",
+  "description": "Step-by-step guide to downloading all your Grok Imagine favorites, images and videos at once with the Grok Media Downloader Chrome extension.",
+  "image": "https://grokmedia.kario-studio.com/assets/og-library-download.jpg",
+  "inLanguage": "en",
+  "datePublished": "2026-07-29",
+  "dateModified": "2026-12-29",
+  "mainEntityOfPage": "https://grokmedia.kario-studio.com/library-download.html",
+  "author": {
+    "@type": "Organization",
+    "name": "Kario Studio",
+    "url": "https://www.kario-studio.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Kario Studio",
+    "url": "https://www.kario-studio.com"
+  },
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "Grok Media Downloader",
+    "applicationCategory": "BrowserApplication",
+    "operatingSystem": "Chrome"
+  }
+}
+</script>
 
     <!-- Schema.org - BreadcrumbList -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
     {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://grokmedia.kario-studio.com/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "How to Download All Your Grok Imagine Favorites at Once",
-          "item": "https://grokmedia.kario-studio.com/library-download.html"
-        }
-      ]
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://grokmedia.kario-studio.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "How to Download All Your Grok Imagine Favorites at Once",
+      "item": "https://grokmedia.kario-studio.com/library-download.html"
     }
-    </script>
+  ]
+}
+</script>
 
     <!-- Schema.org - FAQPage (generated from the visible Troubleshooting and FAQ entries) -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
     {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Generate List and Start Download are greyed out",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "First check that the active tab is a grok.com page; on any other site the popup disables both buttons and offers a Go to Grok Library → link. If you are on grok.com and the buttons are still grey, your extension is older than 2.6.3. On 12 and 13 November 2026 Grok folded Imagine into the main Grok app, and older versions no longer recognised the page. Chrome updates extensions automatically within a few hours; to update now, open chrome://extensions, turn on Developer mode and click Update. Full walkthrough: Grok download button missing after update."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Generate List finds nothing, or misses my newest images",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Check the Download Source selector. If it still says Favorite, switch to All Generated Media (by Conversation). Since Grok's July 2026 change, new generations are no longer added to Favorites, so a Favorite scan can legitimately come back empty. The whole-library source is free for everyone (images from the last 7 days; PRO covers videos and the full library) and has been the default since v2.5.1. Then click Generate List again. More background in Grok favorites not loading?"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Only images were downloaded, no videos",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "That is how the free version works: it downloads images only. Video downloads, shown as 🎬 Videos (Pro) under 🎬 Media Types, need a PRO license. After you activate PRO in the popup's License section, tick Videos, run Generate List again and click Start Download; your download history skips the images you already have. See pricing."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "The download paused by itself",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "That is a planned pause, not an error. The extension pauses after every 250 videos, waits 3 minutes by default and then resumes by itself; the Download Summary warns about this before a run with more than 250 videos. You can set the wait from 1 to 60 minutes under ⚙️ Settings → ⏱️ Rate Limit Cooldown. You don't need to click anything; leave the browser and the grok.com tab open."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Downloads start failing after thousands of files",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "On very long runs Grok can start refusing downloads partway through, for example with HTTP 403 errors after thousands of videos. Reload the grok.com tab, open the popup and click Start again. Your download history skips everything that was already saved, so only the missing files are fetched."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "HD Upgrade says every video is already upgraded",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Same cause as an empty list: the upgrade scan reads the list of the selected source, and the Favorite list is incomplete. Set the Upgrade Source to 🌐 Whole Library, regenerate the list, and run the upgrade scan again. Since v2.5 the scan converges: repeated runs return the same result, and 1080p is tracked as its own tier so a 720p file is never mistaken for the top quality. HD Upgrade is a PRO feature."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Filenames, folder names or metadata.json have no prompt in them",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Grok stopped sending the prompt with the media list in September 2026. Update to v2.5.6 or newer, which recovers each prompt from the conversation that generated the item, then regenerate the list once: names are decided during the Generate List step, so a list made by an older version keeps the old names. In Settings, choose the \"Prompt Based\" filename mode if you want prompts in filenames. A persistent cache keeps recovered prompts, so later regenerates take seconds."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "A tag I created in Grok is missing, or a tag downloads only one file",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Grok runs two tag systems side by side since its August 2026 migration, and each is missing items the other has. Versions 2.5.2 to 2.5.4 read only the new one. Update to v2.5.6 or newer: it reads both and merges them, so tag lists and tag contents are the union of the two. After updating, regenerate the list for the tag."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "I lost my files and the extension says everything is already downloaded",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Each source keeps its own download history. For the whole-library source, open the popup, expand Clear Actions and click Clear Conversation History; confirm the dialog. The button \"Reset Download History\" applies to the Favorite source only, and the Tag source has its own \"Clear Tag History\" button. Clearing a history does not delete anything on Grok or on disk; it only lets the next run download those items again."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I download all my Grok Imagine favorites at once?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Open grok.com/library, click the Grok Media Downloader icon, choose 🌟 Favorite as the Download Source, then click 1. Generate List and 2. Start Download. Because Grok's Favorites list stopped receiving new media on many accounts in July 2026, most people get a more complete result with 📦 All Generated Media (by Conversation), which downloads your whole library whether or not you saved an item. The free version downloads images, and for the whole-library source it covers the last 7 days; PRO adds videos and removes the time limit."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is Whole Library Download?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Whole Library Download is a download source introduced in GrokMediaDownloader v2.5 that fetches every generated image and video in your Grok Imagine library, not only the items you marked as favorites or filed under a tag. In the extension popup it appears in the Download Source selector as \"All Generated Media (by Conversation)\", alongside the existing Favorite and Tag sources. Because it reads your complete asset list rather than a curated subset, it is the right choice when you want a full local archive of everything you have generated. Files are grouped into one folder per conversation, so the images that started a thread and the videos generated from them end up together instead of scattered across a flat download directory."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How is Whole Library Download different from Favorite and Tag downloads?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The three sources answer different needs and are fully independent of one another. Favorite downloads only the items you have saved in Grok, which keeps the set small and curated. Tag downloads everything filed under a specific Grok tag or folder, and organizes output under tags/{tagName}/. Whole Library ignores both filters and covers your entire generated library, organizing output by conversation instead. Each source keeps its own separate download history, so downloading your whole library never marks your favorites as already downloaded, and vice versa. You can run all three over time without one polluting the deduplication records of another, which was a common source of confusion before v2.5."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does the free version download videos?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. The free version downloads images from every source, and from the whole-library source it covers the last 7 days. Video downloads, the full library without a time limit and the date filter are part of PRO, a one-time $4.99 purchase. Generate List, the three sources, filename templates, the .json metadata file and download history are free."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Where does the extension save the files?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "In Chrome's Downloads folder, inside grok_downloads. The whole-library source writes to grok_downloads/conversations with one folder per conversation; Favorite downloads go to images and videos (or projects in Group by Project mode), and Tag downloads to tags. You can change every path under Settings. Everything runs locally in your browser, and files go straight from Grok to your disk."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How are folders and filenames decided?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Each conversation becomes one folder, named using the pattern yyyymmdd_prompt_shortID. When a conversation has no title, the extension falls back to that conversation's prompt rather than labelling the folder \"untitled\", which keeps folders meaningful when you browse them months later. Since September Grok no longer sends prompts with the media list, so from v2.5.6 the prompt is recovered from the conversation that generated the item: a video uses its own animation prompt, or borrows the source image's when it has none. A persistent prompt cache stores what it recovers, so a whole-library regenerate drops from minutes to seconds. Prompts are fetched only when your filename or metadata settings actually use them, and after you change one of those settings the popup asks you to regenerate the list. If you prefer machine-style names, the Grok Native filename mode produces grok_image_YYYYMMDD_id. metadata.json also records userId, and video filenames match the generated list, carrying the same short-id suffix."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Why did my extension stop finding newly generated Grok media?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "In July 2026 Grok migrated to a new conversation-and-asset media backend. The older endpoints that previous extension versions relied on no longer back the Saved and media library views, so versions before v2.5.0 cannot see images and videos created after that migration. GrokMediaDownloader v2.5.0 is a full adaptation to the new backend and restores detection of newly generated media. After updating, open chrome://extensions, reload the extension, and refresh your Grok tab. You should also regenerate your download list once, so the merged tag results and the prompts v2.5.6 recovers from the generating conversation are picked up; prompt-based filenames and the conversation folder rules are written during the Generate List step and are not applied retroactively to a list built by an older version."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I filter a whole-library download by date?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes, with PRO. The Whole Library source supports the same date filtering as the Favorite source, covering both a recent-hours window and an explicit date range; the Tag source has no date filter. The scan walks your library newest-first and stops early once it passes the end of your selected window, so filtering by date does not force a scan of your entire library before results appear. This matters for large accounts: combined with adaptive throttling and 429 rate-limit backoff, libraries of 8,000 or more assets can be scanned end to end, but a narrow date filter finishes far sooner. The Generate List button reports progress through scanning, video quality resolution, and folder preparation so you can see which stage is running. Without PRO, the whole-library source covers the last 7 days."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What does 1080p support add in v2.5?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Version 2.5 recognizes 1080p as a distinct quality tier throughout the extension. Downloads automatically select the highest available quality, preferring 1080p over HD over the original file. Scan statistics break out how many videos sit at SD, HD/720p, and 1080p rather than collapsing everything into SD and HD. The HD Upgrade feature (PRO) can raise videos one tier at a time, from SD to HD and from 720p or HD to 1080p. Upgrading to 1080p requires a paid Grok plan, specifically SuperGrok Heavy, so it is behind an explicit opt-in checkbox that is off by default. With the box unchecked the extension sends no 1080p requests at all."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Why did repeated upgrade scans previously return different results?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Grok's server returns the HD media URL for freshly generated videos inconsistently: querying the same video twice within seconds could return the field once and omit it the next time, even though the resolution field stayed stable. That made the same video look like SD on one scan and HD on another, so running \"upgrade the last N hours\" repeatedly produced a different result every time. Version 2.5 adds an upgrade-only quality memory that records the highest quality ever resolved for each video and never downgrades it when a later query comes back incomplete. Records expire after 30 days, are capped in count, and are cleared automatically if a remembered URL turns out to be dead."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is Whole Library Download available in the free version?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes, for images from the last 7 days. Since v2.5.1 the download source selector is free for everyone, because nobody should be stuck on a source that cannot see their own media. Free users can select \"📦 All Generated Media (by Conversation)\" and download the images from the last 7 days; the extension states this window up front rather than silently truncating your results. GrokMediaDownloader PRO, a one-time $4.99 purchase with a lifetime licence, adds video downloads, removes the time limit so you can archive your complete library, and unlocks date filtering (a specific range or a recent-hours window). PRO also covers Stream Capture, unlimited Video Gen Queue, Project-Based Download, HD and 1080p upgrade, and history export and import. Everything runs locally in your browser and files go straight from Grok to your disk; the only outside connection is the license check with Kario Studio's license server."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "If I run it again, will it download the same files twice?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. Every source keeps a download history, and Generate List leaves out what is already recorded there, so a second run only fetches new items. This also means you can stop a long download and continue later without starting over. If you want to download everything again, clear that source's history first."
-          }
-        }
-      ]
+      "@type": "Question",
+      "name": "Generate List and Start Download are greyed out",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "First check that the active tab is a grok.com page; on any other site the popup disables both buttons and offers a Go to Grok Library → link. If you are on grok.com and the buttons are still grey, your extension is older than 2.6.3. On 12 and 13 November 2026 Grok folded Imagine into the main Grok app, and older versions no longer recognised the page. Chrome updates extensions automatically within a few hours; to update now, open chrome://extensions, turn on Developer mode and click Update. Full walkthrough: Grok download button missing after update."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Generate List finds nothing, or misses my newest images",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Check the Download Source selector. If it still says Favorite, switch to All Generated Media (by Conversation). Since Grok's July 2026 change, new generations are no longer added to Favorites, so a Favorite scan can legitimately come back empty. The whole-library source is free for everyone (images from the last 7 days; PRO covers videos and the full library) and has been the default since v2.5.1. Then click Generate List again. More background in Grok favorites not loading?"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Only images were downloaded, no videos",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "That is how the free version works: it downloads images only. Video downloads, shown as 🎬 Videos (Pro) under 🎬 Media Types, need a PRO license. After you activate PRO in the popup's License section, tick Videos, run Generate List again and click Start Download; your download history skips the images you already have. See pricing."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "The download paused by itself",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "That is a planned pause, not an error. The extension pauses after every 250 videos, waits 3 minutes by default and then resumes by itself; the Download Summary warns about this before a run with more than 250 videos. You can set the wait from 1 to 60 minutes under ⚙️ Settings → ⏱️ Rate Limit Cooldown. You don't need to click anything; leave the browser and the grok.com tab open."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Downloads start failing after thousands of files",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "On very long runs Grok can start refusing downloads partway through, for example with HTTP 403 errors after thousands of videos. Reload the grok.com tab, open the popup and click Start again. Your download history skips everything that was already saved, so only the missing files are fetched."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "HD Upgrade says every video is already upgraded",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Same cause as an empty list: the upgrade scan reads the list of the selected source, and the Favorite list is incomplete. Set the Upgrade Source to 🌐 Whole Library, regenerate the list, and run the upgrade scan again. Since v2.5 the scan converges: repeated runs return the same result, and 1080p is tracked as its own tier so a 720p file is never mistaken for the top quality. HD Upgrade is a PRO feature."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Filenames, folder names or metadata.json have no prompt in them",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Grok stopped sending the prompt with the media list in September 2026. Update to v2.5.6 or newer, which recovers each prompt from the conversation that generated the item, then regenerate the list once: names are decided during the Generate List step, so a list made by an older version keeps the old names. In Settings, choose the \"Prompt Based\" filename mode if you want prompts in filenames. A persistent cache keeps recovered prompts, so later regenerates take seconds."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "A tag I created in Grok is missing, or a tag downloads only one file",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Grok runs two tag systems side by side since its August 2026 migration, and each is missing items the other has. Versions 2.5.2 to 2.5.4 read only the new one. Update to v2.5.6 or newer: it reads both and merges them, so tag lists and tag contents are the union of the two. After updating, regenerate the list for the tag."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "I lost my files and the extension says everything is already downloaded",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Each source keeps its own download history. Open the popup, select the source, expand 🧹 Clear Actions, click \"Reset Download History (selected source)\" and confirm. This clears the history of the source you have selected. For Tag, it clears the history of every tag. For the whole-library source, it also clears the saved prompts, so the next Generate List can take longer on a large library. Clearing a history does not delete anything on Grok or on disk; it only lets the next run download those items again."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I download all my Grok Imagine favorites at once?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Open grok.com/library, click the Grok Media Downloader icon, choose 🌟 Favorite as the Download Source, then click 1. Generate List and 2. Start Download. Because Grok's Favorites list stopped receiving new media on many accounts in July 2026, most people get a more complete result with 📦 All Generated Media (by Conversation), which downloads your whole library whether or not you saved an item. The free version downloads images, and for the whole-library source it covers the last 7 days; PRO adds videos and removes the time limit."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is Whole Library Download?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Whole Library Download is a download source introduced in GrokMediaDownloader v2.5 that fetches every generated image and video in your Grok Imagine library, not only the items you marked as favorites or filed under a tag. In the extension popup it appears in the Download Source selector as \"All Generated Media (by Conversation)\", alongside the existing Favorite and Tag sources. Because it reads your complete asset list rather than a curated subset, it is the right choice when you want a full local archive of everything you have generated. Files are grouped into one folder per conversation, so the images that started a thread and the videos generated from them end up together instead of scattered across a flat download directory."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is Whole Library Download different from Favorite and Tag downloads?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The three sources answer different needs and are fully independent of one another. Favorite downloads only the items you have saved in Grok, which keeps the set small and curated. Tag downloads everything filed under a specific Grok tag or folder, and organizes output under tags/{tagName}/. Whole Library ignores both filters and covers your entire generated library, organizing output by conversation instead. Each source keeps its own separate download history, so downloading your whole library never marks your favorites as already downloaded, and vice versa. You can run all three over time without one polluting the deduplication records of another, which was a common source of confusion before v2.5."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the free version download videos?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The free version downloads images from every source, and from the whole-library source it covers the last 7 days. Video downloads, the full library without a time limit and the date filter are part of PRO, a one-time $4.99 purchase. Generate List, the three sources, filename templates, the .json metadata file and download history are free."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where does the extension save the files?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In Chrome's Downloads folder, inside grok_downloads. The whole-library source writes to grok_downloads/conversations with one folder per conversation; Favorite downloads go to images and videos (or projects in Group by Project mode), and Tag downloads to tags. You can change every path under Settings. Everything runs locally in your browser, and files go straight from Grok to your disk."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How are folders and filenames decided?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Each conversation becomes one folder, named using the pattern yyyymmdd_prompt_shortID. When a conversation has no title, the extension falls back to that conversation's prompt rather than labelling the folder \"untitled\", which keeps folders meaningful when you browse them months later. Since September Grok no longer sends prompts with the media list, so from v2.5.6 the prompt is recovered from the conversation that generated the item: a video uses its own animation prompt, or borrows the source image's when it has none. A persistent prompt cache stores what it recovers, so a whole-library regenerate drops from minutes to seconds. Prompts are fetched only when your filename or metadata settings actually use them, and after you change one of those settings the popup asks you to regenerate the list. If you prefer machine-style names, the Grok Native filename mode produces grok_image_YYYYMMDD_id. metadata.json also records userId, and video filenames match the generated list, carrying the same short-id suffix."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why did my extension stop finding newly generated Grok media?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In July 2026 Grok migrated to a new conversation-and-asset media backend. The older endpoints that previous extension versions relied on no longer back the Saved and media library views, so versions before v2.5.0 cannot see images and videos created after that migration. GrokMediaDownloader v2.5.0 is a full adaptation to the new backend and restores detection of newly generated media. After updating, open chrome://extensions, reload the extension, and refresh your Grok tab. You should also regenerate your download list once, so the merged tag results and the prompts v2.5.6 recovers from the generating conversation are picked up; prompt-based filenames and the conversation folder rules are written during the Generate List step and are not applied retroactively to a list built by an older version."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I filter a whole-library download by date?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, with PRO. The Whole Library source supports the same date filtering as the Favorite source, covering both a recent-hours window and an explicit date range; the Tag source has no date filter. The scan walks your library newest-first and stops early once it passes the end of your selected window, so filtering by date does not force a scan of your entire library before results appear. This matters for large accounts: combined with adaptive throttling and 429 rate-limit backoff, libraries of 8,000 or more assets can be scanned end to end, but a narrow date filter finishes far sooner. The Generate List button reports progress through scanning, video quality resolution, and folder preparation so you can see which stage is running. Without PRO, the whole-library source covers the last 7 days."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does 1080p support add in v2.5?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Version 2.5 recognizes 1080p as a distinct quality tier throughout the extension. Downloads automatically select the highest available quality, preferring 1080p over HD over the original file. Scan statistics break out how many videos sit at SD, HD/720p, and 1080p rather than collapsing everything into SD and HD. The HD Upgrade feature (PRO) can raise videos one tier at a time, from SD to HD and from 720p or HD to 1080p. Upgrading to 1080p requires a paid Grok plan, specifically SuperGrok Heavy, so it is behind an explicit opt-in checkbox that is off by default. With the box unchecked the extension sends no 1080p requests at all."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why did repeated upgrade scans previously return different results?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Grok's server returns the HD media URL for freshly generated videos inconsistently: querying the same video twice within seconds could return the field once and omit it the next time, even though the resolution field stayed stable. That made the same video look like SD on one scan and HD on another, so running \"upgrade the last N hours\" repeatedly produced a different result every time. Version 2.5 adds an upgrade-only quality memory that records the highest quality ever resolved for each video and never downgrades it when a later query comes back incomplete. Records expire after 30 days, are capped in count, and are cleared automatically if a remembered URL turns out to be dead."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is Whole Library Download available in the free version?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, for images from the last 7 days. Since v2.5.1 the download source selector is free for everyone, because nobody should be stuck on a source that cannot see their own media. Free users can select \"📦 All Generated Media (by Conversation)\" and download the images from the last 7 days; the extension states this window up front rather than silently truncating your results. GrokMediaDownloader PRO, a one-time $4.99 purchase with a lifetime licence, adds video downloads, removes the time limit so you can archive your complete library, and unlocks date filtering (a specific range or a recent-hours window). PRO also covers Stream Capture, unlimited Video Gen Queue, Project-Based Download, HD and 1080p upgrade, and history export and import. Everything runs locally in your browser and files go straight from Grok to your disk; the only outside connection is the license check with Kario Studio's license server."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "If I run it again, will it download the same files twice?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Every source keeps a download history, and Generate List leaves out what is already recorded there, so a second run only fetches new items. This also means you can stop a long download and continue later without starting over. If you want to download everything again, clear that source's history first."
+      }
     }
-    </script>
+  ]
+}
+</script>
 
     <!-- PWA -->
     <link rel="manifest" href="/manifest.json">
@@ -344,7 +357,7 @@
             <div class="text-center max-w-4xl mx-auto">
                 <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-300 text-xs font-semibold uppercase tracking-wide mb-6">
                     <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-                    <span>Step-by-step guide · Updated November 2026</span>
+                    <span>Step-by-step guide · Updated December 29, 2026</span>
                 </div>
 
                 <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight mb-6 leading-tight">
@@ -825,7 +838,7 @@
                         <i data-lucide="target" class="w-4 h-4 text-emerald-400"></i>
                         <span>Upgrade the whole library, not just favorites</span>
                     </h3>
-                    <p class="text-slate-400 text-sm leading-relaxed">HD Upgrade has its own Upgrade Source selector, Favorite or 🌐 Whole Library, so you're not limited to upgrading videos you remembered to save. The confirmation dialog breaks your library down by SD, HD/720p and 1080p and states how many will be upgraded in this run, at roughly 8 seconds per video. A whole-library scan can be stopped partway. After upgrading, run Generate List and Start Download again to fetch the better versions. The full walkthrough is in <a href="/download-grok-videos-hd.html" class="text-emerald-300 underline hover:text-white">Download Grok videos in HD</a>.</p>
+                    <p class="text-slate-400 text-sm leading-relaxed">HD Upgrade has its own Upgrade Source selector, Favorite or 🌐 Whole Library, so you're not limited to upgrading videos you remembered to save. The confirmation dialog breaks your library down by SD, HD/720p and 1080p and states how many will be upgraded in this run, at roughly 12 to 15 seconds per video. A whole-library scan can be stopped partway. After upgrading, run Generate List and Start Download again to fetch the better versions. The full walkthrough is in <a href="/download-grok-videos-hd.html" class="text-emerald-300 underline hover:text-white">Download Grok videos in HD</a>.</p>
                 </div>
             </div>
         </div>
@@ -873,7 +886,7 @@
                 </details>
                 <details class="group bg-slate-900 border border-slate-800 rounded-xl overflow-hidden">
                     <summary class="cursor-pointer px-6 py-4 font-semibold text-white flex justify-between items-center gap-4"><span data-faq-q>I lost my files and the extension says everything is already downloaded</span><i data-lucide="chevron-down" class="w-5 h-5 text-slate-500 transition-transform group-open:rotate-180 flex-shrink-0"></i></summary>
-                    <div data-faq-a class="px-6 pb-5 text-slate-400 leading-relaxed border-t border-slate-800 pt-4">Each source keeps its own download history. For the whole-library source, open the popup, expand <strong class="text-slate-200">Clear Actions</strong> and click <strong class="text-slate-200">Clear Conversation History</strong>; confirm the dialog. The button "Reset Download History" applies to the Favorite source only, and the Tag source has its own "Clear Tag History" button. Clearing a history does not delete anything on Grok or on disk; it only lets the next run download those items again.</div>
+                    <div data-faq-a class="px-6 pb-5 text-slate-400 leading-relaxed border-t border-slate-800 pt-4">Each source keeps its own download history. Open the popup, select the source, expand 🧹 <strong class="text-slate-200">Clear Actions</strong>, click "<strong class="text-slate-200">Reset Download History (selected source)</strong>" and confirm. This clears the history of the source you have selected. For Tag, it clears the history of every tag. For the whole-library source, it also clears the saved prompts, so the next Generate List can take longer on a large library. Clearing a history does not delete anything on Grok or on disk; it only lets the next run download those items again.</div>
                 </details>
             </div>
             <p class="text-center text-slate-500 text-sm mt-8">Still stuck? The <a href="/faq.html" class="underline hover:text-slate-300">FAQ</a> covers more cases, and the Contact Support button in the footer reaches a human.</p>

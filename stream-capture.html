@@ -20,7 +20,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Stream Capture — Real-Time Grok Image Auto-Capture | GMD PRO</title>
-    <meta name="description" content="Stream Capture watches a grok.com tab and collects the images Grok generates there, then downloads them all at once. PRO feature for GrokMediaDownloader.">
+    <meta name="description" content="Stream Capture watches a grok.com tab and collects generated images as you scroll, then downloads them all at once. PRO feature for GrokMediaDownloader.">
     <meta name="keywords" content="stream capture, grok image capture, real-time image download, DOM observer, batch image download, grok AI images, auto capture, Chrome extension">
     <meta name="robots" content="index, follow">
     <meta name="author" content="Kario Studio">
@@ -92,7 +92,7 @@
           "name": "What does Stream Capture capture, and where does it work?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It watches the grok.com tab where you turn it on and collects the generated images Grok streams into the page while you create in Imagine. Small images such as thumbnails and icons (under about 120 KB) are ignored, and it captures images only, not videos."
+            "text": "It watches the grok.com tab where you turn it on and collects the generated images that appear on the page while you create in Imagine or scroll. Small images such as thumbnails and icons (under about 120 KB) are ignored, and it captures images only, not videos."
           }
         },
         {
@@ -132,7 +132,7 @@
           "name": "Does it capture the same image twice?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Each new image is compared with the ones already captured in the session, so an image that appears again is not added a second time."
+            "text": "No. Each new image is compared with the ones already captured in the session, so an image that appears again when you scroll back up is not added a second time."
           }
         },
         {
@@ -244,7 +244,7 @@
         <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-8">
                 <h2 class="text-2xl md:text-3xl font-bold mb-3" data-i18n="stream_video_title">See Stream Capture in Action</h2>
-                <p class="text-slate-400" data-i18n="stream_video_desc">Enable → Create in Imagine → Images captured → Download Captured</p>
+                <p class="text-slate-400" data-i18n="stream_video_desc">Enable → Browse & Scroll → Images captured → Download Captured</p>
             </div>
 
             <!-- Video Container -->
@@ -321,7 +321,7 @@
                         <i data-lucide="layers" class="text-blue-400 w-7 h-7"></i>
                     </div>
                     <h3 class="text-xl font-bold mb-2 text-white" data-i18n="stream_feat_2_title">Automatic Capture List</h3>
-                    <p class="text-slate-400 text-sm" data-i18n="stream_feat_2_desc">Each generated image of about 120 KB or more is added to the captured list; thumbnails and icons are skipped. The popup shows the count, up to 1,000 per session.</p>
+                    <p class="text-slate-400 text-sm" data-i18n="stream_feat_2_desc">Just keep scrolling: each generated image of about 120 KB or more is added to the captured list; thumbnails and icons are skipped. The popup shows the count, up to 1,000 per session.</p>
                 </div>
 
                 <!-- Feature 3 -->
@@ -373,8 +373,8 @@
                         <div class="w-12 h-12 bg-blue-500/10 rounded-lg flex items-center justify-center mb-4">
                             <i data-lucide="scroll" class="text-blue-400 w-6 h-6"></i>
                         </div>
-                        <h3 class="text-lg font-bold mb-2 text-white" data-i18n="stream_step_2_title">Create in Imagine</h3>
-                        <p class="text-slate-400 text-sm" data-i18n="stream_step_2_desc">Generate images in Grok Imagine as usual. New images that Grok places in the page are captured automatically.</p>
+                        <h3 class="text-lg font-bold mb-2 text-white" data-i18n="stream_step_2_title">Browse & Scroll</h3>
+                        <p class="text-slate-400 text-sm" data-i18n="stream_step_2_desc">Create in Grok Imagine or scroll the page as usual. New images that appear on the page are captured automatically.</p>
                     </div>
                 </div>
 
@@ -609,7 +609,7 @@
             <div class="space-y-4">
                 <div class="bg-slate-900 rounded-xl border border-slate-800 p-6">
                     <h3 class="text-lg font-semibold text-white mb-2">What does Stream Capture capture, and where does it work?</h3>
-                    <p class="text-slate-400">It watches the grok.com tab where you turn it on and collects the generated images Grok streams into the page while you create in Imagine. Small images such as thumbnails and icons (under about 120 KB) are ignored, and it captures images only, not videos.</p>
+                    <p class="text-slate-400">It watches the grok.com tab where you turn it on and collects the generated images that appear on the page while you create in Imagine or scroll. Small images such as thumbnails and icons (under about 120 KB) are ignored, and it captures images only, not videos.</p>
                 </div>
                 <div class="bg-slate-900 rounded-xl border border-slate-800 p-6">
                     <h3 class="text-lg font-semibold text-white mb-2">How many images can it hold?</h3>
@@ -629,7 +629,7 @@
                 </div>
                 <div class="bg-slate-900 rounded-xl border border-slate-800 p-6">
                     <h3 class="text-lg font-semibold text-white mb-2">Does it capture the same image twice?</h3>
-                    <p class="text-slate-400">No. Each new image is compared with the ones already captured in the session, so an image that appears again is not added a second time.</p>
+                    <p class="text-slate-400">No. Each new image is compared with the ones already captured in the session, so an image that appears again when you scroll back up is not added a second time.</p>
                 </div>
                 <div class="bg-slate-900 rounded-xl border border-slate-800 p-6">
                     <h3 class="text-lg font-semibold text-white mb-2">Is Stream Capture available in the free version?</h3>

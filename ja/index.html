@@ -499,7 +499,7 @@
         <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-10">
                 <h2 class="text-3xl md:text-4xl font-bold text-white mb-3">手動保存や汎用ダウンローダーではダメな理由</h2>
-                <p class="text-slate-400 max-w-3xl mx-auto">汎用の「画像ダウンローダー」拡張機能は、画面に表示されているものしか取得できません。Grokはライブラリの大半を画面外の独自メディアAPIの奥に保持しており、2026年7月以降は、多くのアカウントでお気に入りの一覧に新しい作品が追加されなくなりました。GrokMediaDownloaderはそのAPIと直接やり取りします。</p>
+                <p class="text-slate-400 max-w-3xl mx-auto">汎用の「画像ダウンローダー」拡張機能は、画面に表示されているものしか取得できません。Grokはライブラリの大半を画面外の独自メディアAPIの奥に保持しています。GrokMediaDownloaderはそのAPIと直接やり取りします。</p>
             </div>
             <div class="overflow-x-auto rounded-2xl border border-slate-800">
                 <table class="w-full min-w-[640px] text-sm text-left">
@@ -512,7 +512,7 @@
                         </tr>
                     </thead>
                     <tbody class="divide-y divide-slate-800 text-slate-300">
-                        <tr><td class="py-4 px-4 md:px-6">Grokのページに表示されなくなったメディアも見つける（2026年7月以降のバックエンド）</td><td class="py-4 px-4 md:px-6 text-center text-slate-500">—</td><td class="py-4 px-4 md:px-6 text-center text-slate-500">—</td><td class="py-4 px-4 md:px-6 text-center text-green-400">✓ ライブラリ全体スキャン</td></tr>
+                        <tr><td class="py-4 px-4 md:px-6">画面に見えている分だけでなく、Grokのライブラリを直接スキャン</td><td class="py-4 px-4 md:px-6 text-center text-slate-500">—</td><td class="py-4 px-4 md:px-6 text-center text-slate-500">—</td><td class="py-4 px-4 md:px-6 text-center text-green-400">✓ ライブラリ全体スキャン</td></tr>
                         <tr><td class="py-4 px-4 md:px-6">数千件を1回でダウンロードしてもメモリ切れしない</td><td class="py-4 px-4 md:px-6 text-center text-slate-500">—</td><td class="py-4 px-4 md:px-6 text-center text-slate-500">画面に読み込まれた分のみ</td><td class="py-4 px-4 md:px-6 text-center text-green-400">✓</td></tr>
                         <tr><td class="py-4 px-4 md:px-6">会話・タグ別フォルダ、日付・プロンプト・ID・画質からファイル名を生成</td><td class="py-4 px-4 md:px-6 text-center text-slate-500">すべて手動でリネーム</td><td class="py-4 px-4 md:px-6 text-center text-slate-500">ランダムなファイル名</td><td class="py-4 px-4 md:px-6 text-center text-green-400">✓ テンプレート</td></tr>
                         <tr><td class="py-4 px-4 md:px-6">ダウンロード済みはスキップ、再読み込み後も再開</td><td class="py-4 px-4 md:px-6 text-center text-slate-500">—</td><td class="py-4 px-4 md:px-6 text-center text-slate-500">—</td><td class="py-4 px-4 md:px-6 text-center text-green-400">✓ ソースごとの履歴</td></tr>
@@ -535,7 +535,7 @@
                     </div>
                     <div>
                         <h2 class="text-lg md:text-xl font-bold text-white mb-2" data-i18n="legacy_notice_title">新しく生成したメディアが見つかりませんか？</h2>
-                        <p class="text-slate-300 text-sm leading-relaxed mb-3" data-i18n="legacy_notice_body">Grok の 2026 年 7 月のバックエンド変更以降、新しく生成された画像と動画はお気に入りに追加されなくなりました。そのため「お気に入り」をスキャンしても空に見えたり、HD アップグレードが「すべてアップグレード済み」と報告したりします。ダウンロード元を <strong class="text-white">📦 すべての生成メディア（会話別）</strong> に切り替えてください。このダウンロード元は Grok のメディアライブラリを直接読み取ります。v2.5.1 以降は既定値で、直近 7 日分はどなたでも無料で使えます（PRO ではライブラリ全体）。</p>
+                        <p class="text-slate-300 text-sm leading-relaxed mb-3" data-i18n="legacy_notice_body">今の Grok には独立したお気に入りの一覧がなく、作った画像と動画はライブラリに保存されています。ダウンロード元を <strong class="text-white">📦 すべての生成メディア（会話別）</strong> に切り替えてください。このライブラリを直接読み取ります。v2.5.1 以降は既定値で、直近 7 日分はどなたでも無料で使えます（PRO ではライブラリ全体）。</p>
                         <a href="/ja/library-download.html" class="inline-flex items-center gap-1 text-sm font-semibold text-emerald-300 hover:text-emerald-200 transition-colors">
                             <span data-i18n="legacy_notice_cta">ライブラリ全体ダウンロードの仕組み</span>
                             <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>

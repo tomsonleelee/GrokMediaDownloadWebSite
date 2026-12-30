@@ -132,7 +132,7 @@
       "name": "リスト生成で何も見つからない、または最新の画像が漏れる",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "ダウンロード元の選択を確認してください。まだ「お気に入り」になっている場合は、すべての生成メディア（会話別）に切り替えます。Grokの2026年7月の変更以降、新しく生成したメディアはお気に入りに追加されないため、お気に入りのスキャンが空になるのは異常ではありません。ライブラリ全体のダウンロード元はどなたでも無料で使え（無料版は直近7日間の画像、PROでは動画とライブラリ全体）、v2.5.1以降は既定の選択です。切り替えたら、もう一度「リスト生成」をクリックしてください。背景について詳しくはGrok のお気に入りが表示されない？ライブラリをバックアップする方法をご覧ください。"
+        "text": "ダウンロード元の選択を確認してください。まだ「お気に入り」になっている場合は、すべての生成メディア（会話別）に切り替えます。「お気に入り」が読み取るのはGrokの以前のお気に入り一覧で、ライブラリに作品があっても空のことがあります。ライブラリ全体のダウンロード元はどなたでも無料で使え（無料版は直近7日間の画像、PROでは動画とライブラリ全体）、v2.5.1以降は既定の選択です。切り替えたら、もう一度「リスト生成」をクリックしてください。背景について詳しくはGrok のお気に入りが表示されない？ライブラリをバックアップする方法をご覧ください。"
       }
     },
     {
@@ -164,7 +164,7 @@
       "name": "HDアップグレードで「すべての動画はアップグレード済み」と表示される",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "原因はリストが空になる場合と同じです。アップグレードのスキャンは選択中のダウンロード元の一覧を読みますが、お気に入りの一覧は不完全です。アップグレード元を 🌐 ライブラリ全体 に設定し、リストを作り直してから、もう一度アップグレードのスキャンを実行してください。v2.5以降のスキャンは結果が安定し、繰り返し実行しても同じ結果になります。また1080pは独立した画質として扱われるため、720pのファイルが最高画質と誤認されることはありません。HDアップグレードはPRO機能です。"
+        "text": "原因はリストが空になる場合と同じです。アップグレードのスキャンは選択中のダウンロード元の一覧を読みますが、「お気に入り」が読むのはGrokの以前の一覧で、不完全なことがあります。アップグレード元を 🌐 ライブラリ全体 に設定し、リストを作り直してから、もう一度アップグレードのスキャンを実行してください。v2.5以降のスキャンは結果が安定し、繰り返し実行しても同じ結果になります。また1080pは独立した画質として扱われるため、720pのファイルが最高画質と誤認されることはありません。HDアップグレードはPRO機能です。"
       }
     },
     {
@@ -196,7 +196,7 @@
       "name": "Grok Imagineのお気に入りを一括でダウンロードできますか？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "はい。grok.com/library を開いてGrok Media Downloaderのアイコンをクリックし、ダウンロード元に 🌟 お気に入り を選んで、「1. リスト生成」「2. ダウンロード開始」の順にクリックします。ただし2026年7月以降、多くのアカウントでGrokのお気に入りの一覧に新しいメディアが追加されなくなったため、たいていは 📦 すべての生成メディア（会話別） を選んだほうが漏れなく保存できます。こちらは保存したかどうかに関係なく、ライブラリ全体をダウンロードします。無料版は画像のみで、ライブラリ全体のダウンロード元では直近7日間が対象です。PROでは動画が加わり、期間の制限がなくなります。"
+        "text": "はい。grok.com/library を開いてGrok Media Downloaderのアイコンをクリックし、ダウンロード元に 🌟 お気に入り を選んで、「1. リスト生成」「2. ダウンロード開始」の順にクリックします。ただし、今のGrokには独立したお気に入りの一覧がありません。作ったものを全部保存したいときは 📦 すべての生成メディア（会話別） を選んでください。ライブラリ全体をダウンロードします。無料版は画像のみで、ライブラリ全体のダウンロード元では直近7日間が対象です。PROでは動画が加わり、期間の制限がなくなります。"
       }
     },
     {
@@ -244,7 +244,7 @@
       "name": "新しく生成したGrokメディアが検出されなくなったのはなぜですか？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "2026年7月、Grokは新しい「会話＋アセット」のメディアバックエンドに移行しました。以前の拡張機能が頼っていた旧エンドポイントは、保存済みページやメディアライブラリの画面ではもう使われていないため、v2.5.0より前のバージョンでは移行後に作成された画像と動画を認識できません。GrokMediaDownloader v2.5.0は新バックエンドへの全面的な対応版で、新しく生成したメディアを再び検出できるようにしています。更新後は chrome://extensions を開いて拡張機能を再読み込みし、Grokのタブを更新してください。また、ダウンロードリストを一度作り直してください。統合されたタグの結果と、v2.5.6が生成元の会話から取り戻すプロンプトを反映させるためです。プロンプト入りのファイル名と会話フォルダのルールは「リスト生成」の段階で書き込まれるため、旧バージョンで作ったリストにはさかのぼって適用されません。"
+        "text": "2026年7月、Grokは新しい「会話＋アセット」のメディアバックエンドに移行しました。v2.5.0より前のバージョンは、ライブラリではなく、Grokの以前のお気に入り一覧を読み取っていました。GrokMediaDownloader v2.5.0は新バックエンドへの全面的な対応版で、ライブラリを直接読み取ります。更新後は chrome://extensions を開いて拡張機能を再読み込みし、Grokのタブを更新してください。また、ダウンロードリストを一度作り直してください。統合されたタグの結果と、v2.5.6が生成元の会話から取り戻すプロンプトを反映させるためです。プロンプト入りのファイル名と会話フォルダのルールは「リスト生成」の段階で書き込まれるため、旧バージョンで作ったリストにはさかのぼって適用されません。"
       }
     },
     {
@@ -415,8 +415,8 @@
                     </div>
                     <div>
                         <h2 class="text-xl md:text-2xl font-bold text-white mb-3">始める前に：Grokは2026年7月にメディアバックエンドを変更しました</h2>
-                        <p class="text-slate-300 leading-relaxed mb-4">Grokは新しい「会話＋アセット」モデルに移行しました。それ以降、多くのアカウントで、お気に入りの一覧に新しく生成したメディアが追加されなくなり、お気に入りだけをダウンロードすると最近の作品が漏れることがあります。「お気に入りをすべてダウンロードしたい」という方の多くが本当に求めているのは、自分が作ったものすべてです。それを読み取るのが <strong class="text-white">📦 すべての生成メディア（会話別）</strong> で、保存したかどうかに関係なくライブラリ全体が対象になります。v2.5.1以降はこれが既定のダウンロード元です。</p>
-                        <p class="text-slate-300 leading-relaxed mb-4">旧バージョンの拡張機能が頼っていたエンドポイントは、保存済みページやメディアライブラリの画面ではもう使われていません。つまり <strong class="text-white">v2.5.0より前のバージョンでは、新しく生成した画像と動画を検出できません</strong>。v2.5.0は新バックエンドへの全面的な対応版で、ライブラリ全体ダウンロードはこの新しいAPIによって実現した機能です。さらに2026年11月12〜13日には、GrokがImagineをGrok本体のアプリに統合し、その影響で2.6.3より前のバージョンではボタンがグレーアウトしました。バージョン2.6.3以降をお使いください。<a href="/ja/grok-download-button-missing.html" class="text-amber-300 underline hover:text-white">グレーアウトしたボタンの直し方はこちら</a>。</p>
+                        <p class="text-slate-300 leading-relaxed mb-4">Grokは新しい「会話＋アセット」モデルに移行しました。独立したお気に入りの一覧は今はなく、作った画像と動画はライブラリに保存されています。「お気に入りをすべてダウンロードしたい」という方の多くが本当に求めているのは、自分が作ったものすべてです。それを読み取るのが <strong class="text-white">📦 すべての生成メディア（会話別）</strong> で、保存したかどうかに関係なくライブラリ全体が対象になります。v2.5.1以降はこれが既定のダウンロード元です。</p>
+                        <p class="text-slate-300 leading-relaxed mb-4"><strong class="text-white">v2.5.0より前のバージョンは、ライブラリではなく、Grokの以前のお気に入り一覧を読み取っていました</strong>。v2.5.0は新バックエンドへの全面的な対応版で、ライブラリ全体ダウンロードはこの新しいAPIによって実現した機能です。さらに2026年11月12〜13日には、GrokがImagineをGrok本体のアプリに統合し、その影響で2.6.3より前のバージョンではボタンがグレーアウトしました。バージョン2.6.3以降をお使いください。<a href="/ja/grok-download-button-missing.html" class="text-amber-300 underline hover:text-white">グレーアウトしたボタンの直し方はこちら</a>。</p>
                         <div class="grid sm:grid-cols-3 gap-3 text-sm">
                             <div class="bg-slate-900/60 border border-slate-800 rounded-lg px-4 py-3">
                                 <div class="text-emerald-400 font-bold mb-1">1. 更新</div>
@@ -481,7 +481,7 @@
                         <p class="text-slate-400 leading-relaxed mb-3">ダウンロード元で、次の3つから1つを選びます。</p>
                         <ul class="list-disc pl-5 space-y-2 text-slate-400 leading-relaxed">
                             <li><strong class="text-slate-200">📦 すべての生成メディア（会話別）</strong>：ライブラリ全体を、会話ごとのフォルダに分けて保存します。既定の選択で、まるごとバックアップしたいときはこれを選びます。無料版では直近7日間が対象で、そのことは選択欄の下にも表示されます。PROでは期間の制限がなくなります。</li>
-                            <li><strong class="text-slate-200">🌟 お気に入り</strong>：Grokで保存した項目だけが対象です。2026年7月以降、この一覧には新しく生成したメディアが入らないことがあり、これを選ぶとポップアップに注意書きが表示されます。</li>
+                            <li><strong class="text-slate-200">🌟 お気に入り</strong>：Grokの以前のお気に入り一覧を読み取ります。これを選ぶと、ポップアップに注意書きが表示されます。</li>
                             <li><strong class="text-slate-200">🏷️ タグ</strong>：Grokのタグ（コレクション）を1つ選んで、その中身をダウンロードします。表示される一覧からタグを選んでください。</li>
                         </ul>
                         <p class="text-slate-400 leading-relaxed mt-3">PROなら、お気に入りとすべての生成メディアのスキャン範囲を日付フィルターで絞り込むこともできます（日付範囲、または直近N時間）。タグには日付フィルターがありません。</p>
@@ -858,7 +858,7 @@
                 </details>
                 <details class="group bg-slate-900 border border-slate-800 rounded-xl overflow-hidden">
                     <summary class="cursor-pointer px-6 py-4 font-semibold text-white flex justify-between items-center gap-4"><span data-faq-q>リスト生成で何も見つからない、または最新の画像が漏れる</span><i data-lucide="chevron-down" class="w-5 h-5 text-slate-500 transition-transform group-open:rotate-180 flex-shrink-0"></i></summary>
-                    <div data-faq-a class="px-6 pb-5 text-slate-400 leading-relaxed border-t border-slate-800 pt-4"><strong class="text-slate-200">ダウンロード元</strong>の選択を確認してください。まだ「お気に入り」になっている場合は、<strong class="text-slate-200">すべての生成メディア（会話別）</strong>に切り替えます。Grokの2026年7月の変更以降、新しく生成したメディアはお気に入りに追加されないため、お気に入りのスキャンが空になるのは異常ではありません。ライブラリ全体のダウンロード元はどなたでも無料で使え（無料版は直近7日間の画像、PROでは動画とライブラリ全体）、v2.5.1以降は既定の選択です。切り替えたら、もう一度「リスト生成」をクリックしてください。背景について詳しくは<a href="/ja/grok-favorites-not-loading.html" class="text-emerald-300 underline hover:text-white">Grok のお気に入りが表示されない？ライブラリをバックアップする方法</a>をご覧ください。</div>
+                    <div data-faq-a class="px-6 pb-5 text-slate-400 leading-relaxed border-t border-slate-800 pt-4"><strong class="text-slate-200">ダウンロード元</strong>の選択を確認してください。まだ「お気に入り」になっている場合は、<strong class="text-slate-200">すべての生成メディア（会話別）</strong>に切り替えます。「お気に入り」が読み取るのはGrokの以前のお気に入り一覧で、ライブラリに作品があっても空のことがあります。ライブラリ全体のダウンロード元はどなたでも無料で使え（無料版は直近7日間の画像、PROでは動画とライブラリ全体）、v2.5.1以降は既定の選択です。切り替えたら、もう一度「リスト生成」をクリックしてください。背景について詳しくは<a href="/ja/grok-favorites-not-loading.html" class="text-emerald-300 underline hover:text-white">Grok のお気に入りが表示されない？ライブラリをバックアップする方法</a>をご覧ください。</div>
                 </details>
                 <details class="group bg-slate-900 border border-slate-800 rounded-xl overflow-hidden">
                     <summary class="cursor-pointer px-6 py-4 font-semibold text-white flex justify-between items-center gap-4"><span data-faq-q>画像だけがダウンロードされ、動画がない</span><i data-lucide="chevron-down" class="w-5 h-5 text-slate-500 transition-transform group-open:rotate-180 flex-shrink-0"></i></summary>
@@ -874,7 +874,7 @@
                 </details>
                 <details class="group bg-slate-900 border border-slate-800 rounded-xl overflow-hidden">
                     <summary class="cursor-pointer px-6 py-4 font-semibold text-white flex justify-between items-center gap-4"><span data-faq-q>HDアップグレードで「すべての動画はアップグレード済み」と表示される</span><i data-lucide="chevron-down" class="w-5 h-5 text-slate-500 transition-transform group-open:rotate-180 flex-shrink-0"></i></summary>
-                    <div data-faq-a class="px-6 pb-5 text-slate-400 leading-relaxed border-t border-slate-800 pt-4">原因はリストが空になる場合と同じです。アップグレードのスキャンは選択中のダウンロード元の一覧を読みますが、お気に入りの一覧は不完全です。アップグレード元を 🌐 ライブラリ全体 に設定し、リストを作り直してから、もう一度アップグレードのスキャンを実行してください。v2.5以降のスキャンは結果が安定し、繰り返し実行しても同じ結果になります。また1080pは独立した画質として扱われるため、720pのファイルが最高画質と誤認されることはありません。HDアップグレードはPRO機能です。</div>
+                    <div data-faq-a class="px-6 pb-5 text-slate-400 leading-relaxed border-t border-slate-800 pt-4">原因はリストが空になる場合と同じです。アップグレードのスキャンは選択中のダウンロード元の一覧を読みますが、「お気に入り」が読むのはGrokの以前の一覧で、不完全なことがあります。アップグレード元を 🌐 ライブラリ全体 に設定し、リストを作り直してから、もう一度アップグレードのスキャンを実行してください。v2.5以降のスキャンは結果が安定し、繰り返し実行しても同じ結果になります。また1080pは独立した画質として扱われるため、720pのファイルが最高画質と誤認されることはありません。HDアップグレードはPRO機能です。</div>
                 </details>
                 <details class="group bg-slate-900 border border-slate-800 rounded-xl overflow-hidden">
                     <summary class="cursor-pointer px-6 py-4 font-semibold text-white flex justify-between items-center gap-4"><span data-faq-q>ファイル名、フォルダ名、metadata.json にプロンプトが入らない</span><i data-lucide="chevron-down" class="w-5 h-5 text-slate-500 transition-transform group-open:rotate-180 flex-shrink-0"></i></summary>
@@ -903,7 +903,7 @@
             <div class="space-y-4">
                 <div class="bg-slate-900 rounded-xl border border-slate-800 p-6">
                     <h3 data-faq-q class="text-lg font-semibold text-white mb-2">Grok Imagineのお気に入りを一括でダウンロードできますか？</h3>
-                    <p data-faq-a class="text-slate-400 leading-relaxed">はい。grok.com/library を開いてGrok Media Downloaderのアイコンをクリックし、ダウンロード元に 🌟 お気に入り を選んで、「1. リスト生成」「2. ダウンロード開始」の順にクリックします。ただし2026年7月以降、多くのアカウントでGrokのお気に入りの一覧に新しいメディアが追加されなくなったため、たいていは 📦 すべての生成メディア（会話別） を選んだほうが漏れなく保存できます。こちらは保存したかどうかに関係なく、ライブラリ全体をダウンロードします。無料版は画像のみで、ライブラリ全体のダウンロード元では直近7日間が対象です。PROでは動画が加わり、期間の制限がなくなります。</p>
+                    <p data-faq-a class="text-slate-400 leading-relaxed">はい。grok.com/library を開いてGrok Media Downloaderのアイコンをクリックし、ダウンロード元に 🌟 お気に入り を選んで、「1. リスト生成」「2. ダウンロード開始」の順にクリックします。ただし、今のGrokには独立したお気に入りの一覧がありません。作ったものを全部保存したいときは 📦 すべての生成メディア（会話別） を選んでください。ライブラリ全体をダウンロードします。無料版は画像のみで、ライブラリ全体のダウンロード元では直近7日間が対象です。PROでは動画が加わり、期間の制限がなくなります。</p>
                 </div>
                 <div class="bg-slate-900 rounded-xl border border-slate-800 p-6">
                     <h3 data-faq-q class="text-lg font-semibold text-white mb-2">ライブラリ全体ダウンロードとは何ですか？</h3>
@@ -927,7 +927,7 @@
                 </div>
                 <div class="bg-slate-900 rounded-xl border border-slate-800 p-6">
                     <h3 data-faq-q class="text-lg font-semibold text-white mb-2">新しく生成したGrokメディアが検出されなくなったのはなぜですか？</h3>
-                    <p data-faq-a class="text-slate-400 leading-relaxed">2026年7月、Grokは新しい「会話＋アセット」のメディアバックエンドに移行しました。以前の拡張機能が頼っていた旧エンドポイントは、保存済みページやメディアライブラリの画面ではもう使われていないため、v2.5.0より前のバージョンでは移行後に作成された画像と動画を認識できません。GrokMediaDownloader v2.5.0は新バックエンドへの全面的な対応版で、新しく生成したメディアを再び検出できるようにしています。更新後は chrome://extensions を開いて拡張機能を再読み込みし、Grokのタブを更新してください。また、ダウンロードリストを一度作り直してください。統合されたタグの結果と、v2.5.6が生成元の会話から取り戻すプロンプトを反映させるためです。プロンプト入りのファイル名と会話フォルダのルールは「リスト生成」の段階で書き込まれるため、旧バージョンで作ったリストにはさかのぼって適用されません。</p>
+                    <p data-faq-a class="text-slate-400 leading-relaxed">2026年7月、Grokは新しい「会話＋アセット」のメディアバックエンドに移行しました。v2.5.0より前のバージョンは、ライブラリではなく、Grokの以前のお気に入り一覧を読み取っていました。GrokMediaDownloader v2.5.0は新バックエンドへの全面的な対応版で、ライブラリを直接読み取ります。更新後は chrome://extensions を開いて拡張機能を再読み込みし、Grokのタブを更新してください。また、ダウンロードリストを一度作り直してください。統合されたタグの結果と、v2.5.6が生成元の会話から取り戻すプロンプトを反映させるためです。プロンプト入りのファイル名と会話フォルダのルールは「リスト生成」の段階で書き込まれるため、旧バージョンで作ったリストにはさかのぼって適用されません。</p>
                 </div>
                 <div class="bg-slate-900 rounded-xl border border-slate-800 p-6">
                     <h3 data-faq-q class="text-lg font-semibold text-white mb-2">ライブラリ全体のダウンロードを日付で絞り込めますか？</h3>
@@ -962,7 +962,7 @@
             <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
                 <a href="/ja/grok-favorites-not-loading.html" class="block bg-slate-900 border border-slate-800 hover:border-emerald-500/50 rounded-xl p-5 transition-all">
                     <h3 class="font-bold text-white mb-1">Grok のお気に入りが表示されない？ライブラリをバックアップする方法</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed">新しい画像や動画がお気に入りに表示されなくなった理由と、それでも作品を保存する方法。</p>
+                    <p class="text-slate-400 text-sm leading-relaxed">画像と動画が今どこにあるのか、そしてライブラリ全体を保存する方法。</p>
                 </a>
                 <a href="/ja/save-grok-imagine-prompts.html" class="block bg-slate-900 border border-slate-800 hover:border-emerald-500/50 rounded-xl p-5 transition-all">
                     <h3 class="font-bold text-white mb-1">Grok Imagineの動画をプロンプト付きで保存する</h3>

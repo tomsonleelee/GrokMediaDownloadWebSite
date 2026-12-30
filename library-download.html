@@ -132,7 +132,7 @@
       "name": "Generate List finds nothing, or misses my newest images",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Check the Download Source selector. If it still says Favorite, switch to All Generated Media (by Conversation). Since Grok's July 2026 change, new generations are no longer added to Favorites, so a Favorite scan can legitimately come back empty. The whole-library source is free for everyone (images from the last 7 days; PRO covers videos and the full library) and has been the default since v2.5.1. Then click Generate List again. More background in Grok favorites not loading?"
+        "text": "Check the Download Source selector. If it still says Favorite, switch to All Generated Media (by Conversation). Favorite reads Grok's older Favorites list, which can be empty even when your Library is full. The whole-library source is free for everyone (images from the last 7 days; PRO covers videos and the full library) and has been the default since v2.5.1. Then click Generate List again. More background in Grok favorites not loading?"
       }
     },
     {
@@ -164,7 +164,7 @@
       "name": "HD Upgrade says every video is already upgraded",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Same cause as an empty list: the upgrade scan reads the list of the selected source, and the Favorite list is incomplete. Set the Upgrade Source to 🌐 Whole Library, regenerate the list, and run the upgrade scan again. Since v2.5 the scan converges: repeated runs return the same result, and 1080p is tracked as its own tier so a 720p file is never mistaken for the top quality. HD Upgrade is a PRO feature."
+        "text": "Same cause as an empty list: the upgrade scan reads the list of the selected source, and Favorite reads Grok's older Favorites list, which can be incomplete. Set the Upgrade Source to 🌐 Whole Library, regenerate the list, and run the upgrade scan again. Since v2.5 the scan converges: repeated runs return the same result, and 1080p is tracked as its own tier so a 720p file is never mistaken for the top quality. HD Upgrade is a PRO feature."
       }
     },
     {
@@ -196,7 +196,7 @@
       "name": "Can I download all my Grok Imagine favorites at once?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Open grok.com/library, click the Grok Media Downloader icon, choose 🌟 Favorite as the Download Source, then click 1. Generate List and 2. Start Download. Because Grok's Favorites list stopped receiving new media on many accounts in July 2026, most people get a more complete result with 📦 All Generated Media (by Conversation), which downloads your whole library whether or not you saved an item. The free version downloads images, and for the whole-library source it covers the last 7 days; PRO adds videos and removes the time limit."
+        "text": "Yes. Open grok.com/library, click the Grok Media Downloader icon, choose 🌟 Favorite as the Download Source, then click 1. Generate List and 2. Start Download. Grok no longer has a separate Favorites list, so to get everything you made, use 📦 All Generated Media (by Conversation), which downloads your whole library. The free version downloads images, and for the whole-library source it covers the last 7 days; PRO adds videos and removes the time limit."
       }
     },
     {
@@ -244,7 +244,7 @@
       "name": "Why did my extension stop finding newly generated Grok media?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "In July 2026 Grok migrated to a new conversation-and-asset media backend. The older endpoints that previous extension versions relied on no longer back the Saved and media library views, so versions before v2.5.0 cannot see images and videos created after that migration. GrokMediaDownloader v2.5.0 is a full adaptation to the new backend and restores detection of newly generated media. After updating, open chrome://extensions, reload the extension, and refresh your Grok tab. You should also regenerate your download list once, so the merged tag results and the prompts v2.5.6 recovers from the generating conversation are picked up; prompt-based filenames and the conversation folder rules are written during the Generate List step and are not applied retroactively to a list built by an older version."
+        "text": "In July 2026 Grok migrated to a new conversation-and-asset media backend. Versions before v2.5.0 did not read your Library; they read Grok's older Favorites list. GrokMediaDownloader v2.5.0 is a full adaptation to the new backend and reads your Library directly. After updating, open chrome://extensions, reload the extension, and refresh your Grok tab. You should also regenerate your download list once, so the merged tag results and the prompts v2.5.6 recovers from the generating conversation are picked up; prompt-based filenames and the conversation folder rules are written during the Generate List step and are not applied retroactively to a list built by an older version."
       }
     },
     {
@@ -415,8 +415,8 @@
                     </div>
                     <div>
                         <h2 class="text-xl md:text-2xl font-bold text-white mb-3">Before you start: Grok changed its media backend in July 2026</h2>
-                        <p class="text-slate-300 leading-relaxed mb-4">Grok migrated to a new conversation-and-asset model. Since then the Favorites list no longer receives newly generated media on many accounts, so a favorites-only download can miss your recent work. Most people who want to download "all their favorites" really want everything they made. That is what the <strong class="text-white">📦 All Generated Media (by Conversation)</strong> source reads: your whole library, saved or not. It has been the default source since v2.5.1.</p>
-                        <p class="text-slate-300 leading-relaxed mb-4">The endpoints that older extension versions depended on no longer back the Saved and media library views, which means <strong class="text-white">versions before v2.5.0 cannot detect newly generated images and videos</strong>. Version 2.5.0 is a complete adaptation to the new backend, and Whole Library Download is what that new API made possible. On 12 and 13 November 2026 Grok also folded Imagine into the main Grok app, and versions before 2.6.3 greyed out their buttons as a result. Use version 2.6.3 or newer; <a href="/grok-download-button-missing.html" class="text-amber-300 underline hover:text-white">here is how to fix the greyed-out buttons</a>.</p>
+                        <p class="text-slate-300 leading-relaxed mb-4">Grok migrated to a new conversation-and-asset model. There is no longer a separate Favorites list: the images and videos you make are in your Library. Most people who want to download "all their favorites" really want everything they made. That is what the <strong class="text-white">📦 All Generated Media (by Conversation)</strong> source reads: your whole library, saved or not. It has been the default source since v2.5.1.</p>
+                        <p class="text-slate-300 leading-relaxed mb-4"><strong class="text-white">Versions before v2.5.0 did not read your Library; they read Grok's older Favorites list</strong>. Version 2.5.0 is a complete adaptation to the new backend, and Whole Library Download is what that new API made possible. On 12 and 13 November 2026 Grok also folded Imagine into the main Grok app, and versions before 2.6.3 greyed out their buttons as a result. Use version 2.6.3 or newer; <a href="/grok-download-button-missing.html" class="text-amber-300 underline hover:text-white">here is how to fix the greyed-out buttons</a>.</p>
                         <div class="grid sm:grid-cols-3 gap-3 text-sm">
                             <div class="bg-slate-900/60 border border-slate-800 rounded-lg px-4 py-3">
                                 <div class="text-emerald-400 font-bold mb-1">1. Update</div>
@@ -481,7 +481,7 @@
                         <p class="text-slate-400 leading-relaxed mb-3">Pick one of the three sources in the Download Source selector:</p>
                         <ul class="list-disc pl-5 space-y-2 text-slate-400 leading-relaxed">
                             <li><strong class="text-slate-200">📦 All Generated Media (by Conversation)</strong> is your whole library, one folder per conversation. It is the default and the right choice for a full backup. In the free version it covers the last 7 days, and the popup says so under the selector. PRO removes the limit.</li>
-                            <li><strong class="text-slate-200">🌟 Favorite</strong> is only what you saved in Grok. Since July 2026 this list can miss newly generated media, and the popup shows a warning when you pick it.</li>
+                            <li><strong class="text-slate-200">🌟 Favorite</strong> reads Grok's older Favorites list. The popup shows a note when you pick it.</li>
                             <li><strong class="text-slate-200">🏷️ Tag</strong> is one Grok tag, also called a collection. Pick the tag from the list that appears.</li>
                         </ul>
                         <p class="text-slate-400 leading-relaxed mt-3">With PRO you can also narrow the Favorite or All Generated Media scan with the Date Filter, either a date range or the last N hours. The Tag source has no date filter.</p>
@@ -858,7 +858,7 @@
                 </details>
                 <details class="group bg-slate-900 border border-slate-800 rounded-xl overflow-hidden">
                     <summary class="cursor-pointer px-6 py-4 font-semibold text-white flex justify-between items-center gap-4"><span data-faq-q>Generate List finds nothing, or misses my newest images</span><i data-lucide="chevron-down" class="w-5 h-5 text-slate-500 transition-transform group-open:rotate-180 flex-shrink-0"></i></summary>
-                    <div data-faq-a class="px-6 pb-5 text-slate-400 leading-relaxed border-t border-slate-800 pt-4">Check the <strong class="text-slate-200">Download Source</strong> selector. If it still says Favorite, switch to <strong class="text-slate-200">All Generated Media (by Conversation)</strong>. Since Grok's July 2026 change, new generations are no longer added to Favorites, so a Favorite scan can legitimately come back empty. The whole-library source is free for everyone (images from the last 7 days; PRO covers videos and the full library) and has been the default since v2.5.1. Then click Generate List again. More background in <a href="/grok-favorites-not-loading.html" class="text-emerald-300 underline hover:text-white">Grok favorites not loading? Back up your library</a>.</div>
+                    <div data-faq-a class="px-6 pb-5 text-slate-400 leading-relaxed border-t border-slate-800 pt-4">Check the <strong class="text-slate-200">Download Source</strong> selector. If it still says Favorite, switch to <strong class="text-slate-200">All Generated Media (by Conversation)</strong>. Favorite reads Grok's older Favorites list, which can be empty even when your Library is full. The whole-library source is free for everyone (images from the last 7 days; PRO covers videos and the full library) and has been the default since v2.5.1. Then click Generate List again. More background in <a href="/grok-favorites-not-loading.html" class="text-emerald-300 underline hover:text-white">Grok favorites not loading? Back up your library</a>.</div>
                 </details>
                 <details class="group bg-slate-900 border border-slate-800 rounded-xl overflow-hidden">
                     <summary class="cursor-pointer px-6 py-4 font-semibold text-white flex justify-between items-center gap-4"><span data-faq-q>Only images were downloaded, no videos</span><i data-lucide="chevron-down" class="w-5 h-5 text-slate-500 transition-transform group-open:rotate-180 flex-shrink-0"></i></summary>
@@ -874,7 +874,7 @@
                 </details>
                 <details class="group bg-slate-900 border border-slate-800 rounded-xl overflow-hidden">
                     <summary class="cursor-pointer px-6 py-4 font-semibold text-white flex justify-between items-center gap-4"><span data-faq-q>HD Upgrade says every video is already upgraded</span><i data-lucide="chevron-down" class="w-5 h-5 text-slate-500 transition-transform group-open:rotate-180 flex-shrink-0"></i></summary>
-                    <div data-faq-a class="px-6 pb-5 text-slate-400 leading-relaxed border-t border-slate-800 pt-4">Same cause as an empty list: the upgrade scan reads the list of the selected source, and the Favorite list is incomplete. Set the Upgrade Source to 🌐 Whole Library, regenerate the list, and run the upgrade scan again. Since v2.5 the scan converges: repeated runs return the same result, and 1080p is tracked as its own tier so a 720p file is never mistaken for the top quality. HD Upgrade is a PRO feature.</div>
+                    <div data-faq-a class="px-6 pb-5 text-slate-400 leading-relaxed border-t border-slate-800 pt-4">Same cause as an empty list: the upgrade scan reads the list of the selected source, and Favorite reads Grok's older Favorites list, which can be incomplete. Set the Upgrade Source to 🌐 Whole Library, regenerate the list, and run the upgrade scan again. Since v2.5 the scan converges: repeated runs return the same result, and 1080p is tracked as its own tier so a 720p file is never mistaken for the top quality. HD Upgrade is a PRO feature.</div>
                 </details>
                 <details class="group bg-slate-900 border border-slate-800 rounded-xl overflow-hidden">
                     <summary class="cursor-pointer px-6 py-4 font-semibold text-white flex justify-between items-center gap-4"><span data-faq-q>Filenames, folder names or metadata.json have no prompt in them</span><i data-lucide="chevron-down" class="w-5 h-5 text-slate-500 transition-transform group-open:rotate-180 flex-shrink-0"></i></summary>
@@ -903,7 +903,7 @@
             <div class="space-y-4">
                 <div class="bg-slate-900 rounded-xl border border-slate-800 p-6">
                     <h3 data-faq-q class="text-lg font-semibold text-white mb-2">Can I download all my Grok Imagine favorites at once?</h3>
-                    <p data-faq-a class="text-slate-400 leading-relaxed">Yes. Open grok.com/library, click the Grok Media Downloader icon, choose 🌟 Favorite as the Download Source, then click 1. Generate List and 2. Start Download. Because Grok's Favorites list stopped receiving new media on many accounts in July 2026, most people get a more complete result with 📦 All Generated Media (by Conversation), which downloads your whole library whether or not you saved an item. The free version downloads images, and for the whole-library source it covers the last 7 days; PRO adds videos and removes the time limit.</p>
+                    <p data-faq-a class="text-slate-400 leading-relaxed">Yes. Open grok.com/library, click the Grok Media Downloader icon, choose 🌟 Favorite as the Download Source, then click 1. Generate List and 2. Start Download. Grok no longer has a separate Favorites list, so to get everything you made, use 📦 All Generated Media (by Conversation), which downloads your whole library. The free version downloads images, and for the whole-library source it covers the last 7 days; PRO adds videos and removes the time limit.</p>
                 </div>
                 <div class="bg-slate-900 rounded-xl border border-slate-800 p-6">
                     <h3 data-faq-q class="text-lg font-semibold text-white mb-2">What is Whole Library Download?</h3>
@@ -927,7 +927,7 @@
                 </div>
                 <div class="bg-slate-900 rounded-xl border border-slate-800 p-6">
                     <h3 data-faq-q class="text-lg font-semibold text-white mb-2">Why did my extension stop finding newly generated Grok media?</h3>
-                    <p data-faq-a class="text-slate-400 leading-relaxed">In July 2026 Grok migrated to a new conversation-and-asset media backend. The older endpoints that previous extension versions relied on no longer back the Saved and media library views, so versions before v2.5.0 cannot see images and videos created after that migration. GrokMediaDownloader v2.5.0 is a full adaptation to the new backend and restores detection of newly generated media. After updating, open chrome://extensions, reload the extension, and refresh your Grok tab. You should also regenerate your download list once, so the merged tag results and the prompts v2.5.6 recovers from the generating conversation are picked up; prompt-based filenames and the conversation folder rules are written during the Generate List step and are not applied retroactively to a list built by an older version.</p>
+                    <p data-faq-a class="text-slate-400 leading-relaxed">In July 2026 Grok migrated to a new conversation-and-asset media backend. Versions before v2.5.0 did not read your Library; they read Grok's older Favorites list. GrokMediaDownloader v2.5.0 is a full adaptation to the new backend and reads your Library directly. After updating, open chrome://extensions, reload the extension, and refresh your Grok tab. You should also regenerate your download list once, so the merged tag results and the prompts v2.5.6 recovers from the generating conversation are picked up; prompt-based filenames and the conversation folder rules are written during the Generate List step and are not applied retroactively to a list built by an older version.</p>
                 </div>
                 <div class="bg-slate-900 rounded-xl border border-slate-800 p-6">
                     <h3 data-faq-q class="text-lg font-semibold text-white mb-2">Can I filter a whole-library download by date?</h3>
@@ -962,7 +962,7 @@
             <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
                 <a href="/grok-favorites-not-loading.html" class="block bg-slate-900 border border-slate-800 hover:border-emerald-500/50 rounded-xl p-5 transition-all">
                     <h3 class="font-bold text-white mb-1">Grok favorites not loading? Back up your library</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed">Why new images and videos stopped showing up in Favorites, and how to save your work anyway.</p>
+                    <p class="text-slate-400 text-sm leading-relaxed">Where your images and videos are now, and how to save your whole library.</p>
                 </a>
                 <a href="/save-grok-imagine-prompts.html" class="block bg-slate-900 border border-slate-800 hover:border-emerald-500/50 rounded-xl p-5 transition-all">
                     <h3 class="font-bold text-white mb-1">Save Grok Imagine videos with their prompts</h3>

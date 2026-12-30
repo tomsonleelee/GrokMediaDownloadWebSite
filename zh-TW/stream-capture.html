@@ -20,7 +20,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>串流擷取 | 即時 Grok 圖片自動捕捉 - GrokMediaDownloader PRO</title>
-    <meta name="description" content="串流擷取會監看 grok.com 分頁，收集 Grok 在該分頁生成的圖片，並一鍵全部下載。GrokMediaDownloader PRO 功能。">
+    <meta name="description" content="串流擷取會監看 grok.com 分頁，在你捲動頁面時收集 Grok 生成的圖片，並一鍵全部下載。GrokMediaDownloader PRO 功能。">
     <meta name="keywords" content="串流擷取, grok 圖片捕捉, 即時圖片下載, DOM observer, 批次圖片下載, grok AI 圖片, 自動擷取, Chrome 擴充功能">
     <meta name="robots" content="index, follow">
     <meta name="author" content="Kario Studio">
@@ -92,7 +92,7 @@
           "name": "Stream Capture 會擷取什麼？在哪裡使用？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "它會監看你開啟功能的 grok.com 分頁，收集你在 Imagine 創作時 Grok 串流到頁面上的生成圖片。縮圖、圖示等小圖（約 120 KB 以下）會被忽略，而且只擷取圖片，不擷取影片。"
+            "text": "它會監看你開啟功能的 grok.com 分頁，收集你在 Imagine 創作或捲動頁面時出現的生成圖片。縮圖、圖示等小圖（約 120 KB 以下）會被忽略，而且只擷取圖片，不擷取影片。"
           }
         },
         {
@@ -132,7 +132,7 @@
           "name": "同一張圖片會被擷取兩次嗎？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "不會。每張新圖片都會與這次已擷取的圖片比對，再次出現的圖片不會重複加入。"
+            "text": "不會。每張新圖片都會與這次已擷取的圖片比對，往回捲動時再次出現的圖片不會重複加入。"
           }
         },
         {
@@ -244,7 +244,7 @@
         <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-8">
                 <h2 class="text-2xl md:text-3xl font-bold mb-3" data-i18n="stream_video_title">觀看串流擷取實際操作</h2>
-                <p class="text-slate-400" data-i18n="stream_video_desc">啟用 → 在 Imagine 創作 → 自動擷取圖片 → 下載已擷取圖片</p>
+                <p class="text-slate-400" data-i18n="stream_video_desc">啟用 → 瀏覽與捲動 → 自動擷取圖片 → 下載已擷取圖片</p>
             </div>
 
             <!-- Video Container -->
@@ -321,7 +321,7 @@
                         <i data-lucide="layers" class="text-blue-400 w-7 h-7"></i>
                     </div>
                     <h3 class="text-xl font-bold mb-2 text-white" data-i18n="stream_feat_2_title">自動擷取清單</h3>
-                    <p class="text-slate-400 text-sm" data-i18n="stream_feat_2_desc">約 120 KB 以上的生成圖片會加入擷取清單，縮圖與圖示會略過。彈出視窗會顯示張數，每次最多 1,000 張。</p>
+                    <p class="text-slate-400 text-sm" data-i18n="stream_feat_2_desc">只要繼續捲動，約 120 KB 以上的生成圖片就會加入擷取清單，縮圖與圖示會略過。彈出視窗會顯示張數，每次最多 1,000 張。</p>
                 </div>
 
                 <!-- Feature 3 -->
@@ -373,8 +373,8 @@
                         <div class="w-12 h-12 bg-blue-500/10 rounded-lg flex items-center justify-center mb-4">
                             <i data-lucide="scroll" class="text-blue-400 w-6 h-6"></i>
                         </div>
-                        <h3 class="text-lg font-bold mb-2 text-white" data-i18n="stream_step_2_title">在 Imagine 創作</h3>
-                        <p class="text-slate-400 text-sm" data-i18n="stream_step_2_desc">照常在 Grok Imagine 生成圖片。Grok 放進頁面的新圖片會自動被擷取。</p>
+                        <h3 class="text-lg font-bold mb-2 text-white" data-i18n="stream_step_2_title">瀏覽與捲動</h3>
+                        <p class="text-slate-400 text-sm" data-i18n="stream_step_2_desc">照常在 Grok Imagine 創作，或捲動頁面瀏覽。頁面上出現的新圖片會自動被擷取。</p>
                     </div>
                 </div>
 
@@ -609,7 +609,7 @@
             <div class="space-y-4">
                 <div class="bg-slate-900 rounded-xl border border-slate-800 p-6">
                     <h3 class="text-lg font-semibold text-white mb-2">Stream Capture 會擷取什麼？在哪裡使用？</h3>
-                    <p class="text-slate-400">它會監看你開啟功能的 grok.com 分頁，收集你在 Imagine 創作時 Grok 串流到頁面上的生成圖片。縮圖、圖示等小圖（約 120 KB 以下）會被忽略，而且只擷取圖片，不擷取影片。</p>
+                    <p class="text-slate-400">它會監看你開啟功能的 grok.com 分頁，收集你在 Imagine 創作或捲動頁面時出現的生成圖片。縮圖、圖示等小圖（約 120 KB 以下）會被忽略，而且只擷取圖片，不擷取影片。</p>
                 </div>
                 <div class="bg-slate-900 rounded-xl border border-slate-800 p-6">
                     <h3 class="text-lg font-semibold text-white mb-2">最多可以擷取幾張？</h3>
@@ -629,7 +629,7 @@
                 </div>
                 <div class="bg-slate-900 rounded-xl border border-slate-800 p-6">
                     <h3 class="text-lg font-semibold text-white mb-2">同一張圖片會被擷取兩次嗎？</h3>
-                    <p class="text-slate-400">不會。每張新圖片都會與這次已擷取的圖片比對，再次出現的圖片不會重複加入。</p>
+                    <p class="text-slate-400">不會。每張新圖片都會與這次已擷取的圖片比對，往回捲動時再次出現的圖片不會重複加入。</p>
                 </div>
                 <div class="bg-slate-900 rounded-xl border border-slate-800 p-6">
                     <h3 class="text-lg font-semibold text-white mb-2">Stream Capture 是免費功能嗎？</h3>

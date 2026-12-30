@@ -499,7 +499,7 @@
         <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-10">
                 <h2 class="text-3xl md:text-4xl font-bold text-white mb-3">직접 저장하거나 일반 다운로더를 쓰면 안 될까요?</h2>
-                <p class="text-slate-400 max-w-3xl mx-auto">일반적인 "이미지 다운로더" 확장 프로그램은 화면에 보이는 것만 가져옵니다. Grok은 라이브러리 대부분을 화면 밖, 자체 미디어 API 뒤에 보관하며, 2026년 7월부터는 많은 계정에서 즐겨찾기 목록에 새 작품이 추가되지 않습니다. GrokMediaDownloader는 이 API와 직접 통신합니다.</p>
+                <p class="text-slate-400 max-w-3xl mx-auto">일반적인 "이미지 다운로더" 확장 프로그램은 화면에 보이는 것만 가져옵니다. Grok은 라이브러리 대부분을 화면 밖, 자체 미디어 API 뒤에 보관합니다. GrokMediaDownloader는 이 API와 직접 통신합니다.</p>
             </div>
             <div class="overflow-x-auto rounded-2xl border border-slate-800">
                 <table class="w-full min-w-[640px] text-sm text-left">
@@ -512,7 +512,7 @@
                         </tr>
                     </thead>
                     <tbody class="divide-y divide-slate-800 text-slate-300">
-                        <tr><td class="py-4 px-4 md:px-6">Grok 페이지에 더 이상 표시되지 않는 미디어까지 찾기 (2026년 7월 이후 백엔드)</td><td class="py-4 px-4 md:px-6 text-center text-slate-500">—</td><td class="py-4 px-4 md:px-6 text-center text-slate-500">—</td><td class="py-4 px-4 md:px-6 text-center text-green-400">✓ 전체 라이브러리 스캔</td></tr>
+                        <tr><td class="py-4 px-4 md:px-6">화면에 보이는 것만이 아니라 Grok 라이브러리를 직접 스캔</td><td class="py-4 px-4 md:px-6 text-center text-slate-500">—</td><td class="py-4 px-4 md:px-6 text-center text-slate-500">—</td><td class="py-4 px-4 md:px-6 text-center text-green-400">✓ 전체 라이브러리 스캔</td></tr>
                         <tr><td class="py-4 px-4 md:px-6">수천 개 항목을 메모리 부족 없이 한 번에 다운로드</td><td class="py-4 px-4 md:px-6 text-center text-slate-500">—</td><td class="py-4 px-4 md:px-6 text-center text-slate-500">화면에 로드된 항목만</td><td class="py-4 px-4 md:px-6 text-center text-green-400">✓</td></tr>
                         <tr><td class="py-4 px-4 md:px-6">대화 또는 태그별 폴더, 날짜·프롬프트·ID·화질 기반 파일명</td><td class="py-4 px-4 md:px-6 text-center text-slate-500">파일마다 직접 이름 변경</td><td class="py-4 px-4 md:px-6 text-center text-slate-500">무작위 파일명</td><td class="py-4 px-4 md:px-6 text-center text-green-400">✓ 템플릿</td></tr>
                         <tr><td class="py-4 px-4 md:px-6">이미 다운로드한 항목은 건너뛰고, 새로고침 후에도 이어서 진행</td><td class="py-4 px-4 md:px-6 text-center text-slate-500">—</td><td class="py-4 px-4 md:px-6 text-center text-slate-500">—</td><td class="py-4 px-4 md:px-6 text-center text-green-400">✓ 소스별 기록</td></tr>
@@ -535,7 +535,7 @@
                     </div>
                     <div>
                         <h2 class="text-lg md:text-xl font-bold text-white mb-2" data-i18n="legacy_notice_title">새로 생성한 미디어가 보이지 않나요?</h2>
-                        <p class="text-slate-300 text-sm leading-relaxed mb-3" data-i18n="legacy_notice_body">Grok의 2026년 7월 백엔드 변경 이후 새로 생성된 이미지와 동영상은 더 이상 즐겨찾기에 추가되지 않습니다. 그래서 "즐겨찾기" 소스를 검색하면 비어 보이거나, HD 업그레이드가 "모두 업그레이드됨"이라고 보고할 수 있습니다. 다운로드 소스를 <strong class="text-white">📦 모든 생성 미디어(대화별)</strong>로 바꾸세요. 이 소스는 Grok 미디어 라이브러리를 직접 읽습니다. v2.5.1부터 기본값이며, 최근 7일분은 모두에게 무료입니다(PRO는 전체 라이브러리).</p>
+                        <p class="text-slate-300 text-sm leading-relaxed mb-3" data-i18n="legacy_notice_body">지금 Grok에는 따로 된 즐겨찾기 목록이 없고, 만든 이미지와 동영상은 라이브러리에 저장됩니다. 다운로드 소스를 <strong class="text-white">📦 모든 생성 미디어(대화별)</strong>로 바꾸세요. 이 소스는 그 라이브러리를 직접 읽습니다. v2.5.1부터 기본값이며, 최근 7일분은 모두에게 무료입니다(PRO는 전체 라이브러리).</p>
                         <a href="/ko/library-download.html" class="inline-flex items-center gap-1 text-sm font-semibold text-emerald-300 hover:text-emerald-200 transition-colors">
                             <span data-i18n="legacy_notice_cta">전체 라이브러리 다운로드 알아보기</span>
                             <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>

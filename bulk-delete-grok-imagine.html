@@ -122,7 +122,7 @@
       "name": "Why did 'Remove Old' find nothing in my library?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Versions before 2.6.0 used the legacy Favorites endpoint, which stopped receiving new generations in July 2026. Update to v2.6.3 or newer and use Delete Old under Bulk Delete."
+        "text": "Versions before 2.6.0 read Grok's older Favorites list, not your Library. Update to v2.6.3 or newer and use Delete Old under Bulk Delete."
       }
     },
     {
@@ -283,7 +283,7 @@
         </section>
         <section id="what-gets-deleted" class="mt-16 scroll-mt-24">
             <h2 class="text-2xl md:text-3xl font-bold text-white mb-5">What Delete Old removes—and what it does not support</h2>
-            <ul class="list-disc pl-5 space-y-2 text-slate-300 leading-relaxed mb-4"><li><strong class="text-white font-semibold">Grok-generated media only:</strong> Delete Old deletes Grok-generated items (including their posts) created inside your chosen date range. It <strong class="text-white font-semibold">does not touch</strong> files you uploaded yourself.</li><li><strong class="text-white font-semibold">Previously named “Remove Old”:</strong> in versions before v2.6.0, “Remove Old” only scanned Grok’s legacy Favorites list and often found nothing after Grok’s July 2026 backend change. Update to v2.6.3+ if it finds 0 items.</li><li><strong class="text-white font-semibold">Individual items:</strong> the old “Batch Select &amp; Delete” tool was removed in v2.6.0. Delete single items directly inside Grok’s own interface (note: the extension tooltip references Grok’s Saved page Select → Delete, though Grok’s layout varies across accounts).</li><li><strong class="text-white font-semibold">Not supported:</strong> deleting by tag and automatically deleting items right after download are not supported—bulk deletion works by date range only.</li></ul>
+            <ul class="list-disc pl-5 space-y-2 text-slate-300 leading-relaxed mb-4"><li><strong class="text-white font-semibold">Grok-generated media only:</strong> Delete Old deletes Grok-generated items (including their posts) created inside your chosen date range. It <strong class="text-white font-semibold">does not touch</strong> files you uploaded yourself.</li><li><strong class="text-white font-semibold">Previously named “Remove Old”:</strong> in versions before v2.6.0, “Remove Old” only scanned Grok’s older Favorites list, not your Library, so it could find nothing. Update to v2.6.3+ if it finds 0 items.</li><li><strong class="text-white font-semibold">Individual items:</strong> the old “Batch Select &amp; Delete” tool was removed in v2.6.0. Delete single items directly inside Grok’s own interface (note: the extension tooltip references Grok’s Saved page Select → Delete, though Grok’s layout varies across accounts).</li><li><strong class="text-white font-semibold">Not supported:</strong> deleting by tag and automatically deleting items right after download are not supported—bulk deletion works by date range only.</li></ul>
         </section>
 
         <section id="faq" class="mt-16 scroll-mt-24">
@@ -291,7 +291,7 @@
             <div class="space-y-4">
                 <div class="bg-slate-900 rounded-xl border border-slate-800 p-6">
                     <h3 class="text-lg font-semibold text-white mb-2">Why did &#x27;Remove Old&#x27; find nothing in my library?</h3>
-                    <p class="text-slate-400 leading-relaxed">Versions before 2.6.0 used the legacy Favorites endpoint, which stopped receiving new generations in July 2026. Update to v2.6.3 or newer and use <strong class="text-white font-semibold">🗑️ Delete Old</strong> under <strong class="text-white font-semibold">⚠️ Bulk Delete</strong>.</p>
+                    <p class="text-slate-400 leading-relaxed">Versions before 2.6.0 read Grok's older Favorites list, not your Library. Update to v2.6.3 or newer and use <strong class="text-white font-semibold">🗑️ Delete Old</strong> under <strong class="text-white font-semibold">⚠️ Bulk Delete</strong>.</p>
                 </div>
                 <div class="bg-slate-900 rounded-xl border border-slate-800 p-6">
                     <h3 class="text-lg font-semibold text-white mb-2">Can I undo Delete Old?</h3>

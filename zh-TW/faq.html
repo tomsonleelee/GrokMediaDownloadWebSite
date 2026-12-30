@@ -92,7 +92,7 @@
       "name": "如何一次下載所有 Grok Imagine 收藏？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "開啟 grok.com/library，點 Grok Media Downloader 圖示並選擇下載來源：只要收藏的項目就選「🌟 收藏」，要整個媒體庫就選「📦 所有生成媒體（依對話）」。接著按「1. 生成下載列表」與「2. 開始下載」。自 Grok 2026 年 7 月的變更後，收藏清單可能缺少新生成的媒體，所以整庫來源通常能抓得更完整。免費版下載圖片，整庫來源涵蓋最近 7 天；PRO 加上影片與完整媒體庫。逐步教學：如何一次下載所有 Grok Imagine 收藏。"
+        "text": "開啟 grok.com/library，點 Grok Media Downloader 圖示並選擇下載來源：只要 Grok 以前的收藏清單就選「🌟 收藏」，要整個媒體庫就選「📦 所有生成媒體（依對話）」。接著按「1. 生成下載列表」與「2. 開始下載」。您做好的圖片和影片現在都放在 Grok 的媒體庫，想全部存下來，請用整庫來源。免費版下載圖片，整庫來源涵蓋最近 7 天；PRO 加上影片與完整媒體庫。逐步教學：如何一次下載所有 Grok Imagine 收藏。"
       }
     },
     {
@@ -100,7 +100,7 @@
       "name": "Grok 收藏載入不出來或缺少新作品，該怎麼備份媒體庫？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Grok 在 2026 年 7 月更換媒體後端之後，許多帳號的收藏清單不會再收到新生成的媒體，所以新作品可能不在那裡。要備份全部作品，請把下載來源選為「📦 所有生成媒體（依對話）」：它讀取的是整個媒體庫，而不是收藏清單。接著執行「1. 生成下載列表」與「2. 開始下載」。教學：Grok 收藏不顯示？備份您的媒體庫。"
+        "text": "Grok 現在沒有另外的收藏清單，您做好的圖片和影片都在媒體庫（Library），請先到那裡找。要備份全部作品，請把下載來源選為「📦 所有生成媒體（依對話）」：它讀取的是整個媒體庫，而不是收藏清單。接著執行「1. 生成下載列表」與「2. 開始下載」。教學：Grok 收藏不顯示？備份您的媒體庫。"
       }
     },
     {
@@ -140,7 +140,7 @@
       "name": "為什麼擴充功能抓不到新產生的 Grok 媒體？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "2026 年 7 月起，Grok 改用全新的「對話 + 資產」媒體後端。舊版擴充功能所依賴的端點已不再支撐 Saved 與媒體庫畫面，因此 v2.5.0 之前的任何版本都看不到該次遷移之後產生的圖片與影片。GrokMediaDownloader v2.5.0 是針對新後端的完整適配，恢復了對新生成媒體的偵測能力。修正方式：從 Chrome 線上應用程式商店安裝最新版本，開啟 chrome://extensions 重新載入擴充功能，再重新整理 Grok 分頁。最後請重新產生一次下載清單：提示詞檔名與新的對話資料夾規則是在「生成下載列表」階段寫入的，不會回溯套用到舊版本建立的清單上。也正是這次後端遷移，才讓全新的整庫下載來源得以實現。"
+        "text": "2026 年 7 月起，Grok 改用全新的「對話 + 資產」媒體後端。v2.5.0 之前的版本不讀媒體庫，讀的是 Grok 以前的收藏清單。GrokMediaDownloader v2.5.0 是針對新後端的完整適配，會直接讀取媒體庫。修正方式：從 Chrome 線上應用程式商店安裝最新版本，開啟 chrome://extensions 重新載入擴充功能，再重新整理 Grok 分頁。最後請重新產生一次下載清單：提示詞檔名與新的對話資料夾規則是在「生成下載列表」階段寫入的，不會回溯套用到舊版本建立的清單上。也正是這次後端遷移，才讓全新的整庫下載來源得以實現。"
       }
     },
     {
@@ -172,7 +172,7 @@
       "name": "生成下載列表找不到東西，或 HD 升級說全部都已升級 —— 是哪裡有問題？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "您的下載來源很可能仍設定為「收藏」。Grok 在 2026 年 7 月的後端變更之後，新生成的媒體不會再自動加入收藏：以實際帳號實測，媒體庫最新的 30 個項目中有 11 個完全不在完整的收藏清單裡，而 Grok 官方的 Saved 頁面也已完全停止呼叫那支端點。因此掃描「收藏」來源可能真的回傳空的、或漏掉您最新的作品；而 HD 升級掃描讀的是同一份殘缺清單，於是回報「所有影片都已升級」。自 v2.5.1 起，下載與升級的預設來源都已改為整庫，且來源選擇器對所有人免費開放。請將下載來源改為「📦 所有生成媒體（依對話）」、升級來源改為「🌐 整庫」，然後重新掃描。您的媒體並沒有不見 —— 只是舊來源看不到它們。"
+        "text": "您的下載來源很可能仍設定為「收藏」。這個來源讀的是 Grok 以前的收藏清單，可能是空的或不完整。Grok 現在沒有另外的收藏清單，您做好的圖片與影片都在媒體庫裡。升級來源選「收藏」時，HD 升級掃描讀的也是同一份舊清單，所以可能回報「所有影片都已升級」。自 v2.5.1 起，下載與升級的預設來源都已改為整庫，且來源選擇器對所有人免費開放。請將下載來源改為「📦 所有生成媒體（依對話）」、升級來源改為「🌐 整庫」，然後重新掃描。這樣就會掃描整個媒體庫。"
       }
     },
     {
@@ -399,7 +399,7 @@
                 </a>
                 <a href="/zh-TW/grok-favorites-not-loading.html" class="block bg-slate-900 border border-slate-800 hover:border-pink-500/50 rounded-xl p-5 transition-all">
                     <h3 class="font-bold text-white mb-1">Grok 收藏不顯示？備份您的媒體庫</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed">為什麼新作品不再出現在收藏清單，以及如何照樣全部存下來。</p>
+                    <p class="text-slate-400 text-sm leading-relaxed">圖片和影片現在放在哪裡，以及如何全部存一份。</p>
                 </a>
                 <a href="/zh-TW/save-grok-imagine-prompts.html" class="block bg-slate-900 border border-slate-800 hover:border-pink-500/50 rounded-xl p-5 transition-all">
                     <h3 class="font-bold text-white mb-1">下載 Grok Imagine 影片並保留提示詞</h3>
@@ -455,14 +455,14 @@
                             <span class="font-medium text-slate-200">如何一次下載所有 Grok Imagine 收藏？</span>
                             <i data-lucide="chevron-down" class="faq-chevron w-5 h-5 text-slate-500 transition-transform duration-300"></i>
                         </summary>
-                        <div class="faq-content px-6 pb-4 text-slate-400 border-t border-slate-800 pt-4">開啟 grok.com/library，點 Grok Media Downloader 圖示並選擇下載來源：只要收藏的項目就選「🌟 收藏」，要整個媒體庫就選「📦 所有生成媒體（依對話）」。接著按「1. 生成下載列表」與「2. 開始下載」。自 Grok 2026 年 7 月的變更後，收藏清單可能缺少新生成的媒體，所以整庫來源通常能抓得更完整。免費版下載圖片，整庫來源涵蓋最近 7 天；PRO 加上影片與完整媒體庫。逐步教學：<a href="/zh-TW/library-download.html" class="text-pink-400 hover:text-pink-300 underline">如何一次下載所有 Grok Imagine 收藏</a>。</div>
+                        <div class="faq-content px-6 pb-4 text-slate-400 border-t border-slate-800 pt-4">開啟 grok.com/library，點 Grok Media Downloader 圖示並選擇下載來源：只要 Grok 以前的收藏清單就選「🌟 收藏」，要整個媒體庫就選「📦 所有生成媒體（依對話）」。接著按「1. 生成下載列表」與「2. 開始下載」。您做好的圖片和影片現在都放在 Grok 的媒體庫，想全部存下來，請用整庫來源。免費版下載圖片，整庫來源涵蓋最近 7 天；PRO 加上影片與完整媒體庫。逐步教學：<a href="/zh-TW/library-download.html" class="text-pink-400 hover:text-pink-300 underline">如何一次下載所有 Grok Imagine 收藏</a>。</div>
                     </details>
                     <details class="bg-slate-900 border border-pink-500/30 rounded-xl overflow-hidden" id="favorites-not-loading">
                         <summary class="faq-btn w-full px-6 py-4 text-left flex justify-between items-center cursor-pointer focus:outline-none">
                             <span class="font-medium text-slate-200">Grok 收藏載入不出來或缺少新作品，該怎麼備份媒體庫？</span>
                             <i data-lucide="chevron-down" class="faq-chevron w-5 h-5 text-slate-500 transition-transform duration-300"></i>
                         </summary>
-                        <div class="faq-content px-6 pb-4 text-slate-400 border-t border-slate-800 pt-4">Grok 在 2026 年 7 月更換媒體後端之後，許多帳號的收藏清單不會再收到新生成的媒體，所以新作品可能不在那裡。要備份全部作品，請把下載來源選為「📦 所有生成媒體（依對話）」：它讀取的是整個媒體庫，而不是收藏清單。接著執行「1. 生成下載列表」與「2. 開始下載」。教學：<a href="/zh-TW/grok-favorites-not-loading.html" class="text-pink-400 hover:text-pink-300 underline">Grok 收藏不顯示？備份您的媒體庫</a>。</div>
+                        <div class="faq-content px-6 pb-4 text-slate-400 border-t border-slate-800 pt-4">Grok 現在沒有另外的收藏清單，您做好的圖片和影片都在媒體庫（Library），請先到那裡找。要備份全部作品，請把下載來源選為「📦 所有生成媒體（依對話）」：它讀取的是整個媒體庫，而不是收藏清單。接著執行「1. 生成下載列表」與「2. 開始下載」。教學：<a href="/zh-TW/grok-favorites-not-loading.html" class="text-pink-400 hover:text-pink-300 underline">Grok 收藏不顯示？備份您的媒體庫</a>。</div>
                     </details>
                     <details class="bg-slate-900 border border-pink-500/30 rounded-xl overflow-hidden" id="button-missing">
                         <summary class="faq-btn w-full px-6 py-4 text-left flex justify-between items-center cursor-pointer focus:outline-none">
@@ -509,7 +509,7 @@
                             <i data-lucide="chevron-down" class="faq-chevron w-5 h-5 text-slate-500 transition-transform duration-300"></i>
                         </summary>
                         <div class="faq-content px-6 pb-4 text-slate-400 border-t border-slate-800 pt-4">
-                            <span data-i18n="faq_v25_1_a">2026 年 7 月起，Grok 改用全新的「對話 + 資產」媒體後端。舊版擴充功能所依賴的端點已不再支撐 Saved 與媒體庫畫面，因此 v2.5.0 之前的任何版本都看不到該次遷移之後產生的圖片與影片。GrokMediaDownloader v2.5.0 是針對新後端的完整適配，恢復了對新生成媒體的偵測能力。修正方式：從 Chrome 線上應用程式商店安裝最新版本，開啟 chrome://extensions 重新載入擴充功能，再重新整理 Grok 分頁。最後請重新產生一次下載清單：提示詞檔名與新的對話資料夾規則是在「生成下載列表」階段寫入的，不會回溯套用到舊版本建立的清單上。也正是這次後端遷移，才讓全新的整庫下載來源得以實現。</span>
+                            <span data-i18n="faq_v25_1_a">2026 年 7 月起，Grok 改用全新的「對話 + 資產」媒體後端。v2.5.0 之前的版本不讀媒體庫，讀的是 Grok 以前的收藏清單。GrokMediaDownloader v2.5.0 是針對新後端的完整適配，會直接讀取媒體庫。修正方式：從 Chrome 線上應用程式商店安裝最新版本，開啟 chrome://extensions 重新載入擴充功能，再重新整理 Grok 分頁。最後請重新產生一次下載清單：提示詞檔名與新的對話資料夾規則是在「生成下載列表」階段寫入的，不會回溯套用到舊版本建立的清單上。也正是這次後端遷移，才讓全新的整庫下載來源得以實現。</span>
                         </div>
                     </details>
                     <details class="bg-slate-900 border border-emerald-500/30 rounded-xl overflow-hidden">
@@ -545,7 +545,7 @@
                             <i data-lucide="chevron-down" class="faq-chevron w-5 h-5 text-slate-500 transition-transform duration-300"></i>
                         </summary>
                         <div class="faq-content px-6 pb-4 text-slate-400 border-t border-slate-800 pt-4">
-                            <span data-i18n="faq_v25_5_a">您的下載來源很可能仍設定為「收藏」。Grok 在 2026 年 7 月的後端變更之後，新生成的媒體不會再自動加入收藏：以實際帳號實測，媒體庫最新的 30 個項目中有 11 個完全不在完整的收藏清單裡，而 Grok 官方的 Saved 頁面也已完全停止呼叫那支端點。因此掃描「收藏」來源可能真的回傳空的、或漏掉您最新的作品；而 HD 升級掃描讀的是同一份殘缺清單，於是回報「所有影片都已升級」。自 v2.5.1 起，下載與升級的預設來源都已改為整庫，且來源選擇器對所有人免費開放。請將下載來源改為「📦 所有生成媒體（依對話）」、升級來源改為「🌐 整庫」，然後重新掃描。您的媒體並沒有不見 —— 只是舊來源看不到它們。</span>
+                            <span data-i18n="faq_v25_5_a">您的下載來源很可能仍設定為「收藏」。這個來源讀的是 Grok 以前的收藏清單，可能是空的或不完整。Grok 現在沒有另外的收藏清單，您做好的圖片與影片都在媒體庫裡。升級來源選「收藏」時，HD 升級掃描讀的也是同一份舊清單，所以可能回報「所有影片都已升級」。自 v2.5.1 起，下載與升級的預設來源都已改為整庫，且來源選擇器對所有人免費開放。請將下載來源改為「📦 所有生成媒體（依對話）」、升級來源改為「🌐 整庫」，然後重新掃描。這樣就會掃描整個媒體庫。</span>
                         </div>
                     </details>
                     <details class="bg-slate-900 border border-emerald-500/30 rounded-xl overflow-hidden" id="missing-tag">

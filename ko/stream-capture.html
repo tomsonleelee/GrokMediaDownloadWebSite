@@ -20,7 +20,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>스트림 캡처 | 실시간 Grok 이미지 자동 캡처 - GrokMediaDownloader PRO</title>
-    <meta name="description" content="스트림 캡처는 grok.com 탭을 지켜보며 그 탭에서 Grok이 생성한 이미지를 모아 한 번에 다운로드합니다. GrokMediaDownloader PRO 기능.">
+    <meta name="description" content="스트림 캡처는 grok.com 탭을 지켜보며, 스크롤할 때 나타나는 Grok 생성 이미지를 모아 한 번에 다운로드합니다. GrokMediaDownloader PRO 기능.">
     <meta name="keywords" content="스트림 캡처, grok 이미지 캡처, 실시간 이미지 다운로드, DOM 옵저버, 일괄 이미지 다운로드, grok AI 이미지, 자동 캡처, 크롬 확장 프로그램">
     <meta name="robots" content="index, follow">
     <meta name="author" content="Kario Studio">
@@ -92,7 +92,7 @@
           "name": "스트림 캡처는 무엇을 캡처하고 어디서 작동하나요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "기능을 켠 grok.com 탭을 지켜보며, Imagine에서 만드는 동안 Grok이 페이지로 보내는 생성 이미지를 모읍니다. 썸네일이나 아이콘 같은 작은 이미지(약 120KB 미만)는 무시하며, 이미지만 캡처하고 동영상은 캡처하지 않습니다."
+            "text": "기능을 켠 grok.com 탭을 지켜보며, Imagine에서 만들거나 스크롤하는 동안 페이지에 나타나는 생성 이미지를 모읍니다. 썸네일이나 아이콘 같은 작은 이미지(약 120KB 미만)는 무시하며, 이미지만 캡처하고 동영상은 캡처하지 않습니다."
           }
         },
         {
@@ -132,7 +132,7 @@
           "name": "같은 이미지가 두 번 캡처되나요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "아니요. 새 이미지는 이번 세션에서 이미 캡처한 이미지와 비교되므로, 다시 나타난 이미지가 중복으로 추가되지 않습니다."
+            "text": "아니요. 새 이미지는 이번 세션에서 이미 캡처한 이미지와 비교되므로, 위로 스크롤해 다시 나타난 이미지가 중복으로 추가되지 않습니다."
           }
         },
         {
@@ -244,7 +244,7 @@
         <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-8">
                 <h2 class="text-2xl md:text-3xl font-bold mb-3" data-i18n="stream_video_title">스트림 캡처 실제 동작 보기</h2>
-                <p class="text-slate-400" data-i18n="stream_video_desc">활성화 → Imagine에서 생성 → 이미지 자동 캡처 → 캡처된 항목 다운로드</p>
+                <p class="text-slate-400" data-i18n="stream_video_desc">활성화 → 탐색 & 스크롤 → 이미지 자동 캡처 → 캡처된 항목 다운로드</p>
             </div>
 
             <!-- Video Container -->
@@ -321,7 +321,7 @@
                         <i data-lucide="layers" class="text-blue-400 w-7 h-7"></i>
                     </div>
                     <h3 class="text-xl font-bold mb-2 text-white" data-i18n="stream_feat_2_title">자동 캡처 목록</h3>
-                    <p class="text-slate-400 text-sm" data-i18n="stream_feat_2_desc">약 120KB 이상인 생성 이미지가 캡처 목록에 추가되고, 썸네일과 아이콘은 건너뜁니다. 팝업에 개수가 표시되며 한 세션에 최대 1,000장입니다.</p>
+                    <p class="text-slate-400 text-sm" data-i18n="stream_feat_2_desc">계속 스크롤하기만 하면 약 120KB 이상인 생성 이미지가 캡처 목록에 추가됩니다. 썸네일과 아이콘은 건너뜁니다. 팝업에 개수가 표시되며 한 세션에 최대 1,000장입니다.</p>
                 </div>
 
                 <!-- Feature 3 -->
@@ -373,8 +373,8 @@
                         <div class="w-12 h-12 bg-blue-500/10 rounded-lg flex items-center justify-center mb-4">
                             <i data-lucide="scroll" class="text-blue-400 w-6 h-6"></i>
                         </div>
-                        <h3 class="text-lg font-bold mb-2 text-white" data-i18n="stream_step_2_title">Imagine에서 생성</h3>
-                        <p class="text-slate-400 text-sm" data-i18n="stream_step_2_desc">평소처럼 Grok Imagine에서 이미지를 생성하세요. Grok이 페이지에 넣는 새 이미지가 자동으로 캡처됩니다.</p>
+                        <h3 class="text-lg font-bold mb-2 text-white" data-i18n="stream_step_2_title">탐색 & 스크롤</h3>
+                        <p class="text-slate-400 text-sm" data-i18n="stream_step_2_desc">평소처럼 Grok Imagine에서 이미지를 만들거나 페이지를 스크롤하세요. 페이지에 나타나는 새 이미지가 자동으로 캡처됩니다.</p>
                     </div>
                 </div>
 
@@ -609,7 +609,7 @@
             <div class="space-y-4">
                 <div class="bg-slate-900 rounded-xl border border-slate-800 p-6">
                     <h3 class="text-lg font-semibold text-white mb-2">스트림 캡처는 무엇을 캡처하고 어디서 작동하나요?</h3>
-                    <p class="text-slate-400">기능을 켠 grok.com 탭을 지켜보며, Imagine에서 만드는 동안 Grok이 페이지로 보내는 생성 이미지를 모읍니다. 썸네일이나 아이콘 같은 작은 이미지(약 120KB 미만)는 무시하며, 이미지만 캡처하고 동영상은 캡처하지 않습니다.</p>
+                    <p class="text-slate-400">기능을 켠 grok.com 탭을 지켜보며, Imagine에서 만들거나 스크롤하는 동안 페이지에 나타나는 생성 이미지를 모읍니다. 썸네일이나 아이콘 같은 작은 이미지(약 120KB 미만)는 무시하며, 이미지만 캡처하고 동영상은 캡처하지 않습니다.</p>
                 </div>
                 <div class="bg-slate-900 rounded-xl border border-slate-800 p-6">
                     <h3 class="text-lg font-semibold text-white mb-2">최대 몇 장까지 캡처할 수 있나요?</h3>
@@ -629,7 +629,7 @@
                 </div>
                 <div class="bg-slate-900 rounded-xl border border-slate-800 p-6">
                     <h3 class="text-lg font-semibold text-white mb-2">같은 이미지가 두 번 캡처되나요?</h3>
-                    <p class="text-slate-400">아니요. 새 이미지는 이번 세션에서 이미 캡처한 이미지와 비교되므로, 다시 나타난 이미지가 중복으로 추가되지 않습니다.</p>
+                    <p class="text-slate-400">아니요. 새 이미지는 이번 세션에서 이미 캡처한 이미지와 비교되므로, 위로 스크롤해 다시 나타난 이미지가 중복으로 추가되지 않습니다.</p>
                 </div>
                 <div class="bg-slate-900 rounded-xl border border-slate-800 p-6">
                     <h3 class="text-lg font-semibold text-white mb-2">스트림 캡처는 무료인가요?</h3>

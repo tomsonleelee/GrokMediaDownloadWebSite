@@ -20,7 +20,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Stream Capture — Echtzeit-Erfassung für Grok-Bilder | GMD PRO</title>
-    <meta name="description" content="Stream Capture beobachtet einen grok.com-Tab, sammelt die Bilder, die Grok dort generiert, und lädt sie gesammelt herunter. PRO-Funktion von GrokMediaDownloader.">
+    <meta name="description" content="Stream Capture beobachtet einen grok.com-Tab, sammelt beim Scrollen generierte Bilder und lädt sie gesammelt herunter. PRO-Funktion von GrokMediaDownloader.">
     <meta name="keywords" content="Stream Capture, Grok Bilder erfassen, Bilder in Echtzeit herunterladen, DOM Observer, Bilder im Batch herunterladen, Grok AI Bilder, automatische Erfassung, Chrome-Erweiterung">
     <meta name="robots" content="index, follow">
     <meta name="author" content="Kario Studio">
@@ -92,7 +92,7 @@
           "name": "Was erfasst Stream Capture und wo funktioniert es?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Es beobachtet den grok.com-Tab, in dem du es einschaltest, und sammelt die generierten Bilder, die Grok beim Erstellen in Imagine in die Seite streamt. Kleine Bilder wie Vorschaubilder und Icons (unter etwa 120 KB) werden ignoriert, und es erfasst nur Bilder, keine Videos."
+            "text": "Es beobachtet den grok.com-Tab, in dem du es einschaltest, und sammelt die generierten Bilder, die auf der Seite erscheinen, während du in Imagine erstellst oder scrollst. Kleine Bilder wie Vorschaubilder und Icons (unter etwa 120 KB) werden ignoriert, und es erfasst nur Bilder, keine Videos."
           }
         },
         {
@@ -132,7 +132,7 @@
           "name": "Erfasst es dasselbe Bild zweimal?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Nein. Jedes neue Bild wird mit den in dieser Sitzung bereits erfassten verglichen, sodass ein erneut angezeigtes Bild nicht doppelt hinzugefügt wird."
+            "text": "Nein. Jedes neue Bild wird mit den in dieser Sitzung bereits erfassten verglichen, sodass ein Bild, das beim Zurückscrollen wieder erscheint, nicht doppelt hinzugefügt wird."
           }
         },
         {
@@ -242,7 +242,7 @@
         <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-8">
                 <h2 class="text-2xl md:text-3xl font-bold mb-3" data-i18n="stream_video_title">Stream Capture in Aktion</h2>
-                <p class="text-slate-400" data-i18n="stream_video_desc">Aktivieren → In Imagine erstellen → Bilder erfasst → Aufnahmen herunterladen</p>
+                <p class="text-slate-400" data-i18n="stream_video_desc">Aktivieren → Surfen & scrollen → Bilder erfasst → Aufnahmen herunterladen</p>
             </div>
 
             <!-- Video Container -->
@@ -319,7 +319,7 @@
                         <i data-lucide="layers" class="text-blue-400 w-7 h-7"></i>
                     </div>
                     <h3 class="text-xl font-bold mb-2 text-white" data-i18n="stream_feat_2_title">Automatische Aufnahmeliste</h3>
-                    <p class="text-slate-400 text-sm" data-i18n="stream_feat_2_desc">Jedes generierte Bild ab etwa 120 KB kommt in die Aufnahmeliste; Vorschaubilder und Icons werden übersprungen. Das Popup zeigt die Anzahl, bis zu 1.000 pro Sitzung.</p>
+                    <p class="text-slate-400 text-sm" data-i18n="stream_feat_2_desc">Scroll einfach weiter: Jedes generierte Bild ab etwa 120 KB kommt in die Aufnahmeliste; Vorschaubilder und Icons werden übersprungen. Das Popup zeigt die Anzahl, bis zu 1.000 pro Sitzung.</p>
                 </div>
 
                 <!-- Feature 3 -->
@@ -371,8 +371,8 @@
                         <div class="w-12 h-12 bg-blue-500/10 rounded-lg flex items-center justify-center mb-4">
                             <i data-lucide="scroll" class="text-blue-400 w-6 h-6"></i>
                         </div>
-                        <h3 class="text-lg font-bold mb-2 text-white" data-i18n="stream_step_2_title">In Imagine erstellen</h3>
-                        <p class="text-slate-400 text-sm" data-i18n="stream_step_2_desc">Generiere wie gewohnt Bilder in Grok Imagine. Neue Bilder, die Grok in die Seite setzt, werden automatisch erfasst.</p>
+                        <h3 class="text-lg font-bold mb-2 text-white" data-i18n="stream_step_2_title">Surfen & scrollen</h3>
+                        <p class="text-slate-400 text-sm" data-i18n="stream_step_2_desc">Erstelle wie gewohnt in Grok Imagine oder scrolle durch die Seite. Neue Bilder, die auf der Seite erscheinen, werden automatisch erfasst.</p>
                     </div>
                 </div>
 
@@ -607,7 +607,7 @@
             <div class="space-y-4">
                 <div class="bg-slate-900 rounded-xl border border-slate-800 p-6">
                     <h3 class="text-lg font-semibold text-white mb-2">Was erfasst Stream Capture und wo funktioniert es?</h3>
-                    <p class="text-slate-400">Es beobachtet den grok.com-Tab, in dem du es einschaltest, und sammelt die generierten Bilder, die Grok beim Erstellen in Imagine in die Seite streamt. Kleine Bilder wie Vorschaubilder und Icons (unter etwa 120 KB) werden ignoriert, und es erfasst nur Bilder, keine Videos.</p>
+                    <p class="text-slate-400">Es beobachtet den grok.com-Tab, in dem du es einschaltest, und sammelt die generierten Bilder, die auf der Seite erscheinen, während du in Imagine erstellst oder scrollst. Kleine Bilder wie Vorschaubilder und Icons (unter etwa 120 KB) werden ignoriert, und es erfasst nur Bilder, keine Videos.</p>
                 </div>
                 <div class="bg-slate-900 rounded-xl border border-slate-800 p-6">
                     <h3 class="text-lg font-semibold text-white mb-2">Wie viele Bilder kann es halten?</h3>
@@ -627,7 +627,7 @@
                 </div>
                 <div class="bg-slate-900 rounded-xl border border-slate-800 p-6">
                     <h3 class="text-lg font-semibold text-white mb-2">Erfasst es dasselbe Bild zweimal?</h3>
-                    <p class="text-slate-400">Nein. Jedes neue Bild wird mit den in dieser Sitzung bereits erfassten verglichen, sodass ein erneut angezeigtes Bild nicht doppelt hinzugefügt wird.</p>
+                    <p class="text-slate-400">Nein. Jedes neue Bild wird mit den in dieser Sitzung bereits erfassten verglichen, sodass ein Bild, das beim Zurückscrollen wieder erscheint, nicht doppelt hinzugefügt wird.</p>
                 </div>
                 <div class="bg-slate-900 rounded-xl border border-slate-800 p-6">
                     <h3 class="text-lg font-semibold text-white mb-2">Ist Stream Capture in der kostenlosen Version verfügbar?</h3>

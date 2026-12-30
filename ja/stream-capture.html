@@ -20,7 +20,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ストリームキャプチャ | リアルタイムGrok画像自動キャプチャ - GrokMediaDownloader PRO</title>
-    <meta name="description" content="ストリームキャプチャは grok.com のタブを監視し、そのタブで Grok が生成した画像を集めて、まとめてダウンロードできます。GrokMediaDownloader の PRO 機能。">
+    <meta name="description" content="ストリームキャプチャは grok.com のタブを監視し、スクロール中に表示された Grok の生成画像を集めて、まとめてダウンロードできます。GrokMediaDownloader の PRO 機能。">
     <meta name="keywords" content="ストリームキャプチャ, grok画像キャプチャ, リアルタイム画像ダウンロード, DOMオブザーバー, 一括画像ダウンロード, grok AI画像, 自動キャプチャ, Chrome拡張機能">
     <meta name="robots" content="index, follow">
     <meta name="author" content="Kario Studio">
@@ -92,7 +92,7 @@
           "name": "ストリームキャプチャーは何をキャプチャーし、どこで使えますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "機能をオンにした grok.com のタブを監視し、Imagine で作成中に Grok がページに送ってくる生成画像を集めます。サムネイルやアイコンなどの小さな画像（約120KB未満）は無視され、キャプチャーするのは画像だけで、動画は対象外です。"
+            "text": "機能をオンにした grok.com のタブを監視し、Imagine で作成中やスクロール中にページに表示された生成画像を集めます。サムネイルやアイコンなどの小さな画像（約120KB未満）は無視され、キャプチャーするのは画像だけで、動画は対象外です。"
           }
         },
         {
@@ -132,7 +132,7 @@
           "name": "同じ画像が2回キャプチャーされることはありますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "ありません。新しい画像はそのセッションでキャプチャー済みの画像と照合されるため、再表示された画像が重複して追加されることはありません。"
+            "text": "ありません。新しい画像はそのセッションでキャプチャー済みの画像と照合されるため、上にスクロールして再表示された画像が重複して追加されることはありません。"
           }
         },
         {
@@ -244,7 +244,7 @@
         <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-8">
                 <h2 class="text-2xl md:text-3xl font-bold mb-3" data-i18n="stream_video_title">ストリームキャプチャの動作を見る</h2>
-                <p class="text-slate-400" data-i18n="stream_video_desc">有効にする → Imagine で作成 → 画像を自動キャプチャ → キャプチャ画像をダウンロード</p>
+                <p class="text-slate-400" data-i18n="stream_video_desc">有効にする → ブラウズ＆スクロール → 画像を自動キャプチャ → キャプチャ画像をダウンロード</p>
             </div>
 
             <!-- Video Container -->
@@ -321,7 +321,7 @@
                         <i data-lucide="layers" class="text-blue-400 w-7 h-7"></i>
                     </div>
                     <h3 class="text-xl font-bold mb-2 text-white" data-i18n="stream_feat_2_title">自動キャプチャリスト</h3>
-                    <p class="text-slate-400 text-sm" data-i18n="stream_feat_2_desc">約120KB以上の生成画像がキャプチャリストに追加され、サムネイルやアイコンはスキップされます。ポップアップに枚数が表示され、1回のセッションで最大1,000枚です。</p>
+                    <p class="text-slate-400 text-sm" data-i18n="stream_feat_2_desc">スクロールし続けるだけで、約120KB以上の生成画像がキャプチャリストに追加されます。サムネイルやアイコンはスキップされます。ポップアップに枚数が表示され、1回のセッションで最大1,000枚です。</p>
                 </div>
 
                 <!-- Feature 3 -->
@@ -373,8 +373,8 @@
                         <div class="w-12 h-12 bg-blue-500/10 rounded-lg flex items-center justify-center mb-4">
                             <i data-lucide="scroll" class="text-blue-400 w-6 h-6"></i>
                         </div>
-                        <h3 class="text-lg font-bold mb-2 text-white" data-i18n="stream_step_2_title">Imagine で作成</h3>
-                        <p class="text-slate-400 text-sm" data-i18n="stream_step_2_desc">いつもどおり Grok Imagine で画像を生成します。Grok がページに表示した新しい画像が自動でキャプチャされます。</p>
+                        <h3 class="text-lg font-bold mb-2 text-white" data-i18n="stream_step_2_title">ブラウズ＆スクロール</h3>
+                        <p class="text-slate-400 text-sm" data-i18n="stream_step_2_desc">いつもどおり Grok Imagine で作成したり、ページをスクロールしたりします。ページに表示された新しい画像が自動でキャプチャされます。</p>
                     </div>
                 </div>
 
@@ -609,7 +609,7 @@
             <div class="space-y-4">
                 <div class="bg-slate-900 rounded-xl border border-slate-800 p-6">
                     <h3 class="text-lg font-semibold text-white mb-2">ストリームキャプチャーは何をキャプチャーし、どこで使えますか？</h3>
-                    <p class="text-slate-400">機能をオンにした grok.com のタブを監視し、Imagine で作成中に Grok がページに送ってくる生成画像を集めます。サムネイルやアイコンなどの小さな画像（約120KB未満）は無視され、キャプチャーするのは画像だけで、動画は対象外です。</p>
+                    <p class="text-slate-400">機能をオンにした grok.com のタブを監視し、Imagine で作成中やスクロール中にページに表示された生成画像を集めます。サムネイルやアイコンなどの小さな画像（約120KB未満）は無視され、キャプチャーするのは画像だけで、動画は対象外です。</p>
                 </div>
                 <div class="bg-slate-900 rounded-xl border border-slate-800 p-6">
                     <h3 class="text-lg font-semibold text-white mb-2">何枚までキャプチャーできますか？</h3>
@@ -629,7 +629,7 @@
                 </div>
                 <div class="bg-slate-900 rounded-xl border border-slate-800 p-6">
                     <h3 class="text-lg font-semibold text-white mb-2">同じ画像が2回キャプチャーされることはありますか？</h3>
-                    <p class="text-slate-400">ありません。新しい画像はそのセッションでキャプチャー済みの画像と照合されるため、再表示された画像が重複して追加されることはありません。</p>
+                    <p class="text-slate-400">ありません。新しい画像はそのセッションでキャプチャー済みの画像と照合されるため、上にスクロールして再表示された画像が重複して追加されることはありません。</p>
                 </div>
                 <div class="bg-slate-900 rounded-xl border border-slate-800 p-6">
                     <h3 class="text-lg font-semibold text-white mb-2">ストリームキャプチャーは無料ですか？</h3>

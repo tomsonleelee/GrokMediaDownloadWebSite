@@ -132,7 +132,7 @@
       "name": "生成下載列表什麼都沒找到，或漏掉最新的圖片",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "請檢查 下載來源 選擇器。如果仍是收藏，請切換到 所有生成媒體（依對話）。自 Grok 2026 年 7 月的變更後，新生成的作品不再加入收藏，所以用收藏來源掃描確實可能一無所獲。整庫來源人人都能免費使用（最近 7 天的圖片；影片與完整媒體庫需要 PRO），且自 v2.5.1 起就是預設來源。切換後再按一次生成下載列表即可。背景說明請看Grok 收藏不顯示？備份你的媒體庫。"
+        "text": "請檢查 下載來源 選擇器。如果仍是收藏，請切換到 所有生成媒體（依對話）。收藏來源讀的是 Grok 以前的收藏清單，媒體庫有作品時，它也可能是空的。整庫來源人人都能免費使用（最近 7 天的圖片；影片與完整媒體庫需要 PRO），且自 v2.5.1 起就是預設來源。切換後再按一次生成下載列表即可。背景說明請看Grok 收藏不顯示？備份你的媒體庫。"
       }
     },
     {
@@ -164,7 +164,7 @@
       "name": "HD 畫質升級顯示所有影片都已升級",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "原因和清單是空的一樣：升級掃描讀的是所選來源的清單，而收藏清單並不完整。請把升級來源設為 🌐 整庫、重新產生清單，再執行一次升級掃描。自 v2.5 起掃描結果會收斂：重複執行會得到相同結果，而且 1080p 被當成獨立層級追蹤，720p 檔案不會再被誤認為最高畫質。HD 畫質升級是 PRO 功能。"
+        "text": "原因和清單是空的一樣：升級掃描讀的是所選來源的清單，而收藏來源讀的是 Grok 以前的收藏清單，可能不完整。請把升級來源設為 🌐 整庫、重新產生清單，再執行一次升級掃描。自 v2.5 起掃描結果會收斂：重複執行會得到相同結果，而且 1080p 被當成獨立層級追蹤，720p 檔案不會再被誤認為最高畫質。HD 畫質升級是 PRO 功能。"
       }
     },
     {
@@ -196,7 +196,7 @@
       "name": "可以一次下載所有 Grok Imagine 收藏嗎？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "可以。開啟 grok.com/library，點 Grok Media Downloader 圖示，下載來源選 🌟 收藏，再按 1. 生成下載列表 與 2. 開始下載。不過自 2026 年 7 月起，許多帳號的收藏清單不再收到新媒體，所以多數人改用 📦 所有生成媒體（依對話）會得到更完整的結果：不管有沒有收藏，整個媒體庫都會下載。免費版下載圖片，整庫來源涵蓋最近 7 天；PRO 加上影片並取消時間限制。"
+        "text": "可以。開啟 grok.com/library，點 Grok Media Downloader 圖示，下載來源選 🌟 收藏，再按 1. 生成下載列表 與 2. 開始下載。不過 Grok 現在沒有另外的收藏清單，想存下全部作品，請用 📦 所有生成媒體（依對話），它會下載整個媒體庫。免費版下載圖片，整庫來源涵蓋最近 7 天；PRO 加上影片並取消時間限制。"
       }
     },
     {
@@ -244,7 +244,7 @@
       "name": "為什麼我的擴充功能抓不到新產生的 Grok 媒體？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "2026 年 7 月起，Grok 改用全新的「對話 + 資產」媒體後端。舊版擴充功能所依賴的端點已不再支撐 Saved 與媒體庫畫面，因此 v2.5.0 之前的版本看不到那次遷移之後產生的圖片與影片。GrokMediaDownloader v2.5.0 是針對新後端的完整適配，恢復了對新生成媒體的偵測。更新後請開啟 chrome://extensions 重新載入擴充功能，並重新整理 Grok 分頁。你也應該重新產生一次下載清單，讓合併後的標籤結果與 v2.5.6 從生成對話取回的提示詞能夠套用；提示詞檔名與對話資料夾規則是在生成下載列表時寫入的，不會回溯套用到舊版本建立的清單上。"
+        "text": "2026 年 7 月起，Grok 改用全新的「對話 + 資產」媒體後端。v2.5.0 之前的版本不讀媒體庫，讀的是 Grok 以前的收藏清單。GrokMediaDownloader v2.5.0 是針對新後端的完整適配，會直接讀取媒體庫。更新後請開啟 chrome://extensions 重新載入擴充功能，並重新整理 Grok 分頁。你也應該重新產生一次下載清單，讓合併後的標籤結果與 v2.5.6 從生成對話取回的提示詞能夠套用；提示詞檔名與對話資料夾規則是在生成下載列表時寫入的，不會回溯套用到舊版本建立的清單上。"
       }
     },
     {
@@ -415,8 +415,8 @@
                     </div>
                     <div>
                         <h2 class="text-xl md:text-2xl font-bold text-white mb-3">開始之前：Grok 在 2026 年 7 月換掉了媒體後端</h2>
-                        <p class="text-slate-300 leading-relaxed mb-4">Grok 改用全新的「對話 + 資產」模型。從那之後，在許多帳號上，收藏清單不會再收到新生成的媒體，所以只下載收藏可能會漏掉最近的作品。大多數想「下載所有收藏」的人，其實要的是自己做過的全部作品。<strong class="text-white">📦 所有生成媒體（依對話）</strong> 這個來源讀的就是整個媒體庫，有沒有收藏都會抓到；自 v2.5.1 起它就是預設來源。</p>
-                        <p class="text-slate-300 leading-relaxed mb-4">舊版擴充功能所依賴的端點已不再支撐 Saved 與媒體庫畫面，這代表 <strong class="text-white">v2.5.0 之前的版本抓不到新產生的圖片與影片</strong>。v2.5.0 是針對新後端的完整適配，而整庫下載正是這個新 API 才得以實現的功能。2026 年 11 月 12 至 13 日，Grok 又把 Imagine 併入 Grok 主程式，導致 2.6.3 之前的版本按鈕變成灰色。請使用 2.6.3 或更新版本；<a href="/zh-TW/grok-download-button-missing.html" class="text-amber-300 underline hover:text-white">按鈕變灰的修正方法看這裡</a>。</p>
+                        <p class="text-slate-300 leading-relaxed mb-4">Grok 改用全新的「對話 + 資產」模型。現在沒有另外的收藏清單，你做好的圖片和影片都在媒體庫裡。大多數想「下載所有收藏」的人，其實要的是自己做過的全部作品。<strong class="text-white">📦 所有生成媒體（依對話）</strong> 這個來源讀的就是整個媒體庫，有沒有收藏都會抓到；自 v2.5.1 起它就是預設來源。</p>
+                        <p class="text-slate-300 leading-relaxed mb-4"><strong class="text-white">v2.5.0 之前的版本不讀媒體庫，讀的是 Grok 以前的收藏清單</strong>。v2.5.0 是針對新後端的完整適配，而整庫下載正是這個新 API 才得以實現的功能。2026 年 11 月 12 至 13 日，Grok 又把 Imagine 併入 Grok 主程式，導致 2.6.3 之前的版本按鈕變成灰色。請使用 2.6.3 或更新版本；<a href="/zh-TW/grok-download-button-missing.html" class="text-amber-300 underline hover:text-white">按鈕變灰的修正方法看這裡</a>。</p>
                         <div class="grid sm:grid-cols-3 gap-3 text-sm">
                             <div class="bg-slate-900/60 border border-slate-800 rounded-lg px-4 py-3">
                                 <div class="text-emerald-400 font-bold mb-1">1. 更新</div>
@@ -481,7 +481,7 @@
                         <p class="text-slate-400 leading-relaxed mb-3">在下載來源選擇器中，三選一：</p>
                         <ul class="list-disc pl-5 space-y-2 text-slate-400 leading-relaxed">
                             <li><strong class="text-slate-200">📦 所有生成媒體（依對話）</strong>：整個媒體庫，一個對話一個資料夾。這是預設值，也是完整備份時該選的來源。免費版涵蓋最近 7 天，選擇器下方會寫明；PRO 沒有這個限制。</li>
-                            <li><strong class="text-slate-200">🌟 收藏</strong>：只有你在 Grok 收藏的項目。自 2026 年 7 月起，這份清單可能缺少新生成的媒體，選它時彈出視窗會顯示提醒。</li>
+                            <li><strong class="text-slate-200">🌟 收藏</strong>：讀取 Grok 以前的收藏清單，選它時彈出視窗會顯示提醒。</li>
                             <li><strong class="text-slate-200">🏷️ 標籤</strong>：單一 Grok 標籤（也稱為收藏集）。從出現的清單中選擇標籤即可。</li>
                         </ul>
                         <p class="text-slate-400 leading-relaxed mt-3">有 PRO 的話，還可以用日期篩選縮小收藏或所有生成媒體的掃描範圍：指定日期區間，或最近 N 小時。標籤來源沒有日期篩選。</p>
@@ -858,7 +858,7 @@
                 </details>
                 <details class="group bg-slate-900 border border-slate-800 rounded-xl overflow-hidden">
                     <summary class="cursor-pointer px-6 py-4 font-semibold text-white flex justify-between items-center gap-4"><span data-faq-q>生成下載列表什麼都沒找到，或漏掉最新的圖片</span><i data-lucide="chevron-down" class="w-5 h-5 text-slate-500 transition-transform group-open:rotate-180 flex-shrink-0"></i></summary>
-                    <div data-faq-a class="px-6 pb-5 text-slate-400 leading-relaxed border-t border-slate-800 pt-4">請檢查 <strong class="text-slate-200">下載來源</strong> 選擇器。如果仍是收藏，請切換到 <strong class="text-slate-200">所有生成媒體（依對話）</strong>。自 Grok 2026 年 7 月的變更後，新生成的作品不再加入收藏，所以用收藏來源掃描確實可能一無所獲。整庫來源人人都能免費使用（最近 7 天的圖片；影片與完整媒體庫需要 PRO），且自 v2.5.1 起就是預設來源。切換後再按一次生成下載列表即可。背景說明請看<a href="/zh-TW/grok-favorites-not-loading.html" class="text-emerald-300 underline hover:text-white">Grok 收藏不顯示？備份你的媒體庫</a>。</div>
+                    <div data-faq-a class="px-6 pb-5 text-slate-400 leading-relaxed border-t border-slate-800 pt-4">請檢查 <strong class="text-slate-200">下載來源</strong> 選擇器。如果仍是收藏，請切換到 <strong class="text-slate-200">所有生成媒體（依對話）</strong>。收藏來源讀的是 Grok 以前的收藏清單，媒體庫有作品時，它也可能是空的。整庫來源人人都能免費使用（最近 7 天的圖片；影片與完整媒體庫需要 PRO），且自 v2.5.1 起就是預設來源。切換後再按一次生成下載列表即可。背景說明請看<a href="/zh-TW/grok-favorites-not-loading.html" class="text-emerald-300 underline hover:text-white">Grok 收藏不顯示？備份你的媒體庫</a>。</div>
                 </details>
                 <details class="group bg-slate-900 border border-slate-800 rounded-xl overflow-hidden">
                     <summary class="cursor-pointer px-6 py-4 font-semibold text-white flex justify-between items-center gap-4"><span data-faq-q>只下載到圖片，沒有影片</span><i data-lucide="chevron-down" class="w-5 h-5 text-slate-500 transition-transform group-open:rotate-180 flex-shrink-0"></i></summary>
@@ -874,7 +874,7 @@
                 </details>
                 <details class="group bg-slate-900 border border-slate-800 rounded-xl overflow-hidden">
                     <summary class="cursor-pointer px-6 py-4 font-semibold text-white flex justify-between items-center gap-4"><span data-faq-q>HD 畫質升級顯示所有影片都已升級</span><i data-lucide="chevron-down" class="w-5 h-5 text-slate-500 transition-transform group-open:rotate-180 flex-shrink-0"></i></summary>
-                    <div data-faq-a class="px-6 pb-5 text-slate-400 leading-relaxed border-t border-slate-800 pt-4">原因和清單是空的一樣：升級掃描讀的是所選來源的清單，而收藏清單並不完整。請把升級來源設為 🌐 整庫、重新產生清單，再執行一次升級掃描。自 v2.5 起掃描結果會收斂：重複執行會得到相同結果，而且 1080p 被當成獨立層級追蹤，720p 檔案不會再被誤認為最高畫質。HD 畫質升級是 PRO 功能。</div>
+                    <div data-faq-a class="px-6 pb-5 text-slate-400 leading-relaxed border-t border-slate-800 pt-4">原因和清單是空的一樣：升級掃描讀的是所選來源的清單，而收藏來源讀的是 Grok 以前的收藏清單，可能不完整。請把升級來源設為 🌐 整庫、重新產生清單，再執行一次升級掃描。自 v2.5 起掃描結果會收斂：重複執行會得到相同結果，而且 1080p 被當成獨立層級追蹤，720p 檔案不會再被誤認為最高畫質。HD 畫質升級是 PRO 功能。</div>
                 </details>
                 <details class="group bg-slate-900 border border-slate-800 rounded-xl overflow-hidden">
                     <summary class="cursor-pointer px-6 py-4 font-semibold text-white flex justify-between items-center gap-4"><span data-faq-q>檔名、資料夾名稱或 metadata.json 裡沒有提示詞</span><i data-lucide="chevron-down" class="w-5 h-5 text-slate-500 transition-transform group-open:rotate-180 flex-shrink-0"></i></summary>
@@ -903,7 +903,7 @@
             <div class="space-y-4">
                 <div class="bg-slate-900 rounded-xl border border-slate-800 p-6">
                     <h3 data-faq-q class="text-lg font-semibold text-white mb-2">可以一次下載所有 Grok Imagine 收藏嗎？</h3>
-                    <p data-faq-a class="text-slate-400 leading-relaxed">可以。開啟 grok.com/library，點 Grok Media Downloader 圖示，下載來源選 🌟 收藏，再按 1. 生成下載列表 與 2. 開始下載。不過自 2026 年 7 月起，許多帳號的收藏清單不再收到新媒體，所以多數人改用 📦 所有生成媒體（依對話）會得到更完整的結果：不管有沒有收藏，整個媒體庫都會下載。免費版下載圖片，整庫來源涵蓋最近 7 天；PRO 加上影片並取消時間限制。</p>
+                    <p data-faq-a class="text-slate-400 leading-relaxed">可以。開啟 grok.com/library，點 Grok Media Downloader 圖示，下載來源選 🌟 收藏，再按 1. 生成下載列表 與 2. 開始下載。不過 Grok 現在沒有另外的收藏清單，想存下全部作品，請用 📦 所有生成媒體（依對話），它會下載整個媒體庫。免費版下載圖片，整庫來源涵蓋最近 7 天；PRO 加上影片並取消時間限制。</p>
                 </div>
                 <div class="bg-slate-900 rounded-xl border border-slate-800 p-6">
                     <h3 data-faq-q class="text-lg font-semibold text-white mb-2">什麼是整庫下載？</h3>
@@ -927,7 +927,7 @@
                 </div>
                 <div class="bg-slate-900 rounded-xl border border-slate-800 p-6">
                     <h3 data-faq-q class="text-lg font-semibold text-white mb-2">為什麼我的擴充功能抓不到新產生的 Grok 媒體？</h3>
-                    <p data-faq-a class="text-slate-400 leading-relaxed">2026 年 7 月起，Grok 改用全新的「對話 + 資產」媒體後端。舊版擴充功能所依賴的端點已不再支撐 Saved 與媒體庫畫面，因此 v2.5.0 之前的版本看不到那次遷移之後產生的圖片與影片。GrokMediaDownloader v2.5.0 是針對新後端的完整適配，恢復了對新生成媒體的偵測。更新後請開啟 chrome://extensions 重新載入擴充功能，並重新整理 Grok 分頁。你也應該重新產生一次下載清單，讓合併後的標籤結果與 v2.5.6 從生成對話取回的提示詞能夠套用；提示詞檔名與對話資料夾規則是在生成下載列表時寫入的，不會回溯套用到舊版本建立的清單上。</p>
+                    <p data-faq-a class="text-slate-400 leading-relaxed">2026 年 7 月起，Grok 改用全新的「對話 + 資產」媒體後端。v2.5.0 之前的版本不讀媒體庫，讀的是 Grok 以前的收藏清單。GrokMediaDownloader v2.5.0 是針對新後端的完整適配，會直接讀取媒體庫。更新後請開啟 chrome://extensions 重新載入擴充功能，並重新整理 Grok 分頁。你也應該重新產生一次下載清單，讓合併後的標籤結果與 v2.5.6 從生成對話取回的提示詞能夠套用；提示詞檔名與對話資料夾規則是在生成下載列表時寫入的，不會回溯套用到舊版本建立的清單上。</p>
                 </div>
                 <div class="bg-slate-900 rounded-xl border border-slate-800 p-6">
                     <h3 data-faq-q class="text-lg font-semibold text-white mb-2">整庫下載可以用日期篩選嗎？</h3>
@@ -962,7 +962,7 @@
             <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
                 <a href="/zh-TW/grok-favorites-not-loading.html" class="block bg-slate-900 border border-slate-800 hover:border-emerald-500/50 rounded-xl p-5 transition-all">
                     <h3 class="font-bold text-white mb-1">Grok 收藏不顯示？備份你的媒體庫</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed">為什麼新的圖片和影片不再出現在收藏清單，以及如何照樣把作品存下來。</p>
+                    <p class="text-slate-400 text-sm leading-relaxed">圖片和影片現在放在哪裡，以及如何保存整個媒體庫。</p>
                 </a>
                 <a href="/zh-TW/save-grok-imagine-prompts.html" class="block bg-slate-900 border border-slate-800 hover:border-emerald-500/50 rounded-xl p-5 transition-all">
                     <h3 class="font-bold text-white mb-1">下載 Grok Imagine 影片並保留提示詞</h3>

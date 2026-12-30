@@ -147,6 +147,24 @@
     <section class="pb-20">
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
             <p class="text-slate-400 text-sm">Los números de issue hacen referencia a reportes en el repositorio público de GitHub.</p>
+            <article id="v2-6-13" class="bg-slate-900 border border-slate-800 rounded-2xl p-6 md:p-8">
+                <div class="flex flex-wrap items-baseline gap-x-4 gap-y-1 mb-3">
+                    <h2 class="text-2xl font-bold text-white">v2.6.13</h2>
+                    <time datetime="（上架日）" class="text-slate-500 text-sm">（上架日）</time>
+                    <span class="text-xs font-semibold px-2 py-0.5 rounded-full bg-amber-500/15 text-amber-300">Corrección</span>
+                </div>
+                <h3 class="text-lg font-semibold text-pink-300 mb-3">Los rangos de fechas siguen tu propio calendario y los archivos no guardados cuentan como fallidos</h3>
+                <p class="text-slate-400 mb-4">Cuatro correcciones: sin permisos nuevos y sin cambios en el precio ni en la licencia.</p>
+                <ul class="list-disc pl-5 space-y-2 text-slate-300">
+                    <li>«Eliminar antiguos» y el rango de fechas de descarga ahora usan la fecha de tu ordenador: un día va de medianoche a medianoche donde estás. Antes, el inicio y el final del rango podían desplazarse unas horas, y los elementos cercanos al primer o al último día podían quedar fuera o incluirse por error.</li>
+                    <li>Si una fecha está a medio rellenar, «Eliminar antiguos» y «1. Generar lista» ahora te piden que la completes, en lugar de tratar ese lado como si no tuviera límite. Un campo vacío sigue significando «sin límite».</li>
+                    <li>Después de «1. Generar lista», la ventana emergente ahora te pide que pulses «Iniciar descarga». Antes podía decir «Descargando imágenes» aunque todavía no hubiera empezado nada.</li>
+                    <li>Los archivos que Chrome no guardó ahora cuentan como fallidos y el resumen indica el motivo, por ejemplo, que se cerró la ventana de guardar o que el disco está lleno. Haz clic de nuevo en el botón de descarga, aunque diga «Completado», para volver a descargar esas imágenes y videos.</li>
+                    <li>Si creaste una lista con un rango de fechas antes de actualizar, la ventana emergente te pedirá una vez que vuelvas a hacer clic en «1. Generar lista». Tu historial de descargas se conserva.</li>
+                </ul>
+                <p class="text-slate-500 text-sm mt-4">Después de actualizar: Chrome aplica la actualización automáticamente; actualiza las pestañas de Grok que tengas abiertas. No hace falta volver a activar.</p>
+            </article>
+
             <article id="v2-6-12" class="bg-slate-900 border border-slate-800 rounded-2xl p-6 md:p-8">
                 <div class="flex flex-wrap items-baseline gap-x-4 gap-y-1 mb-3">
                     <h2 class="text-2xl font-bold text-white">v2.6.12</h2>

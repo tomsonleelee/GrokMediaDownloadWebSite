@@ -141,6 +141,24 @@
     <section class="pb-20">
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
             <p class="text-slate-400 text-sm">Issue 編號指的是公開 GitHub 儲存庫上的回報。</p>
+            <article id="v2-6-13" class="bg-slate-900 border border-slate-800 rounded-2xl p-6 md:p-8">
+                <div class="flex flex-wrap items-baseline gap-x-4 gap-y-1 mb-3">
+                    <h2 class="text-2xl font-bold text-white">v2.6.13</h2>
+                    <time datetime="（上架日）" class="text-slate-500 text-sm">（上架日）</time>
+                    <span class="text-xs font-semibold px-2 py-0.5 rounded-full bg-amber-500/15 text-amber-300">修正</span>
+                </div>
+                <h3 class="text-lg font-semibold text-pink-300 mb-3">日期範圍改用您當地的日期，沒存成功的檔案會算進失敗</h3>
+                <p class="text-slate-400 mb-4">這一版有四項修正。沒有新權限，定價與授權也沒有變動。</p>
+                <ul class="list-disc pl-5 space-y-2 text-slate-300">
+                    <li>「刪除舊項目」和下載的日期範圍，現在都用您電腦上的日期，從當天午夜算到隔天午夜。以前範圍的頭尾可能差幾個小時，靠近第一天或最後一天的作品可能漏掉，或被多算進來。</li>
+                    <li>日期只填了一半時，「刪除舊項目」和「1. 生成下載列表」現在會請您填寫完整，不會再把那一邊當成不限制。留空的那一邊仍代表不限制。</li>
+                    <li>按完「1. 生成下載列表」後，彈出視窗現在會請您按「開始下載」。以前還沒開始下載，畫面就可能顯示「下載圖片中」。</li>
+                    <li>Chrome 沒有存成功的檔案，現在會算進「失敗」，摘要也會寫出原因，例如儲存視窗被關閉，或磁碟空間不足。再按一次下載按鈕（即使顯示「下載完成」），就會重新下載這些圖片和影片。</li>
+                    <li>如果您在更新前用日期範圍做過列表，彈出視窗會請您再按一次「1. 生成下載列表」。下載歷史會保留。</li>
+                </ul>
+                <p class="text-slate-500 text-sm mt-4">更新後：Chrome 會自動套用更新，請重新整理已開啟的 Grok 分頁。不需重新啟用。</p>
+            </article>
+
             <article id="v2-6-12" class="bg-slate-900 border border-slate-800 rounded-2xl p-6 md:p-8">
                 <div class="flex flex-wrap items-baseline gap-x-4 gap-y-1 mb-3">
                     <h2 class="text-2xl font-bold text-white">v2.6.12</h2>

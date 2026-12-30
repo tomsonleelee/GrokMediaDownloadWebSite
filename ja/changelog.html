@@ -141,6 +141,24 @@
     <section class="pb-20">
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
             <p class="text-slate-400 text-sm">issue番号は公開GitHubリポジトリに寄せられた報告の番号です。</p>
+            <article id="v2-6-13" class="bg-slate-900 border border-slate-800 rounded-2xl p-6 md:p-8">
+                <div class="flex flex-wrap items-baseline gap-x-4 gap-y-1 mb-3">
+                    <h2 class="text-2xl font-bold text-white">v2.6.13</h2>
+                    <time datetime="（上架日）" class="text-slate-500 text-sm">（上架日）</time>
+                    <span class="text-xs font-semibold px-2 py-0.5 rounded-full bg-amber-500/15 text-amber-300">修正</span>
+                </div>
+                <h3 class="text-lg font-semibold text-pink-300 mb-3">期間の指定がお使いのパソコンの日付どおりになり、保存できなかったファイルは「失敗」に数えるようになりました</h3>
+                <p class="text-slate-400 mb-4">修正は 4 点です。新しい権限はなく、価格とライセンスにも変更はありません。</p>
+                <ul class="list-disc pl-5 space-y-2 text-slate-300">
+                    <li>「古い項目を削除」とダウンロードの期間指定が、お使いのパソコンの日付どおり、その日の午前 0 時から翌日の午前 0 時までを 1 日として扱うようになりました。これまでは期間の始まりと終わりが数時間ずれることがあり、最初の日や最後の日の前後の作品が漏れたり、余分に含まれたりすることがありました。</li>
+                    <li>日付の入力が途中のときは、「古い項目を削除」と「1. リスト生成」が日付を最後まで入力するよう案内します。これまでは、その側に制限がないものとして扱われていました。空欄にした側は、これまでどおり制限なしになります。</li>
+                    <li>「1. リスト生成」が終わると、「ダウンロード開始」を押すよう案内が表示されます。これまでは、まだ始まっていないのに「画像ダウンロード中」と表示されることがありました。</li>
+                    <li>Chrome が保存できなかったファイルを「失敗」に数え、理由も概要に表示するようになりました（保存ウィンドウが閉じられた、ディスクの空き容量が足りない、など）。ダウンロードボタンをもう一度押すと（「完了」と表示されていても押せます）、その画像と動画をダウンロードし直します。</li>
+                    <li>更新前に期間を指定して作ったリストがある場合は、「1. リスト生成」をもう一度押すよう案内が表示されます。ダウンロード履歴はそのまま残ります。</li>
+                </ul>
+                <p class="text-slate-500 text-sm mt-4">更新後：Chromeが自動的に更新を適用します。開いているGrokのタブを更新してください。再有効化は不要です。</p>
+            </article>
+
             <article id="v2-6-12" class="bg-slate-900 border border-slate-800 rounded-2xl p-6 md:p-8">
                 <div class="flex flex-wrap items-baseline gap-x-4 gap-y-1 mb-3">
                     <h2 class="text-2xl font-bold text-white">v2.6.12</h2>

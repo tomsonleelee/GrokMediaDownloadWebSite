@@ -257,7 +257,7 @@
 </svg></div>
                 <figcaption class="px-4 py-2 text-xs text-slate-400 border-t border-slate-800">Media flows directly from grok.com through your browser to your disk; Kario Studio never receives your images, videos, or prompts.</figcaption>
             </figure>
-            <ul class="list-disc pl-5 space-y-2 text-slate-300 leading-relaxed mb-4"><li><strong class="text-white font-semibold">No media uploads, no analytics, no telemetry:</strong> System Log stays strictly inside your browser.</li><li><strong class="text-white font-semibold">Only two requests ever reach Kario Studio:</strong> (1) PRO license activation sends <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">{license key, random device_id, browser/OS name, product: "gmd"}</code> to <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">api.kario-studio.com</code>; (2) uninstalling on v2.6.0+ opens a one-time uninstall token URL to free your slot. Legacy Lemon Squeezy keys only contact <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">api.lemonsqueezy.com</code> as a fallback if Kario’s API is unreachable.</li><li><strong class="text-white font-semibold">Payments:</strong> handled by Stripe; Kario Studio never sees your card details, and PRO carries a 7-day money-back guarantee.</li></ul>
+            <ul class="list-disc pl-5 space-y-2 text-slate-300 leading-relaxed mb-4"><li><strong class="text-white font-semibold">No media uploads, no analytics, no telemetry:</strong> System Log stays strictly inside your browser.</li><li><strong class="text-white font-semibold">Only two requests ever reach Kario Studio:</strong> (1) PRO license activation sends <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">{license key, random device_id, browser/OS name, extension version, product: "gmd"}</code> to <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">api.kario-studio.com</code>; (2) uninstalling on v2.6.0+ opens a one-time uninstall token URL to free your slot. Legacy Lemon Squeezy keys only contact <code class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-200 text-sm font-mono">api.lemonsqueezy.com</code> as a fallback if Kario’s API is unreachable.</li><li><strong class="text-white font-semibold">Payments:</strong> handled by Stripe; Kario Studio never sees your card details, and PRO carries a 7-day money-back guarantee.</li></ul>
         </section>
         <section id="read-vs-write" class="mt-16 scroll-mt-24">
             <h2 class="text-2xl md:text-3xl font-bold text-white mb-5">Read-only downloading vs features that act on your Grok account</h2>
@@ -275,7 +275,7 @@
             <p class="text-slate-300 leading-relaxed mb-4">The extension <strong class="text-white font-semibold">never modifies Grok tags</strong>.</p>
         </section>
         <section id="permissions" class="mt-16 scroll-mt-24">
-            <h2 class="text-2xl md:text-3xl font-bold text-white mb-5">Exact Chrome permissions (v2.6.7)</h2>
+            <h2 class="text-2xl md:text-3xl font-bold text-white mb-5">Exact Chrome permissions (v2.6.13)</h2>
             <div class="overflow-x-auto -mx-4 px-4 mb-6">
                 <table class="w-full border-collapse text-sm">
                     <thead><tr class="border-b border-slate-700"><th class="py-3 px-4 text-left text-white font-bold">Manifest field</th><th class="py-3 px-4 text-left text-white font-bold">Declared values & purpose</th></tr></thead>

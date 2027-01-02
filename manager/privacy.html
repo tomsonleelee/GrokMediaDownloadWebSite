@@ -108,7 +108,7 @@
                 <div class="w-12 h-12 rounded-xl flex items-center justify-center btn-accent"><i data-lucide="shield-check" class="w-6 h-6"></i></div>
                 <div>
                     <h1 class="text-3xl md:text-4xl font-bold">Privacy Policy</h1>
-                    <p class="text-slate-400 text-sm">Grok Media Manager · Last updated: December 30, 2026</p>
+                    <p class="text-slate-400 text-sm">Grok Media Manager · Last updated: January 2, 2027</p>
                 </div>
             </div>
         </div>
@@ -126,7 +126,7 @@
                         <p>The Extension keeps everything it manages in your own browser and on your own disk. We cannot see any of it.</p>
                         <ul>
                             <li><strong class="text-white">IndexedDB (in Chrome):</strong> media metadata read from Grok (Grok item IDs, media URLs, prompts, model name, dimensions, file size and dates) together with the tags, categories, ratings and notes you create.</li>
-                            <li><strong class="text-white">chrome.storage:</strong> your settings, sync state and cached conversation titles; the Grok account your library belongs to (its Grok user ID and a masked hint such as jo&bull;&bull;&bull;th@example.com); and the state of your Pro license's seat.</li>
+                            <li><strong class="text-white">chrome.storage:</strong> your settings, sync state and cached conversation titles; the Grok account your library belongs to (its Grok user ID and a masked hint such as jo&bull;&bull;&bull;th@example.com); the state of your Pro license's seat; and, when you delete items, the list of those items and how far the deletion got, until you close its result. The IDs of items you deleted are also kept so that the next syncs don't bring them back; they are ignored after one day.</li>
                             <li><strong class="text-white">A folder you pick on your disk (File System Access API):</strong> media files you save with Save to Local, and metadata backups made by Backup &amp; Restore. A backup also records the Grok user ID and the masked hint of the library's account, so a restore can tell which Grok account the backup belongs to.</li>
                         </ul>
                     </div>
@@ -134,8 +134,14 @@
                     <div>
                         <h2>2. What the Extension reads from Grok, and what it writes</h2>
                         <p>Inside your own signed-in grok.com tab, the Extension reads your media lists, your tags and collections, your conversation titles and prompts, and downloads media from assets.grok.com. All of this happens between your browser and Grok; none of it is sent to us.</p>
-                        <p>Each library belongs to one Grok account: the one signed in on grok.com when you first sync. Before it syncs or writes tags, the Extension checks inside your grok.com tab which Grok account is signed in. It asks Grok's own account endpoint (<code>/rest/auth/get-user</code>) and compares Grok's <code>x-userid</code> cookie. Only the account ID and a masked hint (for example jo&bull;&bull;&bull;th@example.com, or a masked X handle or first name) leave the grok.com page; your full e-mail address and name do not. If grok.com is signed in to a different Grok account, syncs and tag changes wait until you switch back. None of this is sent to us.</p>
-                        <p>The only thing the Extension writes to Grok is your tag edits: a tag you add or remove in the Extension is added to or removed from your Grok collections. Media, prompts, conversation titles, ratings, categories and notes are never written to Grok.</p>
+                        <p>Each library belongs to one Grok account: the one signed in on grok.com when you first sync. Before it syncs, writes tags or deletes items, the Extension checks inside your grok.com tab which Grok account is signed in. It asks Grok's own account endpoint (<code>/rest/auth/get-user</code>) and compares Grok's <code>x-userid</code> cookie. Only the account ID and a masked hint (for example jo&bull;&bull;&bull;th@example.com, or a masked X handle or first name) leave the grok.com page; your full e-mail address and name do not. If grok.com is signed in to a different Grok account, syncs and tag changes wait until you switch back, and nothing is deleted on Grok. None of this is sent to us.</p>
+                        <p>The Extension changes two things on Grok, and only when you ask for it:</p>
+                        <ul>
+                            <li>Your tags: a tag you add or remove in the Extension is added to or removed from your Grok collections.</li>
+                            <li>Images and videos you delete (version 1.1.0 and later): you pick them one by one (at most 100 at a time) and confirm. The Extension then deletes them on Grok from inside your own grok.com tab. This can't be undone. Uploads, and items of another Grok account, are never deleted.</li>
+                        </ul>
+                        <p>Prompts, conversation titles, ratings, categories and notes are never written to Grok.</p>
+                        <p>For items you saved with Save to Local, you choose each time whether the files in your folder are deleted too. The Extension deletes only the saved files of the items you picked, and only after Grok no longer lists those items. The files don't go to the Trash or Recycle Bin.</p>
                     </div>
 
                     <div>
@@ -172,7 +178,7 @@
                         <h2>6. Chrome permissions and why they are needed</h2>
                         <ul>
                             <li><code>storage</code>, <code>unlimitedStorage</code>: the local library and your settings.</li>
-                            <li><code>tabs</code>, <code>scripting</code> and host access to <code>grok.com</code>, <code>*.grok.com</code> and <code>*.x.ai</code>: reading your Grok data in your own tab, checking which Grok account is signed in there, and writing your tag edits there.</li>
+                            <li><code>tabs</code>, <code>scripting</code> and host access to <code>grok.com</code>, <code>*.grok.com</code> and <code>*.x.ai</code>: reading your Grok data in your own tab, checking which Grok account is signed in there, writing your tag edits there, and deleting the images and videos you picked and confirmed.</li>
                             <li><code>downloads</code>: the Download feature.</li>
                             <li><code>sidePanel</code>: the side panel next to grok.com.</li>
                             <li><code>alarms</code>: retrying tag write-backs to Grok when they fail, and checking the Pro license once a day (the same check confirms its seat).</li>
@@ -183,6 +189,7 @@
                     <div>
                         <h2>7. Removing your data</h2>
                         <p>Uninstalling the Extension deletes its IndexedDB database and its chrome.storage data. Media files and backups you saved to your own folder are ordinary files on your disk; they stay there until you delete them.</p>
+                        <p>Deleting items in the Extension is described in section 2. Removing the Extension never deletes anything on Grok.</p>
                         <p>Uninstalling does not delete the seat record kept with your license on our license service. It is deleted when our support releases it at your request, or when, after 60 days without use, the license is activated for another Grok account. Our license log keeps a short record of seat changes (date, a short prefix of the one-way code, and the Extension version) so that support can answer questions about the license.</p>
                         <p>When you remove the Extension, Chrome opens our Report a problem page (<a href="/support.html?product=gmm">grokmedia.kario-studio.com/support.html</a>) with the product, the Extension version and "uninstall" in its address, so you can tell us why. Nothing is sent to us unless you fill in and send the form.</p>
                     </div>
